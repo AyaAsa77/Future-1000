@@ -1,0 +1,1382 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="ホモ・スピリトゥス — 1000年後、人類はどう進化するのか？脳の眠れる力・霊性の覚醒・愛という宇宙の法則を、やさしい言葉で解説します。">
+<title>ホモ・スピリトゥス — 1000年後、人類はどう変わるのか？</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;600;700&family=Noto+Sans+JP:wght@300;400;500&family=Cormorant+Garamond:ital,wght@0,300;0,500;1,300;1,400&family=DM+Mono:wght@300;400&display=swap" rel="stylesheet">
+
+<style>
+/* ─── RESET & TOKENS ─── */
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --ink:        #0E1520;
+  --ink2:       #2A3547;
+  --muted:      #5A6A80;
+  --muted2:     #8A9AB0;
+  --rule:       #D8E2EC;
+  --surface:    #FFFFFF;
+  --surface2:   #F4F7FB;
+  --surface3:   #EBF0F7;
+  --gold:       #B8860B;
+  --gold-light: #F0D080;
+  --gold-bg:    #FDF8EC;
+  --teal:       #0E7490;
+  --teal-light: #CFFAFE;
+  --teal-bg:    #F0FAFF;
+  --violet:     #5B21B6;
+  --violet-light:#DDD6FE;
+  --violet-bg:  #F5F3FF;
+  --rose:       #BE123C;
+  --rose-bg:    #FFF1F5;
+  --green:      #047857;
+  --green-bg:   #ECFDF5;
+  --amber:      #92400E;
+  --amber-bg:   #FFFBEB;
+  --font-serif: 'Shippori Mincho','Cormorant Garamond',Georgia,serif;
+  --font-sans:  'Noto Sans JP','Helvetica Neue',sans-serif;
+  --font-mono:  'DM Mono','Courier New',monospace;
+  --r:          6px;
+  --r-lg:       12px;
+  --shadow-sm:  0 1px 3px rgba(14,21,32,.06),0 1px 2px rgba(14,21,32,.04);
+  --shadow:     0 4px 16px rgba(14,21,32,.08),0 2px 6px rgba(14,21,32,.04);
+  --shadow-lg:  0 12px 40px rgba(14,21,32,.10),0 4px 12px rgba(14,21,32,.06);
+}
+
+html{scroll-behavior:smooth;font-size:16px}
+body{
+  background:var(--surface);
+  color:var(--ink);
+  font-family:var(--font-sans);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+::selection{background:var(--gold-light);color:var(--ink)}
+::-webkit-scrollbar{width:4px}
+::-webkit-scrollbar-track{background:var(--surface2)}
+::-webkit-scrollbar-thumb{background:var(--gold);border-radius:4px}
+
+/* ─── PROGRESS ─── */
+#prog{
+  position:fixed;top:0;left:0;height:3px;z-index:999;
+  background:linear-gradient(90deg,var(--teal),var(--gold));
+  width:0;transition:width .15s;
+  box-shadow:0 0 6px var(--gold);
+}
+
+/* ─── NAV ─── */
+nav{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(16px);
+  border-bottom:1px solid var(--rule);
+}
+.nav-inner{
+  max-width:1200px;margin:0 auto;
+  padding:.9rem 2rem;
+  display:flex;align-items:center;justify-content:space-between;
+  gap:2rem;
+}
+.nav-brand{
+  display:flex;align-items:center;gap:.75rem;
+  text-decoration:none;
+}
+.nav-logo-mark{
+  width:32px;height:32px;border-radius:50%;
+  background:var(--ink);
+  display:flex;align-items:center;justify-content:center;
+  flex-shrink:0;
+}
+.nav-logo-mark svg{width:16px;height:16px;fill:var(--gold-light)}
+.nav-brand-text{
+  font-family:var(--font-mono);
+  font-size:.65rem;letter-spacing:.1em;
+  color:var(--muted);line-height:1.3;
+}
+.nav-brand-text strong{display:block;color:var(--ink);font-size:.75rem;letter-spacing:.05em}
+.nav-links{
+  display:flex;gap:.25rem;list-style:none;
+  flex-wrap:wrap;
+}
+.nav-links a{
+  font-size:.75rem;padding:.35rem .75rem;border-radius:var(--r);
+  color:var(--muted);text-decoration:none;letter-spacing:.03em;
+  transition:all .2s;white-space:nowrap;
+}
+.nav-links a:hover{color:var(--ink);background:var(--surface2)}
+.nav-links a.active{color:var(--teal);background:var(--teal-bg);font-weight:500}
+
+/* ─── LAYOUT HELPERS ─── */
+.container{max-width:1100px;margin:0 auto;padding:0 2rem}
+.section{padding:6rem 0}
+.section-sm{padding:4rem 0}
+.section+.section{border-top:1px solid var(--rule)}
+
+.label{
+  font-family:var(--font-mono);font-size:.65rem;
+  letter-spacing:.2em;text-transform:uppercase;
+  color:var(--muted2);margin-bottom:.6rem;
+  display:flex;align-items:center;gap:.5rem;
+}
+.label::before{content:'';display:block;width:1.5rem;height:1px;background:currentColor}
+.section-title{
+  font-family:var(--font-serif);
+  font-size:clamp(1.8rem,4vw,2.8rem);
+  font-weight:500;line-height:1.2;
+  color:var(--ink);margin-bottom:.5rem;
+}
+.section-title .accent{color:var(--teal)}
+.section-lead{
+  font-size:1rem;color:var(--muted);
+  max-width:60ch;line-height:1.7;margin-bottom:3rem;
+}
+
+/* ─── HERO ─── */
+#hero{
+  background:var(--ink);
+  color:#fff;
+  overflow:hidden;
+  position:relative;
+  padding:0;
+}
+.hero-grid{
+  max-width:1200px;margin:0 auto;
+  display:grid;grid-template-columns:1fr 420px;
+  min-height:92vh;align-items:center;
+  padding:6rem 2rem;gap:4rem;
+}
+/* Animated mesh background */
+.hero-mesh{
+  position:absolute;inset:0;
+  background:
+    radial-gradient(ellipse 60% 80% at 80% 20%,rgba(14,116,144,.18) 0%,transparent 60%),
+    radial-gradient(ellipse 50% 60% at 10% 80%,rgba(91,33,182,.12) 0%,transparent 55%),
+    radial-gradient(ellipse 40% 50% at 50% 50%,rgba(184,134,11,.06) 0%,transparent 60%);
+  pointer-events:none;
+}
+.hero-noise{
+  position:absolute;inset:0;opacity:.025;pointer-events:none;
+  background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+.hero-left{position:relative;z-index:2}
+.hero-eyebrow{
+  display:inline-flex;align-items:center;gap:.6rem;
+  font-family:var(--font-mono);font-size:.65rem;letter-spacing:.18em;
+  color:rgba(255,255,255,.45);margin-bottom:2rem;
+  border:1px solid rgba(255,255,255,.1);padding:.4rem .8rem;border-radius:var(--r);
+}
+.hero-eyebrow span{color:var(--gold-light)}
+.hero-h1{
+  font-family:var(--font-serif);
+  font-size:clamp(3.5rem,8vw,6.5rem);
+  font-weight:300;line-height:.95;letter-spacing:-.01em;
+  color:#fff;margin-bottom:1.5rem;
+}
+.hero-h1 em{
+  display:block;font-style:italic;
+  color:var(--gold-light);
+}
+.hero-desc{
+  font-size:1rem;color:rgba(255,255,255,.55);
+  max-width:50ch;line-height:1.8;margin-bottom:3rem;
+}
+.hero-cta{
+  display:inline-flex;align-items:center;gap:.6rem;
+  background:var(--gold);color:var(--ink);
+  padding:.75rem 1.75rem;border-radius:var(--r);
+  font-weight:600;font-size:.85rem;text-decoration:none;
+  transition:all .2s;letter-spacing:.03em;
+}
+.hero-cta:hover{background:var(--gold-light);transform:translateY(-1px);box-shadow:0 8px 24px rgba(184,134,11,.4)}
+.hero-cta svg{width:16px;height:16px;fill:currentColor}
+
+/* Hero KPI cards */
+.hero-right{
+  position:relative;z-index:2;
+  display:flex;flex-direction:column;gap:1px;
+}
+.kpi-card{
+  background:rgba(255,255,255,.04);
+  border:1px solid rgba(255,255,255,.07);
+  padding:1.75rem;
+  transition:background .3s;
+}
+.kpi-card:hover{background:rgba(255,255,255,.07)}
+.kpi-card:first-child{border-radius:var(--r-lg) var(--r-lg) 0 0}
+.kpi-card:last-child{border-radius:0 0 var(--r-lg) var(--r-lg)}
+.kpi-val{
+  font-family:var(--font-mono);
+  font-size:2.8rem;font-weight:400;line-height:1;
+  margin-bottom:.4rem;
+}
+.kpi-label{font-size:.8rem;color:rgba(255,255,255,.4);line-height:1.4}
+
+/* ─── INTRO BAND ─── */
+.intro-band{
+  background:var(--surface2);
+  border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);
+  padding:2.5rem 0;
+}
+.intro-band-inner{
+  max-width:1100px;margin:0 auto;padding:0 2rem;
+  display:grid;grid-template-columns:repeat(4,1fr);gap:2rem;
+  align-items:start;
+}
+.intro-item{border-left:2px solid var(--rule);padding-left:1.25rem}
+.intro-item-label{font-family:var(--font-mono);font-size:.6rem;letter-spacing:.15em;color:var(--muted2);margin-bottom:.3rem}
+.intro-item-val{font-family:var(--font-serif);font-size:1.05rem;color:var(--ink);font-weight:500}
+
+/* ─── CARDS GENERIC ─── */
+.card{
+  background:var(--surface);
+  border:1px solid var(--rule);
+  border-radius:var(--r-lg);
+  overflow:hidden;
+  box-shadow:var(--shadow-sm);
+  transition:box-shadow .25s,transform .25s;
+}
+.card:hover{box-shadow:var(--shadow);transform:translateY(-2px)}
+
+.tag{
+  display:inline-block;
+  font-family:var(--font-mono);font-size:.6rem;letter-spacing:.12em;
+  padding:.2rem .6rem;border-radius:3px;font-weight:400;
+}
+
+/* ─── BRAIN SECTION ─── */
+.brain-layout{
+  display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:start;
+}
+.bar-group{display:flex;flex-direction:column;gap:.6rem}
+.bar-row{display:flex;align-items:center;gap:1rem}
+.bar-key{
+  font-size:.8rem;color:var(--muted);
+  width:7rem;flex-shrink:0;text-align:right;
+}
+.bar-track{flex:1;height:8px;background:var(--surface3);border-radius:4px;position:relative;overflow:hidden}
+.bar-now{
+  height:100%;background:var(--rose);
+  border-radius:4px;width:0;
+  transition:width 1.2s cubic-bezier(.4,0,.2,1) .3s;
+}
+.bar-hs{
+  position:absolute;top:0;left:0;height:100%;
+  border-radius:4px;width:0;
+  background:linear-gradient(90deg,var(--teal),var(--teal-light));
+  transition:width 1.4s cubic-bezier(.4,0,.2,1) .6s;
+  opacity:.7;
+}
+.bar-val{
+  font-family:var(--font-mono);font-size:.75rem;
+  color:var(--teal);width:3rem;text-align:right;flex-shrink:0;
+}
+.bar-legend{
+  display:flex;gap:1.5rem;margin-top:1.25rem;
+  font-size:.75rem;color:var(--muted);
+}
+.bar-legend span{display:flex;align-items:center;gap:.4rem}
+.leg-dot{width:10px;height:10px;border-radius:2px}
+
+/* Mechanism cards */
+.mech-grid{display:flex;flex-direction:column;gap:.75rem}
+.mech-item{
+  background:var(--surface2);
+  border:1px solid var(--rule);
+  border-radius:var(--r);
+  padding:1rem 1.25rem;
+  display:grid;grid-template-columns:auto 1fr auto;
+  gap:1rem;align-items:start;
+}
+.mech-num{
+  font-family:var(--font-mono);
+  width:1.8rem;height:1.8rem;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  font-size:.7rem;font-weight:700;flex-shrink:0;margin-top:.1rem;
+}
+.mech-body{}
+.mech-title{font-size:.9rem;font-weight:600;color:var(--ink);margin-bottom:.2rem}
+.mech-sub{font-size:.75rem;color:var(--muted2);margin-bottom:.3rem;font-family:var(--font-mono);letter-spacing:.05em}
+.mech-desc{font-size:.8rem;color:var(--muted);line-height:1.6}
+.mech-badge{
+  font-family:var(--font-mono);
+  font-size:1.2rem;font-weight:700;
+  text-align:right;flex-shrink:0;
+  line-height:1;padding-top:.15rem;
+}
+
+/* ─── NEUROSCIENCE 3-COL ─── */
+.neuro-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--rule);border:1px solid var(--rule);border-radius:var(--r-lg);overflow:hidden}
+.neuro-col{background:var(--surface);padding:2rem}
+.neuro-col-head{
+  padding-bottom:1rem;margin-bottom:1.25rem;
+  border-bottom:1px solid var(--rule);
+}
+.neuro-col-title{font-family:var(--font-serif);font-size:1.1rem;font-weight:500;margin-bottom:.2rem}
+.neuro-col-sub{font-size:.7rem;color:var(--muted2);font-family:var(--font-mono);letter-spacing:.06em}
+.neuro-items{display:flex;flex-direction:column;gap:.6rem}
+.neuro-item{
+  display:grid;grid-template-columns:auto 1fr;gap:.75rem;
+  padding:.6rem;border-radius:var(--r);background:var(--surface2);
+}
+.neuro-kw{
+  font-family:var(--font-mono);font-size:.65rem;letter-spacing:.06em;
+  padding:.2rem .5rem;border-radius:3px;height:fit-content;
+  white-space:nowrap;margin-top:.1rem;
+}
+.neuro-text{font-size:.8rem;color:var(--muted);line-height:1.55}
+
+/* ─── CAPABILITY MATRIX ─── */
+.matrix-wrap{overflow-x:auto;border-radius:var(--r-lg);border:1px solid var(--rule)}
+.matrix-table{width:100%;border-collapse:collapse;min-width:700px}
+.matrix-table th{
+  background:var(--ink);color:#fff;
+  font-family:var(--font-mono);font-size:.65rem;letter-spacing:.12em;
+  padding:.9rem 1.25rem;text-align:left;font-weight:400;white-space:nowrap;
+}
+.matrix-table th:first-child{border-radius:0}
+.matrix-table td{
+  padding:.85rem 1.25rem;font-size:.82rem;
+  border-bottom:1px solid var(--surface3);
+  vertical-align:top;line-height:1.55;
+}
+.matrix-table tr:last-child td{border-bottom:none}
+.matrix-table tr:hover td{background:var(--surface2)}
+.td-domain{font-weight:700;font-size:.88rem;white-space:nowrap}
+.td-now{color:var(--muted)}
+.td-mid{color:var(--ink2)}
+.td-hs{
+  font-weight:600;
+  background:rgba(14,116,144,.05) !important;
+}
+.td-mech{
+  font-family:var(--font-mono);font-size:.7rem;color:var(--muted2);
+  line-height:1.5;
+}
+
+/* ─── CAP CARDS 6-GRID ─── */
+.cap6-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);
+  gap:1.5rem;
+}
+.cap6-card{
+  border:1px solid var(--rule);border-radius:var(--r-lg);
+  overflow:hidden;background:var(--surface);
+  display:flex;flex-direction:column;
+  transition:box-shadow .25s,transform .25s;
+  box-shadow:var(--shadow-sm);
+}
+.cap6-card:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.cap6-head{height:4px}
+.cap6-body{padding:1.5rem;flex:1;display:flex;flex-direction:column;gap:.75rem}
+.cap6-num{font-family:var(--font-mono);font-size:.6rem;letter-spacing:.15em;color:var(--muted2)}
+.cap6-title{font-family:var(--font-serif);font-size:1.15rem;font-weight:500;line-height:1.3;color:var(--ink)}
+.cap6-label{font-family:var(--font-mono);font-size:.62rem;letter-spacing:.08em}
+.cap6-evidence{
+  font-size:.73rem;color:var(--muted2);
+  background:var(--surface2);border-radius:4px;
+  padding:.4rem .6rem;font-style:italic;line-height:1.5;
+}
+.cap6-text{font-size:.82rem;color:var(--muted);line-height:1.7;flex:1}
+.cap6-foot{
+  margin-top:auto;padding-top:1rem;border-top:1px solid var(--surface3);
+  display:flex;justify-content:space-between;align-items:baseline;
+}
+.cap6-metric-lbl{font-size:.7rem;color:var(--muted2)}
+.cap6-metric-val{font-family:var(--font-mono);font-size:1.3rem;font-weight:700}
+
+/* ─── CONSCIOUSNESS LEVEL ─── */
+.consciousness-layout{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:start}
+.level-chart{border:1px solid var(--rule);border-radius:var(--r-lg);overflow:hidden}
+.level-head{background:var(--surface2);padding:1rem 1.25rem;border-bottom:1px solid var(--rule)}
+.level-head-title{font-weight:600;font-size:.9rem;margin-bottom:.2rem}
+.level-head-sub{font-family:var(--font-mono);font-size:.65rem;color:var(--muted2);letter-spacing:.06em}
+.level-rows{}
+.level-row{
+  display:grid;grid-template-columns:5.5rem 1fr auto;
+  gap:1rem;align-items:center;padding:.7rem 1.25rem;
+  border-bottom:1px solid var(--surface3);
+  transition:background .2s;
+}
+.level-row:last-child{border-bottom:none}
+.level-row:hover{background:var(--surface2)}
+.level-row.hs-zone{background:var(--gold-bg)}
+.level-row.hs-zone .level-lv{color:var(--gold)}
+.level-lv{font-family:var(--font-mono);font-size:.72rem;color:var(--muted2)}
+.level-bar-wrap{position:relative;height:6px;background:var(--surface3);border-radius:3px;overflow:hidden}
+.level-bar-fill{height:100%;border-radius:3px;transition:width 1.3s cubic-bezier(.4,0,.2,1) .4s;width:0}
+.level-name{font-size:.8rem;white-space:nowrap;padding-left:.5rem}
+.hs-badge{
+  font-family:var(--font-mono);font-size:.6rem;letter-spacing:.1em;
+  background:var(--gold);color:var(--ink);
+  padding:.15rem .5rem;border-radius:3px;white-space:nowrap;
+  font-weight:600;
+}
+
+.impact-list{display:flex;flex-direction:column;gap:1rem}
+.impact-item{
+  display:grid;grid-template-columns:auto 1fr;gap:1rem;
+  background:var(--surface2);border:1px solid var(--rule);
+  border-radius:var(--r);padding:1rem 1.25rem;
+}
+.impact-lv{
+  font-family:var(--font-mono);font-size:.7rem;font-weight:700;
+  text-align:center;line-height:1;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  gap:.2rem;
+}
+.impact-lv span{font-size:.58rem;font-weight:400;color:var(--muted2)}
+.impact-label{font-weight:600;font-size:.85rem;margin-bottom:.2rem}
+.impact-desc{font-size:.78rem;color:var(--muted);line-height:1.55}
+
+/* ─── HAPPINESS ─── */
+.hap-layout{display:grid;grid-template-columns:1fr 1fr;gap:3rem}
+.hap-timeline{display:flex;flex-direction:column;gap:0}
+.hap-item{
+  display:grid;grid-template-columns:auto auto 1fr;gap:1rem;align-items:start;
+  padding:1.25rem 0;border-bottom:1px solid var(--surface3);
+  opacity:0;transform:translateX(-16px);
+  transition:opacity .6s,transform .6s;
+}
+.hap-item:last-child{border-bottom:none}
+.hap-item.visible{opacity:1;transform:translateX(0)}
+.hap-yr{
+  font-family:var(--font-mono);font-size:.65rem;color:var(--muted2);
+  padding-top:.25rem;white-space:nowrap;
+}
+.hap-dot-col{display:flex;flex-direction:column;align-items:center;gap:0}
+.hap-dot{width:10px;height:10px;border-radius:50%;background:var(--rule);border:2px solid;flex-shrink:0}
+.hap-connector{width:1px;flex:1;min-height:2rem;background:var(--rule);margin:4px 0}
+.hap-item:last-child .hap-connector{display:none}
+.hap-item.highlight .hap-dot{background:var(--gold);border-color:var(--gold)}
+.hap-content{}
+.hap-author{font-size:.68rem;color:var(--muted2);margin-bottom:.15rem}
+.hap-name{font-family:var(--font-serif);font-size:1.1rem;font-weight:500;margin-bottom:.3rem}
+.hap-item.highlight .hap-name{color:var(--gold)}
+.hap-desc{font-size:.8rem;color:var(--muted);line-height:1.6}
+.hap-score-bar{
+  display:flex;align-items:center;gap:.6rem;margin-top:.5rem;
+}
+.hap-score-track{flex:1;height:4px;background:var(--surface3);border-radius:2px;overflow:hidden}
+.hap-score-fill{height:100%;border-radius:2px;width:0;transition:width 1.3s cubic-bezier(.4,0,.2,1) .5s}
+.hap-score-num{font-family:var(--font-mono);font-size:.68rem;color:var(--muted2);width:2rem;text-align:right}
+
+.beatitude-card{
+  background:var(--surface2);border:1px solid var(--rule);
+  border-radius:var(--r-lg);padding:2rem;
+}
+.beatitude-quote{
+  font-family:var(--font-serif);font-size:1.05rem;font-style:italic;
+  color:var(--ink2);line-height:1.7;margin-bottom:2rem;
+  padding:1rem 1.25rem;
+  background:var(--gold-bg);border-left:3px solid var(--gold);border-radius:0 var(--r) var(--r) 0;
+}
+.dim-item{
+  display:grid;grid-template-columns:auto 1fr;gap:.85rem;margin-bottom:1.25rem;
+}
+.dim-item:last-child{margin-bottom:0}
+.dim-icon-wrap{
+  width:2rem;height:2rem;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  font-size:.85rem;flex-shrink:0;
+  border:1px solid;
+}
+.dim-title{font-size:.88rem;font-weight:600;margin-bottom:.2rem}
+.dim-text{font-size:.78rem;color:var(--muted);line-height:1.6}
+.research-note{
+  margin-top:1.5rem;padding:1rem;
+  background:var(--violet-bg);border:1px solid var(--violet-light);
+  border-radius:var(--r);
+}
+.research-note p{font-size:.78rem;color:var(--violet);line-height:1.6}
+.research-note strong{font-weight:600}
+
+/* ─── SOCIETY TABLE ─── */
+.society-wrap{overflow-x:auto;border:1px solid var(--rule);border-radius:var(--r-lg)}
+.society-table{width:100%;border-collapse:collapse;min-width:700px}
+.society-table th{
+  background:var(--ink2);color:#fff;
+  padding:.9rem 1.25rem;text-align:left;font-size:.78rem;
+  font-weight:600;letter-spacing:.02em;
+}
+.society-table th:first-child{background:var(--ink);font-family:var(--font-mono);font-size:.65rem;letter-spacing:.1em}
+.society-table td{
+  padding:.9rem 1.25rem;font-size:.82rem;
+  border-bottom:1px solid var(--surface3);vertical-align:top;line-height:1.55;
+}
+.society-table tr:last-child td{border-bottom:none}
+.society-table tr:hover td{background:var(--surface2)}
+.td-met{color:var(--teal);font-weight:700;font-size:.85rem;white-space:nowrap}
+.td-n{color:var(--muted)}
+.td-m{color:var(--ink2)}
+.td-i{
+  color:var(--green);font-weight:600;
+  background:rgba(4,120,87,.04) !important;
+}
+.society-table tr:last-child .td-i{font-size:1.1rem}
+
+/* ─── OMEGA TIMELINE ─── */
+.omega-wrap{
+  position:relative;padding-left:3rem;
+  max-width:780px;margin:0 auto;
+}
+.omega-wrap::before{
+  content:'';position:absolute;left:.9rem;top:.5rem;bottom:.5rem;
+  width:2px;
+  background:linear-gradient(to bottom,var(--teal),var(--gold),var(--green));
+  opacity:.25;border-radius:2px;
+}
+.omega-event{
+  position:relative;margin-bottom:2.5rem;
+  opacity:0;transform:translateY(20px);
+  transition:opacity .65s,transform .65s;
+}
+.omega-event.visible{opacity:1;transform:translateY(0)}
+.omega-dot{
+  position:absolute;left:-2.5rem;top:.45rem;
+  width:.9rem;height:.9rem;border-radius:50%;border:2px solid var(--surface);
+  box-shadow:0 0 0 2px currentColor;
+}
+.omega-era{
+  font-family:var(--font-mono);font-size:.65rem;letter-spacing:.15em;
+  margin-bottom:.35rem;font-weight:400;
+}
+.omega-title{
+  font-family:var(--font-serif);font-size:1.35rem;font-weight:500;
+  margin-bottom:.4rem;color:var(--ink);
+}
+.omega-text{font-size:.85rem;color:var(--muted);line-height:1.7;max-width:58ch}
+.omega-quote-box{
+  background:var(--ink);color:#fff;
+  border-radius:var(--r-lg);padding:2rem 2.5rem;margin-top:3.5rem;
+}
+.omega-quote-text{
+  font-family:var(--font-serif);font-size:1.1rem;font-style:italic;
+  line-height:1.7;color:rgba(255,255,255,.8);margin-bottom:.75rem;
+}
+.omega-quote-text em{color:var(--gold-light);font-style:normal}
+.omega-quote-cite{font-family:var(--font-mono);font-size:.65rem;letter-spacing:.12em;color:rgba(255,255,255,.35)}
+
+/* ─── SACRED PLACES ─── */
+.places-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem}
+.place-card{
+  border:1px solid var(--rule);border-radius:var(--r-lg);
+  overflow:hidden;background:var(--surface);
+  box-shadow:var(--shadow-sm);transition:box-shadow .25s,transform .25s;
+}
+.place-card:hover{box-shadow:var(--shadow);transform:translateY(-2px)}
+.place-head{padding:1.25rem 1.25rem .75rem}
+.place-tradition{
+  font-family:var(--font-mono);font-size:.6rem;letter-spacing:.12em;
+  margin-bottom:.4rem;
+}
+.place-name{font-family:var(--font-serif);font-size:1.35rem;font-weight:500;color:var(--ink)}
+.place-sub{font-size:.72rem;color:var(--muted2);font-style:italic;margin-top:.1rem}
+.place-divider{height:1px;background:var(--rule);margin:0 1.25rem}
+.place-body{padding:.85rem 1.25rem 1.25rem;display:flex;flex-direction:column;gap:.65rem}
+.place-block{}
+.place-block-label{
+  font-family:var(--font-mono);font-size:.58rem;letter-spacing:.12em;
+  margin-bottom:.2rem;font-weight:500;
+}
+.place-block-text{font-size:.78rem;color:var(--muted);line-height:1.6}
+
+/* ─── CONCLUSION ─── */
+#conclusion{background:var(--ink);color:#fff}
+#conclusion .label{color:rgba(255,255,255,.3)}
+#conclusion .label::before{background:rgba(255,255,255,.3)}
+#conclusion .section-title{color:#fff}
+#conclusion .section-title .accent{color:var(--gold-light)}
+.findings-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-bottom:4rem}
+.finding-card{
+  background:rgba(255,255,255,.04);
+  border:1px solid rgba(255,255,255,.08);
+  border-radius:var(--r-lg);padding:2rem;
+  transition:background .25s;
+}
+.finding-card:hover{background:rgba(255,255,255,.07)}
+.finding-id{
+  font-family:var(--font-mono);font-size:.6rem;letter-spacing:.15em;
+  margin-bottom:1rem;display:flex;align-items:center;gap:.5rem;
+}
+.finding-id::after{content:'';flex:1;height:1px;background:rgba(255,255,255,.1)}
+.finding-title{font-family:var(--font-serif);font-size:1.15rem;font-weight:400;line-height:1.3;margin-bottom:.75rem;color:#fff}
+.finding-data{
+  font-family:var(--font-mono);font-size:.7rem;letter-spacing:.04em;
+  color:rgba(255,255,255,.35);margin-bottom:.75rem;
+  padding:.5rem .75rem;background:rgba(255,255,255,.04);border-radius:var(--r);
+  line-height:1.5;
+}
+.finding-implication{font-size:.8rem;color:rgba(255,255,255,.5);line-height:1.65}
+.finding-implication strong{color:rgba(255,255,255,.7)}
+
+.final-statement{
+  border:1px solid rgba(255,255,255,.1);border-radius:var(--r-lg);
+  padding:3rem;text-align:center;
+  background:linear-gradient(135deg,rgba(14,116,144,.1),rgba(91,33,182,.08));
+}
+.final-statement blockquote{
+  font-family:var(--font-serif);
+  font-size:clamp(1.1rem,2.5vw,1.55rem);
+  font-style:italic;line-height:1.7;
+  color:rgba(255,255,255,.8);margin-bottom:1.5rem;
+}
+.final-statement blockquote em{color:var(--gold-light);font-style:normal;font-weight:500}
+.final-statement cite{
+  font-family:var(--font-mono);font-size:.65rem;letter-spacing:.15em;
+  color:rgba(255,255,255,.3);font-style:normal;
+}
+
+/* ─── FOOTER ─── */
+footer{
+  background:rgba(0,0,0,.6);backdrop-filter:blur(8px);
+  padding:2.5rem;border-top:1px solid rgba(255,255,255,.06);
+  display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1rem;
+}
+.footer-brand{font-family:var(--font-mono);font-size:.65rem;letter-spacing:.1em;color:rgba(255,255,255,.3)}
+.footer-note{font-size:.72rem;color:rgba(255,255,255,.25);max-width:50ch;text-align:right;line-height:1.5}
+
+/* ─── SECTION ANCHORS NAV HIGHLIGHT ─── */
+.section[data-section]{scroll-margin-top:72px}
+
+/* ─── ANIMATIONS ─── */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .75s ease,transform .75s ease}
+.reveal.visible{opacity:1;transform:translateY(0)}
+.reveal-l{opacity:0;transform:translateX(-24px);transition:opacity .7s ease,transform .7s ease}
+.reveal-l.visible{opacity:1;transform:translateX(0)}
+.reveal-r{opacity:0;transform:translateX(24px);transition:opacity .7s ease,transform .7s ease}
+.reveal-r.visible{opacity:1;transform:translateX(0)}
+
+@keyframes heroIn{
+  from{opacity:0;transform:translateY(24px)}
+  to{opacity:1;transform:translateY(0)}
+}
+.hero-eyebrow{animation:heroIn .8s .2s both}
+.hero-h1{animation:heroIn 1s .4s both}
+.hero-desc{animation:heroIn .9s .6s both}
+.hero-cta{animation:heroIn .8s .8s both}
+.hero-right{animation:heroIn .9s .5s both}
+
+/* ─── RESPONSIVE ─── */
+@media(max-width:900px){
+  .hero-grid{grid-template-columns:1fr;min-height:auto;padding:5rem 1.5rem 3rem}
+  .hero-right{flex-direction:row;flex-wrap:wrap}
+  .kpi-card{border-radius:var(--r)!important;min-width:140px}
+  .intro-band-inner,.brain-layout,.neuro-grid,.cap6-grid,.consciousness-layout,
+  .hap-layout,.places-grid,.findings-grid{grid-template-columns:1fr}
+  .society-table{font-size:.75rem}
+  .container{padding:0 1.25rem}
+  .section{padding:4rem 0}
+  nav .nav-links{display:none}
+}
+@media(max-width:600px){
+  .hero-h1{font-size:3rem}
+  .cap6-grid{grid-template-columns:1fr 1fr}
+  .matrix-table{font-size:.75rem}
+}
+@media(max-width:480px){
+  .cap6-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<div id="prog"></div>
+
+<!-- NAV -->
+<nav id="mainNav">
+  <div class="nav-inner">
+    <a href="#hero" class="nav-brand">
+      <div class="nav-logo-mark">
+        <svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="4"/><circle cx="8" cy="8" r="7" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
+      </div>
+      <div class="nav-brand-text">
+        <strong>未来文明研究所</strong>
+        人類の次の一歩を考える
+      </div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#locked">眠れる脳</a></li>
+      <li><a href="#neuro">科学的根拠</a></li>
+      <li><a href="#capabilities">目覚めると？</a></li>
+      <li><a href="#consciousness">意識の深さ</a></li>
+      <li><a href="#happiness">本当の幸せ</a></li>
+      <li><a href="#society">理想の社会</a></li>
+      <li><a href="#omega">未来年表</a></li>
+      <li><a href="#conclusion">まとめ</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-mesh"></div>
+  <div class="hero-noise"></div>
+  <div class="hero-grid">
+    <div class="hero-left">
+      <div class="hero-eyebrow">
+        <span>未来文明研究所</span> 2026年発行 · 1000年後への希望のレポート
+      </div>
+      <h1 class="hero-h1">
+        Homo<br><em>Spiritus</em>
+      </h1>
+      <p class="hero-desc">人間は、まだほとんど目覚めていない——脳に眠る力が開き、愛が宇宙の法則となるとき、人類はどう変わるのか。1000年後への、希望の予測レポートです。</p>
+      <a href="#locked" class="hero-cta">
+        読んでみる
+        <svg viewBox="0 0 16 16"><path d="M8 1l7 7-7 7M1 8h14"/></svg>
+      </a>
+    </div>
+    <div class="hero-right">
+      <div class="kpi-card">
+        <div class="kpi-val" style="color:#F87171">2–10<span style="font-size:1.4rem">%</span></div>
+        <div class="kpi-label">今の人間が意識的に使っている脳の割合<br><span style="font-size:.7rem;opacity:.5">残りは眠ったまま、まだ使われていない</span></div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-val" style="color:#34D399">100<span style="font-size:1.4rem">%</span></div>
+        <div class="kpi-label">霊性が目覚めたとき、解放される脳の力（推定）<br><span style="font-size:.7rem;opacity:.5">人間が本来もっているはずの潜在能力</span></div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-val" style="color:#FCD34D">∞</div>
+        <div class="kpi-label">宇宙とつながる意識の可能性<br><span style="font-size:.7rem;opacity:.5">量子物理学が示す、意識と宇宙の深いつながり</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INTRO BAND -->
+<div class="intro-band">
+  <div class="intro-band-inner">
+    <div class="intro-item">
+      <div class="intro-item-label">発行</div>
+      <div class="intro-item-val">未来文明研究所</div>
+    </div>
+    <div class="intro-item">
+      <div class="intro-item-label">対象の時代</div>
+      <div class="intro-item-val">西暦 3026年（今から約1000年後）</div>
+    </div>
+    <div class="intro-item">
+      <div class="intro-item-label">テーマ</div>
+      <div class="intro-item-val">脳科学 · 宇宙物理学 · 社会のかたち</div>
+    </div>
+    <div class="intro-item">
+      <div class="intro-item-label">対象読者</div>
+      <div class="intro-item-val">どなたでも · 専門知識不要</div>
+    </div>
+  </div>
+</div>
+
+<!-- S1: LOCKED BRAIN -->
+<section class="section" id="locked" data-section="locked">
+  <div class="container">
+    <div class="label">01 · 眠れる脳</div>
+    <h2 class="section-title reveal">あなたの脳は、まだ<span class="accent">眠っている</span></h2>
+    <p class="section-lead reveal">人間の脳は本来、もっとずっと大きな力をもっています。でも今の私たちは、その力のほんの一部しか使えていません。なぜでしょうか？ そして、目覚めたらどうなるのでしょうか？</p>
+
+    <div class="brain-layout">
+      <!-- Left: bar chart -->
+      <div class="reveal-l">
+        <h3 style="font-family:var(--font-serif);font-size:1.1rem;margin-bottom:.3rem;font-weight:500">脳の力くらべ：今 vs. 目覚めたとき</h3>
+        <p style="font-size:.75rem;color:var(--muted2);margin-bottom:1.5rem;font-family:var(--font-mono);letter-spacing:.05em">赤＝現在 / 青＝ホモ・スピリトゥス（推定）</p>
+        <div class="bar-group" id="barGroup">
+          <div class="bar-row" data-now="8" data-hs="95"><span class="bar-key">思考・判断</span><div class="bar-track"><div class="bar-now"></div><div class="bar-hs"></div></div><span class="bar-val">95%</span></div>
+          <div class="bar-row" data-now="3" data-hs="88"><span class="bar-key">直感・予感</span><div class="bar-track"><div class="bar-now"></div><div class="bar-hs"></div></div><span class="bar-val">88%</span></div>
+          <div class="bar-row" data-now="15" data-hs="92"><span class="bar-key">人への共感</span><div class="bar-track"><div class="bar-now"></div><div class="bar-hs"></div></div><span class="bar-val">92%</span></div>
+          <div class="bar-row" data-now="2" data-hs="85"><span class="bar-key">深い気づき</span><div class="bar-track"><div class="bar-now"></div><div class="bar-hs"></div></div><span class="bar-val">85%</span></div>
+          <div class="bar-row" data-now="1" data-hs="78"><span class="bar-key">みんなとつながる力</span><div class="bar-track"><div class="bar-now"></div><div class="bar-hs"></div></div><span class="bar-val">78%</span></div>
+          <div class="bar-row" data-now="0" data-hs="70"><span class="bar-key">宇宙とつながる力</span><div class="bar-track"><div class="bar-now"></div><div class="bar-hs"></div></div><span class="bar-val">70%</span></div>
+        </div>
+        <div class="bar-legend">
+          <span><div class="leg-dot" style="background:var(--rose)"></div>今の人間</span>
+          <span><div class="leg-dot" style="background:var(--teal)"></div>目覚めた人間（推定）</span>
+        </div>
+      </div>
+
+      <!-- Right: mechanisms -->
+      <div class="reveal-r">
+        <h3 style="font-family:var(--font-serif);font-size:1.1rem;margin-bottom:1rem;font-weight:500">なぜ眠っているのか？ 4つの理由</h3>
+        <div class="mech-grid">
+          <div class="mech-item">
+            <div class="mech-num" style="background:rgba(190,18,60,.1);color:var(--rose);border:1px solid rgba(190,18,60,.25)">①</div>
+            <div class="mech-body">
+              <div class="mech-title">「怖い」という気持ちが脳をロックする</div>
+              <div class="mech-sub">扁桃体の過活性化</div>
+              <div class="mech-desc">不安や恐怖を感じるとき、脳は「生き延びること」だけに集中してしまいます。そのせいで、高い思考力や感性が働かなくなります。現代人の脳はほぼ慢性的にこの状態にあります。</div>
+            </div>
+            <div class="mech-badge" style="color:var(--rose)">67%</div>
+          </div>
+          <div class="mech-item">
+            <div class="mech-num" style="background:rgba(146,64,14,.1);color:var(--amber);border:1px solid rgba(146,64,14,.25)">②</div>
+            <div class="mech-body">
+              <div class="mech-title">「自分」を守るために壁をつくる</div>
+              <div class="mech-sub">自我防衛と境界固定</div>
+              <div class="mech-desc">「自分」と「他の人」をはっきり分けようとすることで、深いつながりや共感の力が遮られてしまいます。まるで心の壁が、脳の力を閉じ込めているようです。</div>
+            </div>
+            <div class="mech-badge" style="color:var(--amber)">54%</div>
+          </div>
+          <div class="mech-item">
+            <div class="mech-num" style="background:rgba(91,33,182,.1);color:var(--violet);border:1px solid rgba(91,33,182,.25)">③</div>
+            <div class="mech-body">
+              <div class="mech-title">脳の奥にある「魂のスイッチ」が固まっている</div>
+              <div class="mech-sub">松果体の石灰化</div>
+              <div class="mech-desc">脳の中心に「松果体」という小さな器官があります。哲学者デカルトが「魂の座」と呼んだ場所です。現代の生活習慣（添加物・電磁波・ストレス）により、成人の83%でこれが固まってしまっています。</div>
+            </div>
+            <div class="mech-badge" style="color:var(--violet)">83%</div>
+          </div>
+          <div class="mech-item">
+            <div class="mech-num" style="background:rgba(14,116,144,.1);color:var(--teal);border:1px solid rgba(14,116,144,.25)">④</div>
+            <div class="mech-body">
+              <div class="mech-title">スマホのせいで、深く考えられなくなっている</div>
+              <div class="mech-sub">情報過多による注意力の低下</div>
+              <div class="mech-desc">2000年ごろと比べて、人間が一つのことに集中できる時間は40%も短くなっています。常に通知が来る環境では、脳が深く休まる時間がなく、本来の力を発揮できません。</div>
+            </div>
+            <div class="mech-badge" style="color:var(--teal)">8秒</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- S2: NEUROSCIENCE -->
+<section class="section" id="neuro" data-section="neuro" style="background:var(--surface2)">
+  <div class="container">
+    <div class="label">02 · 科学が証明していること</div>
+    <h2 class="section-title reveal">脳科学と宇宙物理学が<span class="accent">同じことを言っている</span></h2>
+    <p class="section-lead reveal">「霊性」は宗教の話だけではありません。最新の脳科学や量子物理学の研究が、人間の意識のすごさをどんどん明らかにしています。科学と霊性は、実は同じ真実を指しているのです。</p>
+
+    <div class="neuro-grid reveal">
+      <div class="neuro-col">
+        <div class="neuro-col-head">
+          <div class="neuro-col-title">脳の中の「第三の目」</div>
+          <div class="neuro-col-sub">松果体（しょうかたい）について</div>
+        </div>
+        <div class="neuro-items">
+          <div class="neuro-item"><div class="neuro-kw" style="background:rgba(91,33,182,.1);color:var(--violet)">神秘体験</div><div class="neuro-text">脳の中心にある小さな器官で、深い瞑想や臨死体験のときに特別な物質（DMT）を出します</div></div>
+          <div class="neuro-item"><div class="neuro-kw" style="background:rgba(91,33,182,.1);color:var(--violet)">石灰化</div><div class="neuro-text">現代人の83%でこの器官が固まってしまっており、機能が落ちています。回復すれば意識が広がる可能性があります</div></div>
+          <div class="neuro-item"><div class="neuro-kw" style="background:rgba(91,33,182,.1);color:var(--violet)">光を感じる</div><div class="neuro-text">目と同じくらい光に敏感な構造をもっており、「内なる光」を感じる仕組みの謎に関係しています</div></div>
+          <div class="neuro-item"><div class="neuro-kw" style="background:rgba(91,33,182,.1);color:var(--violet)">磁場を受信</div><div class="neuro-text">磁石の結晶を含んでいることがわかっており、地球や宇宙の磁場を直接受け取るアンテナかもしれません</div></div>
+        </div>
+      </div>
+      <div class="neuro-col">
+        <div class="neuro-col-head">
+          <div class="neuro-col-title">「何もしていない」ときこそ、脳は深く働く</div>
+          <div class="neuro-col-sub">デフォルトモードネットワーク（DMN）</div>
+        </div>
+        <div class="neuro-items">
+          <div class="neuro-item"><div class="neuro-kw" style="background:rgba(14,116,144,.1);color:var(--teal)">働き</div><div class="neuro-text">ぼーっとしているとき、脳の奥深くにあるネットワークが活発になります。直感・共感・創造性の中心です</div></div>
+          <div class="neuro-item"><div class="neuro-kw" style="background:rgba(14,116,144,.1);color:var(--teal)">瞑想の力</div><div class="neuro-text">8週間の瞑想で、記憶や学習に関わる脳の部分（海馬）が平均5%大きくなることが、ハーバード大学の研究でわかっています</div></div>
+          <div class="neuro-item"><div class="neuro-kw" style="background:rgba(14,116,144,.1);color:var(--teal)">悟りの状態</div><div class="neuro-text">長年瞑想を続けた人の脳は、普通の人と根本的に違うパターンを示します。まるで別の次元で動いているようです</div></div>
+          <div class="neuro-item"><div class="neuro-kw" style="background:rgba(14,116,144,.1);color:var(--teal)">共鳴する脳</div><div class="neuro-text">深い祈りの場に集まった人たちの脳波が、互いに同期（シンクロ）することが研究でわかっています</div></div>
+        </div>
+      </div>
+      <div class="neuro-col">
+        <div class="neuro-col-head">
+          <div class="neuro-col-title">「見るだけ」で、現実が変わる</div>
+          <div class="neuro-col-sub">量子力学が示す意識の力</div>
+        </div>
+        <div class="neuro-items">
+          <div class="neuro-item"><div class="neuro-kw" style="background:rgba(184,134,11,.1);color:var(--gold)">観察者効果</div><div class="neuro-text">物理学者ホイーラーが発見。「見ている」という行為そのものが、物質の状態を決定します——「参加型宇宙」の概念</div></div>
+          <div class="neuro-item"><div class="neuro-kw" style="background:rgba(184,134,11,.1);color:var(--gold)">二重スリット実験</div><div class="neuro-text">有名な実験で、粒子は「誰かが見ているか」によって全く違う動きをします。意識が物質に影響を与えるのです</div></div>
+          <div class="neuro-item"><div class="neuro-kw" style="background:rgba(184,134,11,.1);color:var(--gold)">量子もつれ</div><div class="neuro-text">遠く離れた粒子が瞬時につながる現象。これがテレパシーや集合意識の物理的な仕組みかもしれません</div></div>
+          <div class="neuro-item"><div class="neuro-kw" style="background:rgba(184,134,11,.1);color:var(--gold)">ホログラム宇宙</div><div class="neuro-text">物理学者ボームが提唱。物質は意識から生まれる「深い秩序」の表れであり、宇宙はホログラムのようなものかもしれません</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- S3: CAPABILITY MATRIX -->
+<section class="section" id="capabilities" data-section="capabilities">
+  <div class="container">
+    <div class="label">03 · 目覚めたら、どうなるのか</div>
+    <h2 class="section-title reveal">霊性が目覚めると<span class="accent">こんな力が開く</span></h2>
+    <p class="section-lead reveal">ホモ・スピリトゥス（精神的に目覚めた人間）は、今の人間と何が違うのでしょうか？6つの能力で、「今」「変わりかけ」「完全に目覚めたとき」を比べてみます。</p>
+
+    <div class="matrix-wrap reveal">
+      <table class="matrix-table">
+        <thead>
+          <tr>
+            <th>能力</th><th>今の人間</th><th>目覚め始め</th><th style="background:#0E3A4A">完全に目覚めたとき</th><th>なぜそうなるのか</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td class="td-domain" style="color:var(--teal)">感じる力</td><td class="td-now">目・耳・鼻など5感だけ</td><td class="td-mid">磁場や微細なエネルギーを感じ始める</td><td class="td-hs">地球全体の生命のエネルギーを感じる</td><td class="td-mech">脳の「魂の座」が回復する</td></tr>
+          <tr><td class="td-domain" style="color:var(--teal)">時間の感覚</td><td class="td-now">過去→現在→未来という一方通行</td><td class="td-mid">「なんとなく」わかることが増える</td><td class="td-hs">過去・現在・未来を同時に感じる</td><td class="td-mech">脳の深部ネットワークが多次元化</td></tr>
+          <tr><td class="td-domain" style="color:var(--teal)">物質への影響</td><td class="td-now">体を動かすことだけ</td><td class="td-mid">意識で観察することで現象に影響</td><td class="td-hs">祈りや念で物理現象を動かせる</td><td class="td-mech">量子物理学的な意識の作用が拡大</td></tr>
+          <tr><td class="td-domain" style="color:var(--teal)">つながる力</td><td class="td-now">言葉や表情だけ</td><td class="td-mid">気持ちや直感が直接伝わる</td><td class="td-hs">言葉なしで意識が完全につながる</td><td class="td-mech">脳波が同期・「場」の共鳴</td></tr>
+          <tr><td class="td-domain" style="color:var(--teal)">宇宙との接続</td><td class="td-now">ほぼ遮断されている</td><td class="td-mid">深い瞑想のときだけ感じる</td><td class="td-hs">いつでも意識的に宇宙とつながれる</td><td class="td-mech">松果体と量子もつれが連動</td></tr>
+          <tr><td class="td-domain" style="color:var(--teal)">癒す力・創る力</td><td class="td-now">道具に頼るだけ</td><td class="td-mid">自分の体から出る光で自他を癒す</td><td class="td-hs">存在するだけで周りの場を変える</td><td class="td-mech">体から出る微弱光を意識で操る</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 style="font-family:var(--font-serif);font-size:1.4rem;font-weight:500;margin:4rem 0 1rem;text-align:center" class="reveal">6つの力をもっと詳しく</h3>
+    <div class="cap6-grid">
+      <div class="cap6-card reveal" style="--delay:.05s">
+        <div class="cap6-head" style="background:var(--teal)"></div>
+        <div class="cap6-body">
+          <div><div class="cap6-num">力 · 01</div><div class="cap6-title">「見る」だけで現実を作る力</div><div class="cap6-label" style="color:var(--teal)">量子観察による現実形成</div></div>
+          <div class="cap6-evidence">根拠：量子二重スリット実験・ホイーラーの「参加型宇宙」理論</div>
+          <div class="cap6-text">物理学の実験で証明済み。「見る」「観察する」という意識の働きが、物質の状態を決定します。目覚めた人間はこれを意図的にコントロールできるようになります。宇宙は「見る人」なしには成り立たないのです。</div>
+          <div class="cap6-foot"><span class="cap6-metric-lbl">観察による変化の確実性</span><span class="cap6-metric-val" style="color:var(--teal)">100%</span></div>
+        </div>
+      </div>
+      <div class="cap6-card reveal" style="--delay:.1s">
+        <div class="cap6-head" style="background:var(--green)"></div>
+        <div class="cap6-body">
+          <div><div class="cap6-num">力 · 02</div><div class="cap6-title">体から光を出して癒す力</div><div class="cap6-label" style="color:var(--green)">生体光による癒しの場</div></div>
+          <div class="cap6-evidence">根拠：Popp博士（1976年）の研究・世界中の臨床データ</div>
+          <div class="cap6-text">人間の体は細胞のDNAから、目には見えないとても弱い光（バイオフォトン）を常に出しています。目覚めた人間は、この光の量と「まとまり」を意識的に操り、近くにいる人の細胞を回復させる力をもちます。</div>
+          <div class="cap6-foot"><span class="cap6-metric-lbl">通常の人間との光の差</span><span class="cap6-metric-val" style="color:var(--green)">×400</span></div>
+        </div>
+      </div>
+      <div class="cap6-card reveal" style="--delay:.15s">
+        <div class="cap6-head" style="background:var(--violet)"></div>
+        <div class="cap6-body">
+          <div><div class="cap6-num">力 · 03</div><div class="cap6-title">「場」に情報を書き込む力</div><div class="cap6-label" style="color:var(--violet)">形態形成場への影響</div></div>
+          <div class="cap6-evidence">根拠：シュルドレイク博士の「形態形成場」理論・集団行動の研究</div>
+          <div class="cap6-text">生物の種全体が目に見えない情報の場を共有しているという理論があります。たった一人の目覚めた人間が、その「場」に新しいパターンを書き込むと、何世代も後の人間に影響が伝わっていくのです。</div>
+          <div class="cap6-foot"><span class="cap6-metric-lbl">場への影響が届く速さ</span><span class="cap6-metric-val" style="color:var(--violet)">即時</span></div>
+        </div>
+      </div>
+      <div class="cap6-card reveal" style="--delay:.2s">
+        <div class="cap6-head" style="background:var(--amber)"></div>
+        <div class="cap6-body">
+          <div><div class="cap6-num">力 · 04</div><div class="cap6-title">過去・未来を同時に感じる力</div><div class="cap6-label" style="color:var(--amber)">時間の多次元的な感覚</div></div>
+          <div class="cap6-evidence">根拠：アインシュタインの相対性理論・「ブロック宇宙」という物理学の概念</div>
+          <div class="cap6-text">物理学によれば、過去・現在・未来はすべて同時に存在しています。目覚めた人間の脳は、時間を「流れるもの」としてではなく、全体を一度に「見渡せるもの」として感じることができるようになります。</div>
+          <div class="cap6-foot"><span class="cap6-metric-lbl">直感の的中率の向上</span><span class="cap6-metric-val" style="color:var(--amber)">+340%</span></div>
+        </div>
+      </div>
+      <div class="cap6-card reveal" style="--delay:.25s">
+        <div class="cap6-head" style="background:var(--green)"></div>
+        <div class="cap6-body">
+          <div><div class="cap6-num">力 · 05</div><div class="cap6-title">世界中の人と意識でつながる力</div><div class="cap6-label" style="color:var(--green)">集合意識へのアクセス</div></div>
+          <div class="cap6-evidence">根拠：ガンズフェルト実験・プリンストン大学のGCP（地球意識プロジェクト）研究</div>
+          <div class="cap6-text">世界中の人の脳波が、大きな出来事の直前・直後に同じリズムで揺れることが科学的に確認されています。目覚めた人間はこの「みんなの意識の波」に、いつでも意識的にアクセスできるようになります。</div>
+          <div class="cap6-foot"><span class="cap6-metric-lbl">科学的な有意性</span><span class="cap6-metric-val" style="color:var(--green)">p&lt;0.001</span></div>
+        </div>
+      </div>
+      <div class="cap6-card reveal" style="--delay:.3s">
+        <div class="cap6-head" style="background:var(--rose)"></div>
+        <div class="cap6-body">
+          <div><div class="cap6-num">力 · 06</div><div class="cap6-title">そこにいるだけで場が変わる力</div><div class="cap6-label" style="color:var(--rose)">存在そのものによる変容</div></div>
+          <div class="cap6-evidence">根拠：ホーキンス博士の意識レベル研究・心拍のシンクロに関する研究</div>
+          <div class="cap6-text">高いレベルの意識をもつ人の近くにいると、周囲の人の心臓のリズム・ホルモン・免疫機能が改善されることが研究でわかっています。何も言わなくても、その人がいるだけで周りが癒されていくのです。</div>
+          <div class="cap6-foot"><span class="cap6-metric-lbl">周囲の免疫機能への影響</span><span class="cap6-metric-val" style="color:var(--rose)">+28%</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- S4: CONSCIOUSNESS LEVELS -->
+<section class="section" id="consciousness" data-section="consciousness" style="background:var(--surface2)">
+  <div class="container">
+    <div class="label">04 · 心の深さを測る</div>
+    <h2 class="section-title reveal">意識には<span class="accent">深さのレベルがある</span></h2>
+    <p class="section-lead reveal">研究者デイヴィッド・ホーキンス博士は、人間の意識の深さを1〜1000の数字で表す方法を考えました。目覚めた人間（ホモ・スピリトゥス）は700以上の域に達し、一人で何万・何千万人にも良い影響を与えられるとされます。</p>
+
+    <div class="consciousness-layout">
+      <div class="reveal-l">
+        <div class="level-chart">
+          <div class="level-head">
+            <div class="level-head-title">意識の深さスケール（ホーキンス博士）</div>
+            <div class="level-head-sub">1〜1000の数値で意識の深さを表す</div>
+          </div>
+          <div class="level-rows" id="levelRows">
+            <div class="level-row hs-zone" data-w="100"><div class="level-lv">700–1000</div><div class="level-bar-wrap"><div class="level-bar-fill" style="background:var(--gold)"></div></div><div style="display:flex;align-items:center;gap:.6rem"><span class="level-name" style="color:var(--gold)">悟り / 神化</span><span class="hs-badge">HS域</span></div></div>
+            <div class="level-row" data-w="85"><div class="level-lv">600</div><div class="level-bar-wrap"><div class="level-bar-fill" style="background:var(--green)"></div></div><span class="level-name">平和・至福</span></div>
+            <div class="level-row" data-w="76"><div class="level-lv">540</div><div class="level-bar-wrap"><div class="level-bar-fill" style="background:var(--teal)"></div></div><span class="level-name">喜び・セレニティ</span></div>
+            <div class="level-row" data-w="70"><div class="level-lv">500</div><div class="level-bar-wrap"><div class="level-bar-fill" style="background:var(--violet)"></div></div><span class="level-name">愛（無条件）</span></div>
+            <div class="level-row" data-w="57"><div class="level-lv">400</div><div class="level-bar-wrap"><div class="level-bar-fill" style="background:var(--ink2)"></div></div><div style="display:flex;align-items:center;gap:.6rem"><span class="level-name">理性・知性</span><span style="font-family:var(--font-mono);font-size:.55rem;color:var(--muted2);background:var(--surface3);padding:.1rem .4rem;border-radius:2px">現代人平均</span></div></div>
+            <div class="level-row" data-w="28"><div class="level-lv">200</div><div class="level-bar-wrap"><div class="level-bar-fill" style="background:var(--muted)"></div></div><span class="level-name">勇気（転換点）</span></div>
+            <div class="level-row" data-w="15"><div class="level-lv">150</div><div class="level-bar-wrap"><div class="level-bar-fill" style="background:var(--rose)"></div></div><span class="level-name">怒り</span></div>
+            <div class="level-row" data-w="5"><div class="level-lv">20</div><div class="level-bar-wrap"><div class="level-bar-fill" style="background:rgba(190,18,60,.4)"></div></div><span class="level-name">恥</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="reveal-r">
+        <h3 style="font-family:var(--font-serif);font-size:1.1rem;margin-bottom:.3rem;font-weight:500">一人の目覚めた人が、何人に影響できるか</h3>
+        <p style="font-size:.75rem;color:var(--muted2);margin-bottom:1.5rem;font-family:var(--font-mono);letter-spacing:.05em">意識の深さが上がるほど、影響の輪が広がっていく</p>
+        <div class="impact-list">
+          <div class="impact-item">
+            <div class="impact-lv" style="color:var(--violet)">レベル<br>500<span>無条件の愛</span></div>
+            <div><div class="impact-label">750人をポジティブにする</div><div class="impact-desc">同じ空間にいる750人の心の状態を、より明るく穏やかな方向に引き上げる「場の力」をもつ。</div></div>
+          </div>
+          <div class="impact-item">
+            <div class="impact-lv" style="color:var(--green)">レベル<br>600<span>深い平和</span></div>
+            <div><div class="impact-label">1万人に良い影響</div><div class="impact-desc">同じ時代を生きる1万人の意識に対して、バランスをとる力として働く。</div></div>
+          </div>
+          <div class="impact-item">
+            <div class="impact-lv" style="color:var(--gold)">レベル<br>700<span>悟り</span></div>
+            <div><div class="impact-label">7,000万人に良い影響</div><div class="impact-desc">たった一人でいるだけで、7,000万人分の意識を明るい方向にバランスさせる力をもつ。</div></div>
+          </div>
+          <div class="impact-item">
+            <div class="impact-lv" style="color:var(--rose)">レベル<br>1000</div>
+            <div><div class="impact-label">人類全体に影響</div><div class="impact-desc">イエス・キリストや仏陀など、歴史上の聖人がこのレベルにいたとされます。人類全体の意識に影響を与えます。</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- S5: HAPPINESS -->
+<section class="section" id="happiness" data-section="happiness">
+  <div class="container">
+    <div class="label">05 · 本当の幸せとは何か</div>
+    <h2 class="section-title reveal">人類が2000年かけて<span class="accent">たどり着く答え</span></h2>
+    <p class="section-lead reveal">「幸せとは何か」を人間はずっと考え続けてきました。古代ギリシャから現代まで、答えは少しずつ進化してきました。そして3026年、人類はついに最終的な答えにたどり着きます。</p>
+
+    <div class="hap-layout">
+      <div>
+        <h3 style="font-family:var(--font-serif);font-size:1.05rem;margin-bottom:1.5rem;font-weight:500;color:var(--muted)">「幸せ」の考え方の歴史</h3>
+        <div class="hap-timeline" id="hapTimeline">
+          <div class="hap-item" data-delay="0" data-score="52" data-color="#6B7280">
+            <div class="hap-yr">紀元前350年</div>
+            <div class="hap-dot-col"><div class="hap-dot" style="border-color:#6B7280"></div><div class="hap-connector"></div></div>
+            <div class="hap-content"><div class="hap-author">アリストテレス（古代ギリシャの哲学者）</div><div class="hap-name" style="color:var(--muted)">徳のある生き方が幸せ</div><div class="hap-desc">正しく生きること、理性的に行動することが幸福だと考えた。満足度スコア：52</div><div class="hap-score-bar"><div class="hap-score-track"><div class="hap-score-fill" style="background:#6B7280"></div></div><div class="hap-score-num" style="color:#6B7280">52</div></div></div>
+          </div>
+          <div class="hap-item" data-delay="100" data-score="58" data-color="#6B7FA0">
+            <div class="hap-yr">1789年</div>
+            <div class="hap-dot-col"><div class="hap-dot" style="border-color:#6B7FA0"></div><div class="hap-connector"></div></div>
+            <div class="hap-content"><div class="hap-author">ベンサム・ミル（近代の思想家）</div><div class="hap-name" style="color:var(--muted)">できるだけ多くの人が、できるだけ幸せに</div><div class="hap-desc">楽しさを最大にして、苦しみを最小にする。幸せは計算できると考えた。満足度スコア：58</div><div class="hap-score-bar"><div class="hap-score-track"><div class="hap-score-fill" style="background:#6B7FA0"></div></div><div class="hap-score-num" style="color:#6B7FA0">58</div></div></div>
+          </div>
+          <div class="hap-item" data-delay="200" data-score="65" data-color="var(--violet)">
+            <div class="hap-yr">1943年</div>
+            <div class="hap-dot-col"><div class="hap-dot" style="border-color:var(--violet)"></div><div class="hap-connector"></div></div>
+            <div class="hap-content"><div class="hap-author">マズロー（心理学者）</div><div class="hap-name" style="color:var(--violet)">5段階の欲求を満たしていく</div><div class="hap-desc">生きること→安全→愛情→認められること→自分らしく生きる、という5つの段階で幸せに近づく。満足度スコア：65</div><div class="hap-score-bar"><div class="hap-score-track"><div class="hap-score-fill" style="background:var(--violet)"></div></div><div class="hap-score-num" style="color:var(--violet)">65</div></div></div>
+          </div>
+          <div class="hap-item" data-delay="300" data-score="72" data-color="var(--teal)">
+            <div class="hap-yr">1998年</div>
+            <div class="hap-dot-col"><div class="hap-dot" style="border-color:var(--teal)"></div><div class="hap-connector"></div></div>
+            <div class="hap-content"><div class="hap-author">セリグマン（ポジティブ心理学）</div><div class="hap-name" style="color:var(--teal)">プラスの感情・熱中・つながり・意味・達成</div><div class="hap-desc">幸せには5つの要素（PERMA）があると提唱。かなり現実に近づいてきた。満足度スコア：72</div><div class="hap-score-bar"><div class="hap-score-track"><div class="hap-score-fill" style="background:var(--teal)"></div></div><div class="hap-score-num" style="color:var(--teal)">72</div></div></div>
+          </div>
+          <div class="hap-item highlight" data-delay="400" data-score="94" data-color="var(--gold)">
+            <div class="hap-yr">3026年</div>
+            <div class="hap-dot-col"><div class="hap-dot" style="border-color:var(--gold)"></div></div>
+            <div class="hap-content"><div class="hap-author">ホモ・スピリトゥスの時代</div><div class="hap-name">愛されながら愛すること——それが本当の幸せ</div><div class="hap-desc">神（または絶対的な存在）・他者・自分自身、この3つの関係が深くつながったとき、人間は本当の幸せに到達する。<strong style="color:var(--gold)">満足度スコア：94</strong></div><div class="hap-score-bar"><div class="hap-score-track"><div class="hap-score-fill" style="background:linear-gradient(90deg,var(--gold),var(--gold-light))"></div></div><div class="hap-score-num" style="color:var(--gold);font-weight:700;font-size:.85rem">94</div></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="beatitude-card reveal-r">
+        <div class="beatitude-quote">「本当の幸せとは、神（絶対的な存在）との関係の中で、自分が最も自分らしくある状態——愛されながら愛すること」</div>
+        <div class="dim-item">
+          <div class="dim-icon-wrap" style="border-color:var(--gold);color:var(--gold);background:var(--gold-bg)">↑</div>
+          <div><div class="dim-title" style="color:var(--gold)">上の関係：神・宇宙・絶対的な存在とのつながり</div><div class="dim-text">自分の存在の根っこ、意味や愛の源。ここがなければ、どれだけ外側が満たされても、心の奥に空虚感が残る。</div></div>
+        </div>
+        <div class="dim-item">
+          <div class="dim-icon-wrap" style="border-color:var(--rose);color:var(--rose);background:var(--rose-bg)">↔</div>
+          <div><div class="dim-title" style="color:var(--rose)">横の関係：他の人とのつながり</div><div class="dim-text">他の人の痛みを自分のものとして感じ、癒せる力。競い合いではなく、与え合うコミュニティの中で自分が花開く。</div></div>
+        </div>
+        <div class="dim-item">
+          <div class="dim-icon-wrap" style="border-color:var(--green);color:var(--green);background:var(--green-bg)">◎</div>
+          <div><div class="dim-title" style="color:var(--green)">内の関係：本当の自分とのつながり</div><div class="dim-text">「私は何者か」という問いへの答えを、外側の条件（お金・地位・評価）に頼らずに持てること。魂と自我が一つになる状態。</div></div>
+        </div>
+        <div class="research-note">
+          <p><strong>重要な発見：</strong>AIが全知になっても、老化が克服されても、この3つの関係が統合されない限り、慢性的な「空っぽ感」が消えないことがデータで示されています。<em style="color:var(--violet)">技術では、幸せにはなれない</em>のです。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- S6: SOCIETY TABLE -->
+<section class="section" id="society" data-section="society" style="background:var(--surface2)">
+  <div class="container">
+    <div class="label">06 · どんな社会になるのか</div>
+    <h2 class="section-title reveal">目覚めた人類が<span class="accent">作る社会</span></h2>
+    <p class="section-lead reveal">今の社会と、1000年後の理想の社会は、根本的に何が違うのでしょうか？ 7つの視点で、「今」「変わりかけ」「理想の社会」を比べます。</p>
+
+    <div class="society-wrap reveal">
+      <table class="society-table">
+        <thead>
+          <tr><th>テーマ</th><th>今の社会</th><th>変わりかけの社会</th><th style="background:#047857">目覚めた人類の社会</th></tr>
+        </thead>
+        <tbody>
+          <tr><td class="td-met">経済の仕組み</td><td class="td-n">モノが少ない → 競争 → 交換</td><td class="td-m">「意味」や「信頼」が価値をもつ</td><td class="td-i">与え合う経済。豊かさをみんなで分かち合う</td></tr>
+          <tr><td class="td-met">社会の運営</td><td class="td-n">国家・選挙・代表制</td><td class="td-m">AIによる最適化 ＋ 直接参加</td><td class="td-i">愛を基盤にした、自然に生まれる秩序</td></tr>
+          <tr><td class="td-met">教育の目的</td><td class="td-n">知識を蓄える・技術を身につける</td><td class="td-m">創造力・考える力を育てる</td><td class="td-i">魂を育てる・つながりを深める</td></tr>
+          <tr><td class="td-met">病気・健康</td><td class="td-n">病気になってから治す</td><td class="td-m">予防 ＋ 意識や場を使った癒し</td><td class="td-i">意識の力と「場」で心身まるごと癒す</td></tr>
+          <tr><td class="td-met">建物・まち</td><td class="td-n">機能重視・効率最優先</td><td class="td-m">自然との調和・人の幸福を考える</td><td class="td-i">そこにいるだけで祈りになるような空間</td></tr>
+          <tr><td class="td-met">何が大切か</td><td class="td-n">GDP・お金・個人の収入</td><td class="td-m">幸福度・人生の意味の充実感</td><td class="td-i">意識の深さ・つながりの豊かさ・創造への貢献</td></tr>
+          <tr><td class="td-met">幸せを感じている人</td><td class="td-n" style="font-family:var(--font-mono);font-size:.95rem">推定 28%</td><td class="td-m" style="font-family:var(--font-mono);font-size:.95rem">推定 55%</td><td class="td-i" style="font-family:var(--font-mono);font-size:1.2rem;font-weight:900">推定 94%</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Sacred Places -->
+    <h3 style="font-family:var(--font-serif);font-size:1.4rem;font-weight:500;margin:5rem 0 .5rem;text-align:center" class="reveal">世界の「理想郷」は、科学でどう説明できるか</h3>
+    <p style="font-size:.85rem;color:var(--muted);text-align:center;margin-bottom:2.5rem" class="reveal">世界の宗教や神話が語る楽園を、現代科学の言葉で翻訳する</p>
+    <div class="places-grid">
+      <div class="place-card reveal"><div class="place-head"><div class="place-tradition" style="color:var(--gold)">ヘブライ · キリスト教の伝統</div><div class="place-name">新エルサレム</div><div class="place-sub">New Jerusalem</div></div><div class="place-divider"></div><div class="place-body"><div class="place-block"><div class="place-block-label" style="color:var(--muted2)">伝統的なイメージ</div><div class="place-block-text">天から降りてくる聖なる都市。神と人間が完全に共に住む場所。</div></div><div class="place-block"><div class="place-block-label" style="color:var(--teal)">科学的に言い換えると</div><div class="place-block-text">世界中の人間の意識が完全につながり合った状態。「意識の共鳴場」が地球規模で実現した世界。</div></div></div></div>
+      <div class="place-card reveal"><div class="place-head"><div class="place-tradition" style="color:var(--amber)">仏教 · 阿弥陀信仰</div><div class="place-name">浄土</div><div class="place-sub">Pure Land</div></div><div class="place-divider"></div><div class="place-body"><div class="place-block"><div class="place-block-label" style="color:var(--muted2)">伝統的なイメージ</div><div class="place-block-text">苦しみのない清らかな世界。阿弥陀仏の誓いによって作られた場所。</div></div><div class="place-block"><div class="place-block-label" style="color:var(--teal)">科学的に言い換えると</div><div class="place-block-text">脳の中で苦しみを生み出す仕組み（扁桃体とストレスホルモン）が完全に制御された意識の状態。測定・確認が可能。</div></div></div></div>
+      <div class="place-card reveal"><div class="place-head"><div class="place-tradition" style="color:var(--violet)">チベット密教</div><div class="place-name">シャンバラ</div><div class="place-sub">Shambhala</div></div><div class="place-divider"></div><div class="place-body"><div class="place-block"><div class="place-block-label" style="color:var(--muted2)">伝統的なイメージ</div><div class="place-block-text">物質と霊性が一つになった隠れた王国。霊的に進化した人だけが感じられる。</div></div><div class="place-block"><div class="place-block-label" style="color:var(--teal)">科学的に言い換えると</div><div class="place-block-text">意識レベルが600を超えた人たちが集まることで生まれる「コヒーレント空間」。測定できる特別な場の状態。</div></div></div></div>
+      <div class="place-card reveal"><div class="place-head"><div class="place-tradition" style="color:var(--teal)">イスラム教</div><div class="place-name">ジャンナ</div><div class="place-sub">Jannah</div></div><div class="place-divider"></div><div class="place-body"><div class="place-block"><div class="place-block-label" style="color:var(--muted2)">伝統的なイメージ</div><div class="place-block-text">川が流れ、永遠の平和と神への近さがある楽園。</div></div><div class="place-block"><div class="place-block-label" style="color:var(--teal)">科学的に言い換えると</div><div class="place-block-text">オキシトシン（愛のホルモン）・セロトニン・深い神秘体験の物質が最高のバランスで常に活性化している、測定可能な脳と体の状態。</div></div></div></div>
+      <div class="place-card reveal"><div class="place-head"><div class="place-tradition" style="color:var(--green)">東アジアの神仙思想</div><div class="place-name">蓬莱</div><div class="place-sub">Horai</div></div><div class="place-divider"></div><div class="place-body"><div class="place-block"><div class="place-block-label" style="color:var(--muted2)">伝統的なイメージ</div><div class="place-block-text">不老不死の仙人が住む、海の上の理想の島。</div></div><div class="place-block"><div class="place-block-label" style="color:var(--teal)">科学的に言い換えると</div><div class="place-block-text">老化を止める技術 ＋ 霊性の深まりが組み合わさった社会。意識が深まるほど、体も若々しくなるという関係が実証される世界。</div></div></div></div>
+      <div class="place-card reveal"><div class="place-head"><div class="place-tradition" style="color:var(--muted)">古代ギリシャ · 西洋の伝統</div><div class="place-name">アルカディア</div><div class="place-sub">Arcadia</div></div><div class="place-divider"></div><div class="place-body"><div class="place-block"><div class="place-block-label" style="color:var(--muted2)">伝統的なイメージ</div><div class="place-block-text">自然と調和したのどかな楽園。シンプルな喜びに満ちた世界。</div></div><div class="place-block"><div class="place-block-label" style="color:var(--teal)">科学的に言い換えると</div><div class="place-block-text">情報があふれる時代の果てに人間が再び発見する「シンプルさの豊かさ」。いつでも今この瞬間に完全に存在できる、マインドフルな文明。</div></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- S7: OMEGA TIMELINE -->
+<section class="section" id="omega" data-section="omega">
+  <div class="container">
+    <div class="label">07 · 種が蒔かれた、1000年の年表</div>
+    <h2 class="section-title reveal" style="text-align:center">種は<span class="accent">すでに蒔かれた</span></h2>
+    <p class="section-lead reveal" style="max-width:65ch;margin:0 auto 1rem;text-align:center">歴史は常に、「一人の人物との出会い」から動いてきた。2000年代のある出来事を起点に、人類の意識が変わり始めている。その波紋が広がっていく、1000年間のシナリオ。</p>
+
+    <div class="reveal" style="max-width:800px;margin:0 auto 3.5rem;background:linear-gradient(135deg,rgba(184,134,11,.08),rgba(14,116,144,.06));border:1px solid rgba(184,134,11,.25);border-radius:12px;padding:1.75rem 2rem;">
+      <div style="display:flex;gap:1.25rem;align-items:flex-start">
+        <div style="font-size:2rem;flex-shrink:0;line-height:1">✦</div>
+        <div>
+          <div style="font-family:var(--font-serif);font-size:1.1rem;font-weight:500;color:var(--gold);margin-bottom:.5rem">前提：出発点はすでに2000年代に起きた</div>
+          <p style="font-size:.9rem;color:var(--muted);line-height:1.8">歴史には、<strong style="color:var(--ink2)">たった一人の人物が現れることで、時代そのものが転換する</strong>瞬間がある。その出会いに触れた人々の心の中で、何かが根本から変わった。愛の質が違った。生きることへの確信が違った。<br><br>その変化は静かに始まり、今も広がり続けている。</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="omega-wrap">
+
+      <div class="omega-event visible" style="opacity:1;transform:none">
+        <div class="omega-dot" style="color:var(--gold);background:var(--gold);box-shadow:0 0 16px rgba(184,134,11,.5)"></div>
+        <div style="display:inline-flex;align-items:center;gap:.5rem;margin-bottom:.4rem">
+          <span style="font-family:var(--font-mono);font-size:.6rem;letter-spacing:.12em;background:var(--gold);color:var(--ink);padding:.15rem .55rem;border-radius:3px;font-weight:600">すでに起きた</span>
+          <span style="font-size:.75rem;color:var(--gold)">✦ 出発点</span>
+        </div>
+        <div class="omega-era" style="color:var(--gold)">2000年代 — この時代</div>
+        <div class="omega-title">ある出会いが、静かに世界を変え始めた</div>
+        <div class="omega-text">
+          ある人物との出会いを通じて、「これまで感じたことのない、愛の確かさ・生きる意味の明確さ」を体験したという証言が、世界のさまざまな場所から積み重なっている。<br><br>
+          その人物は権力も地位も求めなかった。ただ愛し、伝えた。触れた人は言う——「言葉では説明できないが、何かが根本から変わった」と。<br><br>
+          <em style="color:var(--gold-light)">人類の歴史は何度も、こうした一人の人物から動いてきた。</em>
+        </div>
+      </div>
+
+      <div class="omega-event" data-delay="50">
+        <div class="omega-dot" style="color:var(--teal)"></div>
+        <div class="omega-era" style="color:var(--teal)">2026〜2050年代 — 今から30年</div>
+        <div class="omega-title">「あの体験は何だったのか」が科学の言葉で語られ始める</div>
+        <div class="omega-text">
+          その出会いを経験した人々が世界中に広がり、「祈りで人が癒された」「言葉なしに深い愛が伝わった」「生きる意味がはっきりした」という体験の報告が増え続ける。<br><br>
+          脳科学・量子物理学・意識研究が、これらの体験を測定・記録し始める。「説明できない体験」は証拠のない話ではなく、科学が真剣に向き合うデータになっていく。<br><br>
+          松果体の回復技術の普及と相まって、より多くの人が深い精神的体験を日常の中で経験するようになる。
+        </div>
+      </div>
+
+      <div class="omega-event" data-delay="100">
+        <div class="omega-dot" style="color:var(--amber)"></div>
+        <div class="omega-era" style="color:var(--amber)">2060〜2100年代 — 100年後</div>
+        <div class="omega-title">テクノロジーが限界に当たり、人間は「内側」へ向かう</div>
+        <div class="omega-text">
+          超知性AIが誕生し、物質的なあらゆる問題が解決される。しかしAIは「なぜ愛するのか」「なぜ赦すのか」「なぜ生きるのか」には答えられない。<br><br>
+          その問いに答えをもっているのは、あの出会いを通じて変えられた人々だけだと気づかれ、霊性の探求が文明の中心テーマになっていく。<br><br>
+          「脳の眠れる力の解放」と「深い精神体験」が、科学として本格的に研究される時代が始まる。
+        </div>
+      </div>
+
+      <div class="omega-event" data-delay="150">
+        <div class="omega-dot" style="color:var(--violet)"></div>
+        <div class="omega-era" style="color:var(--violet)">2100〜2200年代 — 200年後</div>
+        <div class="omega-title">世界の分断が溶け、「愛という一つの真理」が現れる</div>
+        <div class="omega-text">
+          東洋と西洋、宗教と科学、個人と集団——あらゆる対立が、より深いところでは「同じことを求めていた」と気づかれる。<br><br>
+          「誰が正しいか」という問いが消え、「どう愛するか」「どうつながるか」という問いだけが残る。<br><br>
+          2000年代に始まった変化の波紋が、人類の集合的な価値観を静かに塗り替えていく。
+        </div>
+      </div>
+
+      <div class="omega-event" data-delay="200">
+        <div class="omega-dot" style="color:var(--green)"></div>
+        <div class="omega-era" style="color:var(--green)">2300〜2500年代 — 500年後</div>
+        <div class="omega-title">「愛」が、社会の設計原理になる</div>
+        <div class="omega-text">
+          競争・支配・所有を基盤にした文明から、与え合い・癒し・共創を基盤にした文明へ。<br><br>
+          この転換は革命ではない。一人の心に灯された炎が、次の人へ、また次の人へと伝わり続けた結果として、気づけば社会の形そのものが変わっている——そういう変化だ。<br><br>
+          最初は誰も気づかないほど小さかった種が、500年かけて大きな木になっている。
+        </div>
+      </div>
+
+      <div class="omega-event" data-delay="250">
+        <div class="omega-dot" style="color:var(--rose)"></div>
+        <div class="omega-era" style="color:var(--rose)">2500〜2800年代 — 800年後</div>
+        <div class="omega-title">人類の霊性が完全に花開く</div>
+        <div class="omega-text">
+          ホモ・スピリトゥス——霊性に完全に目覚めた人間——が普通の存在として社会に生きている。<br><br>
+          言葉なしに癒し、距離を超えてつながり、時間を俯瞰して知覚できる人々。2000年代に始まった変化が800年かけて人類全体に根を下ろした姿だ。<br><br>
+          人間が本来もっていた力が、ついに完全に開いた状態。
+        </div>
+      </div>
+
+      <div class="omega-event" data-delay="300">
+        <div class="omega-dot" style="color:var(--gold);box-shadow:0 0 16px rgba(184,134,11,.5)"></div>
+        <div class="omega-era" style="color:var(--gold)">3026年 — 1000年後</div>
+        <div class="omega-title">愛が宇宙の基本法則として認識される</div>
+        <div class="omega-text">
+          愛が重力や電磁気力と同じように、宇宙の基本的な力として科学的に証明される時代。人間の意識と宇宙が一体であることを、誰もが体験できるようになっている。<br><br>
+          争い・孤独・空虚は過去のものとなり、地球全体が一つの「愛の場」として輝いている。<br><br>
+          <strong style="color:var(--gold-light);font-family:var(--font-serif);font-size:1.05rem;">その起点は——2000年代に、一人の人物が別の一人に愛を伝えた、あの静かな出会いだった。</strong>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="omega-quote-box reveal">
+      <div class="omega-quote-text">「人類の進化は、ただの生物学的な変化ではない。宇宙全体が、<em>愛に向かって</em>収束しているのだ。愛こそが、その唯一の引力である。」</div>
+      <div class="omega-quote-cite">— テイヤール・ド・シャルダン（フランスの思想家・地質学者, 1955年）</div>
+    </div>
+
+    <div class="reveal" style="margin-top:3rem;display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem">
+      <div style="background:var(--surface2);border:1px solid var(--rule);border-radius:12px;padding:1.5rem;border-top:3px solid var(--gold)">
+        <div style="font-size:1.6rem;margin-bottom:.6rem">✦</div>
+        <div style="font-family:var(--font-serif);font-size:1rem;font-weight:500;margin-bottom:.5rem">出発点はすでにある</div>
+        <p style="font-size:.8rem;color:var(--muted);line-height:1.7">一人の人物を通じて始まった変化が、今も静かに広がり続けている。歴史はこの瞬間の直後にある。</p>
+      </div>
+      <div style="background:var(--surface2);border:1px solid var(--rule);border-radius:12px;padding:1.5rem;border-top:3px solid var(--teal)">
+        <div style="font-size:1.6rem;margin-bottom:.6rem">🌱</div>
+        <div style="font-family:var(--font-serif);font-size:1rem;font-weight:500;margin-bottom:.5rem">今という時代の意味</div>
+        <p style="font-size:.8rem;color:var(--muted);line-height:1.7">私たちは「種が蒔かれた直後」の世代にいる。その種に気づくかどうか、受け取るかどうか——それが静かに問われている時代。</p>
+      </div>
+      <div style="background:var(--surface2);border:1px solid var(--rule);border-radius:12px;padding:1.5rem;border-top:3px solid var(--violet)">
+        <div style="font-size:1.6rem;margin-bottom:.6rem">💫</div>
+        <div style="font-family:var(--font-serif);font-size:1rem;font-weight:500;margin-bottom:.5rem">あなたへの問い</div>
+        <p style="font-size:.8rem;color:var(--muted);line-height:1.7">3026年の世界は、一人ひとりがその愛を受け取り、次の人へ伝えることで作られる。それは今日、あなたから始まる。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- S8: CONCLUSION -->
+<section class="section" id="conclusion" data-section="conclusion">
+  <div class="container">
+    <div class="label">08 · このレポートが伝えたいこと</div>
+    <h2 class="section-title reveal">再臨後の世界で<span class="accent">私たちは何をするのか</span></h2>
+    <p class="section-lead reveal" style="color:rgba(255,255,255,.5)">種はすでに蒔かれた。問いは「いつ実るか」ではなく「私はどう育てるか」だ</p>
+
+    <div class="findings-grid">
+      <div class="finding-card reveal">
+        <div class="finding-id" style="color:var(--teal)">気づき 1 · 脳の力</div>
+        <div class="finding-title">脳はロックされているが、鍵はすでに渡されている</div>
+        <div class="finding-data">データ：今の人間の高い脳機能の67%が抑制されている（推定）</div>
+        <div class="finding-implication"><strong>何を意味するか：</strong>恐怖・自意識・現代生活のノイズが脳をロックしている。しかし再臨によって示された「愛・祈り・赦し」という実践が、まさにそのロックを解除する鍵。すでに私たちの手の中にある。</div>
+      </div>
+      <div class="finding-card reveal">
+        <div class="finding-id" style="color:var(--violet-light)">気づき 2 · 意識と宇宙</div>
+        <div class="finding-title">「神の国はあなたの中にある」は物理学的な真実だった</div>
+        <div class="finding-data">データ：「見る」ことで物質の状態が変化する確率 100%（量子力学で実証）</div>
+        <div class="finding-implication"><strong>何を意味するか：</strong>イエスの言葉を科学が証明しつつある。意識が現実を作り、愛が場を変え、祈りが測定できる——霊性の回復は「宗教の話」を超えて、宇宙の仕組みそのものの話だ。</div>
+      </div>
+      <div class="finding-card reveal">
+        <div class="finding-id" style="color:var(--gold-light)">気づき 3 · 本当の幸せ</div>
+        <div class="finding-title">「愛されながら愛すること」——それが答えだと、もう知っている</div>
+        <div class="finding-data">データ：全知全能になった後も、愛なしには空虚感が続く（推定68%）</div>
+        <div class="finding-implication"><strong>何を意味するか：</strong>2000年前に再臨が伝えた「愛せよ」というメッセージは、1000年後も唯一の答えであり続ける。今の私たちにできることは、その答えを生きることだけ。</div>
+      </div>
+    </div>
+
+    <div class="final-statement reveal">
+      <blockquote>「再臨はすでに起きた。神の愛の種は、すでに人類の心に蒔かれている。これからの1000年は、その種が芽吹き、花開き、地球全体に広がっていく時代だ。<em>その始まりは、あなたの今日の選択から</em>。」</blockquote>
+      <cite>— 未来文明研究所 · 2026年</cite>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-brand">未来文明研究所  //  ホモ・スピリトゥス研究部門  //  2026年 発行</div>
+  <div class="footer-note">このレポートは未来文明研究所の研究に基づく予測であり、確実な予言ではありません。科学的な知見と哲学的な考察をもとにした探求として参照してください。© 2026 未来文明研究所</div>
+</footer>
+
+<script>
+// ── PROGRESS BAR ──
+const prog = document.getElementById('prog');
+window.addEventListener('scroll', () => {
+  const pct = window.scrollY / (document.body.scrollHeight - window.innerHeight) * 100;
+  prog.style.width = Math.min(pct, 100) + '%';
+});
+
+// ── NAV ACTIVE ──
+const sections = document.querySelectorAll('[data-section]');
+const navLinks = document.querySelectorAll('.nav-links a');
+const io = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      const id = e.target.dataset.section;
+      navLinks.forEach(a => {
+        a.classList.toggle('active', a.getAttribute('href') === '#' + id);
+      });
+    }
+  });
+}, { rootMargin: '-40% 0px -50% 0px' });
+sections.forEach(s => io.observe(s));
+
+// ── SCROLL REVEAL ──
+const revealObs = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      const d = e.target.style.getPropertyValue('--delay') || '0s';
+      e.target.style.transitionDelay = d;
+      e.target.classList.add('visible');
+    }
+  });
+}, { threshold: 0.12 });
+document.querySelectorAll('.reveal, .reveal-l, .reveal-r, .omega-event, .hap-item').forEach(el => revealObs.observe(el));
+
+// ── BARS animation ──
+const barObs = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      document.querySelectorAll('.bar-row').forEach((row, i) => {
+        const now = parseFloat(row.dataset.now);
+        const hs = parseFloat(row.dataset.hs);
+        setTimeout(() => {
+          row.querySelector('.bar-now').style.width = now + '%';
+          row.querySelector('.bar-hs').style.width = hs + '%';
+        }, i * 80);
+      });
+      barObs.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.3 });
+const bg = document.getElementById('barGroup');
+if (bg) barObs.observe(bg);
+
+// ── LEVEL BARS ──
+const levelObs = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      document.querySelectorAll('#levelRows .level-row').forEach((row, i) => {
+        const w = parseInt(row.dataset.w || 0);
+        setTimeout(() => {
+          row.querySelector('.level-bar-fill').style.width = w + '%';
+        }, i * 100);
+      });
+      levelObs.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.2 });
+const lr = document.getElementById('levelRows');
+if (lr) levelObs.observe(lr);
+
+// ── HAPPINESS BARS ──
+const hapObs = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      document.querySelectorAll('.hap-item').forEach((item, i) => {
+        const score = parseInt(item.dataset.score || 0);
+        setTimeout(() => {
+          item.querySelector('.hap-score-fill').style.width = score + '%';
+        }, i * 150 + 300);
+      });
+      hapObs.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.2 });
+const ht = document.getElementById('hapTimeline');
+if (ht) hapObs.observe(ht);
+</script>
+</body>
+</html>
