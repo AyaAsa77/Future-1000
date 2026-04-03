@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="ホモ・スピリトゥス — 1000年後、人類はどう進化するのか？脳の眠れる力・霊性の覚醒・愛という宇宙の法則を、やさしい言葉で解説します。">
-<title>ホモ・スピリトゥス — 1000年後、人類はどう変わるのか？</title>
+<meta name="description" content="Homo Spiritus — How will humanity evolve 1,000 years from now? An accessible exploration of the brain's latent power, spiritual awakening, and love as a cosmic law.">
+<title>Homo Spiritus — How Will Humanity Change in 1,000 Years?</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;600;700&family=Noto+Sans+JP:wght@300;400;500&family=Cormorant+Garamond:ital,wght@0,300;0,500;1,300;1,400&family=DM+Mono:wght@300;400&display=swap" rel="stylesheet">
@@ -679,6 +679,24 @@ footer{
 @media(max-width:480px){
   .cap6-grid{grid-template-columns:1fr}
 }
+
+/* ─── LANG TOGGLE ─── */
+#langToggle {
+  display: flex; align-items: center; gap: .5rem;
+  font-family: var(--font-mono); font-size: .7rem; letter-spacing: .1em;
+  background: none; border: 1px solid rgba(201,168,76,.35);
+  color: var(--gold); padding: .32rem .85rem; border-radius: var(--r);
+  cursor: pointer; transition: all .2s; white-space: nowrap; flex-shrink: 0;
+}
+#langToggle:hover { background: rgba(201,168,76,.08); border-color: var(--gold); }
+#langToggle svg { width: 13px; height: 13px; fill: none; stroke: currentColor; stroke-width: 1.8; }
+/* hide / show lang elements */
+[data-lang="en"] { display: none; }
+html[lang="en"] [data-lang="ja"] { display: none; }
+html[lang="en"] [data-lang="en"] { display: block; }
+html[lang="en"] span[data-lang="en"] { display: inline; }
+html[lang="en"] span[data-lang="ja"] { display: none; }
+
 </style>
 </head>
 <body>
@@ -693,20 +711,24 @@ footer{
         <svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="4"/><circle cx="8" cy="8" r="7" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
       </div>
       <div class="nav-brand-text">
-        <strong>未来文明研究所</strong>
-        人類の次の一歩を考える
+        <strong><span data-lang="ja"><span data-lang="ja">未来文明研究所</span><span data-lang="en">Future Civilization Institute</span></span><span data-lang="en">Future Civilization Institute</span></strong>
+        <span data-lang="ja">人類の次の一歩を考える</span><span data-lang="en">Exploring humanity's next step</span>
       </div>
     </a>
     <ul class="nav-links">
-      <li><a href="#locked">眠れる脳</a></li>
-      <li><a href="#neuro">科学的根拠</a></li>
-      <li><a href="#capabilities">目覚めると？</a></li>
-      <li><a href="#consciousness">意識の深さ</a></li>
-      <li><a href="#happiness">本当の幸せ</a></li>
-      <li><a href="#society">理想の社会</a></li>
-      <li><a href="#omega">未来年表</a></li>
-      <li><a href="#conclusion">まとめ</a></li>
+      <li><a href="#locked"><span data-lang="ja">眠れる脳</span><span data-lang="en">The Dormant Brain</span></a></li>
+      <li><a href="#neuro"><span data-lang="ja">科学的根拠</span><span data-lang="en">Science</span></a></li>
+      <li><a href="#capabilities"><span data-lang="ja">目覚めると？</span><span data-lang="en">When Awakened</span></a></li>
+      <li><a href="#consciousness"><span data-lang="ja">意識の深さ</span><span data-lang="en">Consciousness</span></a></li>
+      <li><a href="#happiness"><span data-lang="ja">本当の幸せ</span><span data-lang="en">True Happiness</span></a></li>
+      <li><a href="#society"><span data-lang="ja">理想の社会</span><span data-lang="en">Ideal Society</span></a></li>
+      <li><a href="#omega"><span data-lang="ja">未来年表</span><span data-lang="en">Future Timeline</span></a></li>
+      <li><a href="#conclusion"><span data-lang="ja">まとめ</span><span data-lang="en">Conclusion</span></a></li>
     </ul>
+    <button id="langToggle" onclick="toggleLang()" title="Switch Language">
+      <svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.5"/><path d="M8 1.5C8 1.5 5.5 4 5.5 8s2.5 6.5 2.5 6.5M8 1.5C8 1.5 10.5 4 10.5 8S8 14.5 8 14.5M1.5 8h13"/></svg>
+      <span data-lang="ja">EN</span><span data-lang="en">JA</span>
+    </button>
   </div>
 </nav>
 
@@ -717,29 +739,29 @@ footer{
   <div class="hero-grid">
     <div class="hero-left">
       <div class="hero-eyebrow">
-        <span>未来文明研究所</span> 2026年発行 · 1000年後への希望のレポート
+        <span><span data-lang="ja">未来文明研究所</span><span data-lang="en">Future Civilization Institute</span></span> <span data-lang="ja">2026年発行 · 1000年後への希望のレポート</span><span data-lang="en">Published 2026 · A Report of Hope for 1000 Years Ahead</span>
       </div>
       <h1 class="hero-h1">
         Homo<br><em>Spiritus</em>
       </h1>
-      <p class="hero-desc">人間は、まだほとんど目覚めていない——脳に眠る力が開き、愛が宇宙の法則となるとき、人類はどう変わるのか。1000年後への、希望の予測レポートです。</p>
+      <p class="hero-desc"><span data-lang="ja">人間は、まだほとんど目覚めていない——脳に眠る力が開き、愛が宇宙の法則となるとき、人類はどう変わるのか。1000年後への、希望の予測レポートです。</span><span data-lang="en">Humanity has barely begun to awaken — when the brain's sleeping power opens and love becomes the law of the universe, how will we change? A forecast report of hope for 1000 years ahead.</span></p>
       <a href="#locked" class="hero-cta">
-        読んでみる
+        <span data-lang="ja">読んでみる</span><span data-lang="en">Read the Report</span>
         <svg viewBox="0 0 16 16"><path d="M8 1l7 7-7 7M1 8h14"/></svg>
       </a>
     </div>
     <div class="hero-right">
       <div class="kpi-card">
         <div class="kpi-val" style="color:#F87171">2–10<span style="font-size:1.4rem">%</span></div>
-        <div class="kpi-label">今の人間が意識的に使っている脳の割合<br><span style="font-size:.7rem;opacity:.5">残りは眠ったまま、まだ使われていない</span></div>
+        <div class="kpi-label"><span data-lang="ja">今の人間が意識的に使っている脳の割合</span><span data-lang="en">Proportion of brain consciously used today</span><br><span style="font-size:.7rem;opacity:.5"><span data-lang="ja">残りは眠ったまま、まだ使われていない</span><span data-lang="en">The rest remains dormant — untapped potential</span></span></div>
       </div>
       <div class="kpi-card">
         <div class="kpi-val" style="color:#34D399">100<span style="font-size:1.4rem">%</span></div>
-        <div class="kpi-label">霊性が目覚めたとき、解放される脳の力（推定）<br><span style="font-size:.7rem;opacity:.5">人間が本来もっているはずの潜在能力</span></div>
+        <div class="kpi-label"><span data-lang="ja">霊性が目覚めたとき、解放される脳の力（推定）</span><span data-lang="en">Brain capacity unlocked when spirituality awakens (est.)</span><br><span style="font-size:.7rem;opacity:.5"><span data-lang="ja">人間が本来もっているはずの潜在能力</span><span data-lang="en">The latent power humans were born with</span></span></div>
       </div>
       <div class="kpi-card">
         <div class="kpi-val" style="color:#FCD34D">∞</div>
-        <div class="kpi-label">宇宙とつながる意識の可能性<br><span style="font-size:.7rem;opacity:.5">量子物理学が示す、意識と宇宙の深いつながり</span></div>
+        <div class="kpi-label"><span data-lang="ja">宇宙とつながる意識の可能性</span><span data-lang="en">Possibility of consciousness connecting with the universe</span><br><span style="font-size:.7rem;opacity:.5"><span data-lang="ja">量子物理学が示す、意識と宇宙の深いつながり</span><span data-lang="en">The deep link between mind and cosmos shown by quantum physics</span></span></div>
       </div>
     </div>
   </div>
@@ -749,20 +771,20 @@ footer{
 <div class="intro-band">
   <div class="intro-band-inner">
     <div class="intro-item">
-      <div class="intro-item-label">発行</div>
+      <div class="intro-item-label"><span data-lang="ja">発行</span><span data-lang="en">Published</span></div>
       <div class="intro-item-val">未来文明研究所</div>
     </div>
     <div class="intro-item">
-      <div class="intro-item-label">対象の時代</div>
-      <div class="intro-item-val">西暦 3026年（今から約1000年後）</div>
+      <div class="intro-item-label"><span data-lang="ja">対象の時代</span><span data-lang="en">Target Era</span></div>
+      <div class="intro-item-val"><span data-lang="ja">西暦 3026年（今から約1000年後）</span><span data-lang="en">Year 3026 AD (approx. 1000 years from now)</span></div>
     </div>
     <div class="intro-item">
-      <div class="intro-item-label">テーマ</div>
-      <div class="intro-item-val">脳科学 · 宇宙物理学 · 社会のかたち</div>
+      <div class="intro-item-label"><span data-lang="ja"><span data-lang="ja">テーマ</span><span data-lang="en">Theme</span></span><span data-lang="en">Themes</span></div>
+      <div class="intro-item-val"><span data-lang="ja">脳科学 · 宇宙物理学 · 社会のかたち</span><span data-lang="en">Neuroscience · Quantum Physics · Social Design</span></div>
     </div>
     <div class="intro-item">
-      <div class="intro-item-label">対象読者</div>
-      <div class="intro-item-val">どなたでも · 専門知識不要</div>
+      <div class="intro-item-label"><span data-lang="ja">対象読者</span><span data-lang="en">For</span></div>
+      <div class="intro-item-val"><span data-lang="ja">どなたでも · 専門知識不要</span><span data-lang="en">Everyone · No expertise required</span></div>
     </div>
   </div>
 </div>
@@ -770,66 +792,66 @@ footer{
 <!-- S1: LOCKED BRAIN -->
 <section class="section" id="locked" data-section="locked">
   <div class="container">
-    <div class="label">01 · 眠れる脳</div>
-    <h2 class="section-title reveal">あなたの脳は、まだ<span class="accent">眠っている</span></h2>
-    <p class="section-lead reveal">人間の脳は本来、もっとずっと大きな力をもっています。でも今の私たちは、その力のほんの一部しか使えていません。なぜでしょうか？ そして、目覚めたらどうなるのでしょうか？</p>
+    <div class="label"><span data-lang="ja">01 · 眠れる脳</span><span data-lang="en">01 · The Dormant Brain</span></div>
+    <h2 class="section-title reveal"><span data-lang="ja">あなたの脳は、まだ</span><span data-lang="en">Your brain is still </span><span class="accent"><span data-lang="ja">眠っている</span><span data-lang="en">asleep</span></span></h2>
+    <p class="section-lead reveal"><span data-lang="ja">人間の脳は本来、もっとずっと大きな力をもっています。でも今の私たちは、その力のほんの一部しか使えていません。なぜでしょうか？ そして、目覚めたらどうなるのでしょうか？</span><span data-lang="en">The human brain has far greater potential than we realize. Yet today we use only a fraction of it. Why? And what happens when it truly awakens?</span></p>
 
     <div class="brain-layout">
       <!-- Left: bar chart -->
       <div class="reveal-l">
-        <h3 style="font-family:var(--font-serif);font-size:1.1rem;margin-bottom:.3rem;font-weight:500">脳の力くらべ：今 vs. 目覚めたとき</h3>
-        <p style="font-size:.75rem;color:var(--muted2);margin-bottom:1.5rem;font-family:var(--font-mono);letter-spacing:.05em">赤＝現在 / 青＝ホモ・スピリトゥス（推定）</p>
+        <h3 style="font-family:var(--font-serif);font-size:1.1rem;margin-bottom:.3rem;font-weight:500"><span data-lang="ja">脳の力くらべ：今 vs. 目覚めたとき</span><span data-lang="en">Brain Power: Now vs. Awakened</span></h3>
+        <p style="font-size:.75rem;color:var(--muted2);margin-bottom:1.5rem;font-family:var(--font-mono);letter-spacing:.05em"><span data-lang="ja">赤＝現在 / 青＝ホモ・スピリトゥス（推定）</span><span data-lang="en">Red = Now / Blue = Homo Spiritus (est.)</span></p>
         <div class="bar-group" id="barGroup">
-          <div class="bar-row" data-now="8" data-hs="95"><span class="bar-key">思考・判断</span><div class="bar-track"><div class="bar-now"></div><div class="bar-hs"></div></div><span class="bar-val">95%</span></div>
-          <div class="bar-row" data-now="3" data-hs="88"><span class="bar-key">直感・予感</span><div class="bar-track"><div class="bar-now"></div><div class="bar-hs"></div></div><span class="bar-val">88%</span></div>
-          <div class="bar-row" data-now="15" data-hs="92"><span class="bar-key">人への共感</span><div class="bar-track"><div class="bar-now"></div><div class="bar-hs"></div></div><span class="bar-val">92%</span></div>
-          <div class="bar-row" data-now="2" data-hs="85"><span class="bar-key">深い気づき</span><div class="bar-track"><div class="bar-now"></div><div class="bar-hs"></div></div><span class="bar-val">85%</span></div>
-          <div class="bar-row" data-now="1" data-hs="78"><span class="bar-key">みんなとつながる力</span><div class="bar-track"><div class="bar-now"></div><div class="bar-hs"></div></div><span class="bar-val">78%</span></div>
-          <div class="bar-row" data-now="0" data-hs="70"><span class="bar-key">宇宙とつながる力</span><div class="bar-track"><div class="bar-now"></div><div class="bar-hs"></div></div><span class="bar-val">70%</span></div>
+          <div class="bar-row" data-now="8" data-hs="95"><span class="bar-key"><span data-lang="ja">思考・判断</span><span data-lang="en">Thinking & Judgment</span></span><div class="bar-track"><div class="bar-now"></div><div class="bar-hs"></div></div><span class="bar-val">95%</span></div>
+          <div class="bar-row" data-now="3" data-hs="88"><span class="bar-key"><span data-lang="ja">直感・予感</span><span data-lang="en">Intuition & Foresight</span></span><div class="bar-track"><div class="bar-now"></div><div class="bar-hs"></div></div><span class="bar-val">88%</span></div>
+          <div class="bar-row" data-now="15" data-hs="92"><span class="bar-key"><span data-lang="ja">人への共感</span><span data-lang="en">Empathy</span></span><div class="bar-track"><div class="bar-now"></div><div class="bar-hs"></div></div><span class="bar-val">92%</span></div>
+          <div class="bar-row" data-now="2" data-hs="85"><span class="bar-key"><span data-lang="ja">深い気づき</span><span data-lang="en">Deep Perception</span></span><div class="bar-track"><div class="bar-now"></div><div class="bar-hs"></div></div><span class="bar-val">85%</span></div>
+          <div class="bar-row" data-now="1" data-hs="78"><span class="bar-key"><span data-lang="ja">みんなとつながる力</span><span data-lang="en">Collective Connection</span></span><div class="bar-track"><div class="bar-now"></div><div class="bar-hs"></div></div><span class="bar-val">78%</span></div>
+          <div class="bar-row" data-now="0" data-hs="70"><span class="bar-key"><span data-lang="ja">宇宙とつながる力</span><span data-lang="en">Cosmic Connection</span></span><div class="bar-track"><div class="bar-now"></div><div class="bar-hs"></div></div><span class="bar-val">70%</span></div>
         </div>
         <div class="bar-legend">
-          <span><div class="leg-dot" style="background:var(--rose)"></div>今の人間</span>
-          <span><div class="leg-dot" style="background:var(--teal)"></div>目覚めた人間（推定）</span>
+          <span><div class="leg-dot" style="background:var(--rose)"></div><span data-lang="ja"><span data-lang="ja">今の人間</span><span data-lang="en">Today's Human</span></span><span data-lang="en">Present Human</span></span>
+          <span><div class="leg-dot" style="background:var(--teal)"></div><span data-lang="ja">目覚めた人間（推定）</span><span data-lang="en">Awakened Human (est.)</span></span>
         </div>
       </div>
 
       <!-- Right: mechanisms -->
       <div class="reveal-r">
-        <h3 style="font-family:var(--font-serif);font-size:1.1rem;margin-bottom:1rem;font-weight:500">なぜ眠っているのか？ 4つの理由</h3>
+        <h3 style="font-family:var(--font-serif);font-size:1.1rem;margin-bottom:1rem;font-weight:500"><span data-lang="ja">なぜ眠っているのか？ 4つの理由</span><span data-lang="en">Why Is It Asleep? 4 Key Reasons</span></h3>
         <div class="mech-grid">
           <div class="mech-item">
             <div class="mech-num" style="background:rgba(190,18,60,.1);color:var(--rose);border:1px solid rgba(190,18,60,.25)">①</div>
             <div class="mech-body">
-              <div class="mech-title">「怖い」という気持ちが脳をロックする</div>
-              <div class="mech-sub">扁桃体の過活性化</div>
-              <div class="mech-desc">不安や恐怖を感じるとき、脳は「生き延びること」だけに集中してしまいます。そのせいで、高い思考力や感性が働かなくなります。現代人の脳はほぼ慢性的にこの状態にあります。</div>
+              <div class="mech-title"><span data-lang="ja">「怖い」という気持ちが脳をロックする</span><span data-lang="en">"Fear" locks the brain</span></div>
+              <div class="mech-sub"><span data-lang="ja">扁桃体の過活性化</span><span data-lang="en">Amygdala Hyperactivation</span></div>
+              <div class="mech-desc"><span data-lang="ja">不安や恐怖を感じるとき、脳は「生き延びること」だけに集中してしまいます。そのせいで、高い思考力や感性が働かなくなります。現代人の脳はほぼ慢性的にこの状態にあります。</span><span data-lang="en">When we feel fear or anxiety, the brain focuses only on survival — blocking higher thinking and sensitivity. Most modern humans are chronically in this state.</span></div>
             </div>
             <div class="mech-badge" style="color:var(--rose)">67%</div>
           </div>
           <div class="mech-item">
             <div class="mech-num" style="background:rgba(146,64,14,.1);color:var(--amber);border:1px solid rgba(146,64,14,.25)">②</div>
             <div class="mech-body">
-              <div class="mech-title">「自分」を守るために壁をつくる</div>
-              <div class="mech-sub">自我防衛と境界固定</div>
-              <div class="mech-desc">「自分」と「他の人」をはっきり分けようとすることで、深いつながりや共感の力が遮られてしまいます。まるで心の壁が、脳の力を閉じ込めているようです。</div>
+              <div class="mech-title"><span data-lang="ja">「自分」を守るために壁をつくる</span><span data-lang="en">"Self-protection" builds walls</span></div>
+              <div class="mech-sub"><span data-lang="ja">自我防衛と境界固定</span><span data-lang="en">Ego Defense Mechanism</span></div>
+              <div class="mech-desc"><span data-lang="ja">「自分」と「他の人」をはっきり分けようとすることで、深いつながりや共感の力が遮られてしまいます。まるで心の壁が、脳の力を閉じ込めているようです。</span><span data-lang="en">By rigidly separating "self" from "others," we block deep connection and empathy — as if a wall of ego imprisons the brain's true power.</span></div>
             </div>
             <div class="mech-badge" style="color:var(--amber)">54%</div>
           </div>
           <div class="mech-item">
             <div class="mech-num" style="background:rgba(91,33,182,.1);color:var(--violet);border:1px solid rgba(91,33,182,.25)">③</div>
             <div class="mech-body">
-              <div class="mech-title">脳の奥にある「魂のスイッチ」が固まっている</div>
-              <div class="mech-sub">松果体の石灰化</div>
-              <div class="mech-desc">脳の中心に「松果体」という小さな器官があります。哲学者デカルトが「魂の座」と呼んだ場所です。現代の生活習慣（添加物・電磁波・ストレス）により、成人の83%でこれが固まってしまっています。</div>
+              <div class="mech-title"><span data-lang="ja">脳の奥にある「魂のスイッチ」が固まっている</span><span data-lang="en">The brain's "soul switch" has calcified</span></div>
+              <div class="mech-sub"><span data-lang="ja">松果体の石灰化</span><span data-lang="en">Pineal Calcification</span></div>
+              <div class="mech-desc"><span data-lang="ja">脳の中心に「松果体」という小さな器官があります。哲学者デカルトが「魂の座」と呼んだ場所です。現代の生活習慣（添加物・電磁波・ストレス）により、成人の83%でこれが固まってしまっています。</span><span data-lang="en">At the brain's center lies the pineal gland — what Descartes called "the seat of the soul." Modern lifestyle (additives, electromagnetic fields, stress) has caused it to calcify in 83% of adults.</span></div>
             </div>
             <div class="mech-badge" style="color:var(--violet)">83%</div>
           </div>
           <div class="mech-item">
             <div class="mech-num" style="background:rgba(14,116,144,.1);color:var(--teal);border:1px solid rgba(14,116,144,.25)">④</div>
             <div class="mech-body">
-              <div class="mech-title">スマホのせいで、深く考えられなくなっている</div>
-              <div class="mech-sub">情報過多による注意力の低下</div>
-              <div class="mech-desc">2000年ごろと比べて、人間が一つのことに集中できる時間は40%も短くなっています。常に通知が来る環境では、脳が深く休まる時間がなく、本来の力を発揮できません。</div>
+              <div class="mech-title"><span data-lang="ja">スマホのせいで、深く考えられなくなっている</span><span data-lang="en">Smartphones are fragmenting our attention</span></div>
+              <div class="mech-sub"><span data-lang="ja">情報過多による注意力の低下</span><span data-lang="en">Attention Fragmentation</span></div>
+              <div class="mech-desc"><span data-lang="ja">2000年ごろと比べて、人間が一つのことに集中できる時間は40%も短くなっています。常に通知が来る環境では、脳が深く休まる時間がなく、本来の力を発揮できません。</span><span data-lang="en">Since 2000, our average attention span has dropped 40%. In a world of constant notifications, the brain never gets the deep rest it needs to unlock its real power.</span></div>
             </div>
             <div class="mech-badge" style="color:var(--teal)">8秒</div>
           </div>
@@ -842,45 +864,45 @@ footer{
 <!-- S2: NEUROSCIENCE -->
 <section class="section" id="neuro" data-section="neuro" style="background:var(--surface2)">
   <div class="container">
-    <div class="label">02 · 科学が証明していること</div>
-    <h2 class="section-title reveal">脳科学と宇宙物理学が<span class="accent">同じことを言っている</span></h2>
-    <p class="section-lead reveal">「霊性」は宗教の話だけではありません。最新の脳科学や量子物理学の研究が、人間の意識のすごさをどんどん明らかにしています。科学と霊性は、実は同じ真実を指しているのです。</p>
+    <div class="label"><span data-lang="ja">02 · 科学が証明していること</span><span data-lang="en">02 · What Science Proves</span></div>
+    <h2 class="section-title reveal"><span data-lang="ja">脳科学と宇宙物理学が</span><span data-lang="en">Neuroscience and quantum physics </span><span class="accent"><span data-lang="ja">同じことを言っている</span><span data-lang="en">are saying the same thing</span></span></h2>
+    <p class="section-lead reveal"><span data-lang="ja">「霊性」は宗教の話だけではありません。最新の脳科学や量子物理学の研究が、人間の意識のすごさをどんどん明らかにしています。科学と霊性は、実は同じ真実を指しているのです。</span><span data-lang="en">"Spirituality" is not just a religious concept. Cutting-edge neuroscience and quantum physics are continually revealing the extraordinary nature of human consciousness. Science and spirituality point to the same truth.</span></p>
 
     <div class="neuro-grid reveal">
       <div class="neuro-col">
         <div class="neuro-col-head">
-          <div class="neuro-col-title">脳の中の「第三の目」</div>
-          <div class="neuro-col-sub">松果体（しょうかたい）について</div>
+          <div class="neuro-col-title"><span data-lang="ja">脳の中の「第三の目」</span><span data-lang="en">The "Third Eye" in the Brain</span></div>
+          <div class="neuro-col-sub"><span data-lang="ja">松果体（しょうかたい）について</span><span data-lang="en">About the Pineal Gland</span></div>
         </div>
         <div class="neuro-items">
-          <div class="neuro-item"><div class="neuro-kw" style="background:rgba(91,33,182,.1);color:var(--violet)">神秘体験</div><div class="neuro-text">脳の中心にある小さな器官で、深い瞑想や臨死体験のときに特別な物質（DMT）を出します</div></div>
-          <div class="neuro-item"><div class="neuro-kw" style="background:rgba(91,33,182,.1);color:var(--violet)">石灰化</div><div class="neuro-text">現代人の83%でこの器官が固まってしまっており、機能が落ちています。回復すれば意識が広がる可能性があります</div></div>
-          <div class="neuro-item"><div class="neuro-kw" style="background:rgba(91,33,182,.1);color:var(--violet)">光を感じる</div><div class="neuro-text">目と同じくらい光に敏感な構造をもっており、「内なる光」を感じる仕組みの謎に関係しています</div></div>
-          <div class="neuro-item"><div class="neuro-kw" style="background:rgba(91,33,182,.1);color:var(--violet)">磁場を受信</div><div class="neuro-text">磁石の結晶を含んでいることがわかっており、地球や宇宙の磁場を直接受け取るアンテナかもしれません</div></div>
+          <div class="neuro-item"><div class="neuro-kw" style="background:rgba(91,33,182,.1);color:var(--violet)"><span data-lang="ja">神秘体験</span><span data-lang="en">Mystical Experience</span></div><div class="neuro-text"><span data-lang="ja">脳の中心にある小さな器官で、深い瞑想や臨死体験のときに特別な物質（DMT）を出します</span><span data-lang="en">A tiny organ at the brain's center that releases a special substance (DMT) during deep meditation and near-death experiences</span></div></div>
+          <div class="neuro-item"><div class="neuro-kw" style="background:rgba(91,33,182,.1);color:var(--violet)"><span data-lang="ja">石灰化</span><span data-lang="en">Calcification</span></div><div class="neuro-text"><span data-lang="ja">現代人の83%でこの器官が固まってしまっており、機能が落ちています。回復すれば意識が広がる可能性があります</span><span data-lang="en">83% of modern adults have calcification here, reducing function. Recovery may expand consciousness significantly</span></div></div>
+          <div class="neuro-item"><div class="neuro-kw" style="background:rgba(91,33,182,.1);color:var(--violet)"><span data-lang="ja">光を感じる</span><span data-lang="en">Light Sensitivity</span></div><div class="neuro-text"><span data-lang="ja">目と同じくらい光に敏感な構造をもっており、「内なる光」を感じる仕組みの謎に関係しています</span><span data-lang="en">Its structure is as light-sensitive as the retina — possibly related to the mystery of "inner light" perception</span></div></div>
+          <div class="neuro-item"><div class="neuro-kw" style="background:rgba(91,33,182,.1);color:var(--violet)"><span data-lang="ja">磁場を受信</span><span data-lang="en">Magnetic Reception</span></div><div class="neuro-text"><span data-lang="ja">磁石の結晶を含んでいることがわかっており、地球や宇宙の磁場を直接受け取るアンテナかもしれません</span><span data-lang="en">It contains magnetic crystals — it may act as an antenna directly receiving Earth's and cosmic magnetic fields</span></div></div>
         </div>
       </div>
       <div class="neuro-col">
         <div class="neuro-col-head">
-          <div class="neuro-col-title">「何もしていない」ときこそ、脳は深く働く</div>
-          <div class="neuro-col-sub">デフォルトモードネットワーク（DMN）</div>
+          <div class="neuro-col-title"><span data-lang="ja">「何もしていない」ときこそ、脳は深く働く</span><span data-lang="en">The brain works deepest when "doing nothing"</span></div>
+          <div class="neuro-col-sub"><span data-lang="ja">デフォルトモードネットワーク（DMN）</span><span data-lang="en">Default Mode Network (DMN)</span></div>
         </div>
         <div class="neuro-items">
-          <div class="neuro-item"><div class="neuro-kw" style="background:rgba(14,116,144,.1);color:var(--teal)">働き</div><div class="neuro-text">ぼーっとしているとき、脳の奥深くにあるネットワークが活発になります。直感・共感・創造性の中心です</div></div>
-          <div class="neuro-item"><div class="neuro-kw" style="background:rgba(14,116,144,.1);color:var(--teal)">瞑想の力</div><div class="neuro-text">8週間の瞑想で、記憶や学習に関わる脳の部分（海馬）が平均5%大きくなることが、ハーバード大学の研究でわかっています</div></div>
-          <div class="neuro-item"><div class="neuro-kw" style="background:rgba(14,116,144,.1);color:var(--teal)">悟りの状態</div><div class="neuro-text">長年瞑想を続けた人の脳は、普通の人と根本的に違うパターンを示します。まるで別の次元で動いているようです</div></div>
-          <div class="neuro-item"><div class="neuro-kw" style="background:rgba(14,116,144,.1);color:var(--teal)">共鳴する脳</div><div class="neuro-text">深い祈りの場に集まった人たちの脳波が、互いに同期（シンクロ）することが研究でわかっています</div></div>
+          <div class="neuro-item"><div class="neuro-kw" style="background:rgba(14,116,144,.1);color:var(--teal)"><span data-lang="ja">働き</span><span data-lang="en">Function</span></div><div class="neuro-text"><span data-lang="ja">ぼーっとしているとき、脳の奥深くにあるネットワークが活発になります。直感・共感・創造性の中心です</span><span data-lang="en">When daydreaming, a deep brain network activates — the center of intuition, empathy, and creativity</span></div></div>
+          <div class="neuro-item"><div class="neuro-kw" style="background:rgba(14,116,144,.1);color:var(--teal)"><span data-lang="ja">瞑想の力</span><span data-lang="en">Power of Meditation</span></div><div class="neuro-text"><span data-lang="ja">8週間の瞑想で、記憶や学習に関わる脳の部分（海馬）が平均5%大きくなることが、ハーバード大学の研究でわかっています</span><span data-lang="en">Harvard research shows 8 weeks of meditation grows the hippocampus (memory & learning) by 5% on average</span></div></div>
+          <div class="neuro-item"><div class="neuro-kw" style="background:rgba(14,116,144,.1);color:var(--teal)"><span data-lang="ja">悟りの状態</span><span data-lang="en">State of Enlightenment</span></div><div class="neuro-text"><span data-lang="ja">長年瞑想を続けた人の脳は、普通の人と根本的に違うパターンを示します。まるで別の次元で動いているようです</span><span data-lang="en">The brains of long-term meditators show fundamentally different patterns — as if operating in another dimension</span></div></div>
+          <div class="neuro-item"><div class="neuro-kw" style="background:rgba(14,116,144,.1);color:var(--teal)"><span data-lang="ja">共鳴する脳</span><span data-lang="en">Resonating Brains</span></div><div class="neuro-text"><span data-lang="ja">深い祈りの場に集まった人たちの脳波が、互いに同期（シンクロ）することが研究でわかっています</span><span data-lang="en">Research shows brain waves of people gathered in deep prayer synchronize with each other</span></div></div>
         </div>
       </div>
       <div class="neuro-col">
         <div class="neuro-col-head">
-          <div class="neuro-col-title">「見るだけ」で、現実が変わる</div>
-          <div class="neuro-col-sub">量子力学が示す意識の力</div>
+          <div class="neuro-col-title"><span data-lang="ja">「見るだけ」で、現実が変わる</span><span data-lang="en">"Just looking" changes reality</span></div>
+          <div class="neuro-col-sub"><span data-lang="ja">量子力学が示す意識の力</span><span data-lang="en">The Power of Consciousness in Quantum Mechanics</span></div>
         </div>
         <div class="neuro-items">
-          <div class="neuro-item"><div class="neuro-kw" style="background:rgba(184,134,11,.1);color:var(--gold)">観察者効果</div><div class="neuro-text">物理学者ホイーラーが発見。「見ている」という行為そのものが、物質の状態を決定します——「参加型宇宙」の概念</div></div>
-          <div class="neuro-item"><div class="neuro-kw" style="background:rgba(184,134,11,.1);color:var(--gold)">二重スリット実験</div><div class="neuro-text">有名な実験で、粒子は「誰かが見ているか」によって全く違う動きをします。意識が物質に影響を与えるのです</div></div>
-          <div class="neuro-item"><div class="neuro-kw" style="background:rgba(184,134,11,.1);color:var(--gold)">量子もつれ</div><div class="neuro-text">遠く離れた粒子が瞬時につながる現象。これがテレパシーや集合意識の物理的な仕組みかもしれません</div></div>
-          <div class="neuro-item"><div class="neuro-kw" style="background:rgba(184,134,11,.1);color:var(--gold)">ホログラム宇宙</div><div class="neuro-text">物理学者ボームが提唱。物質は意識から生まれる「深い秩序」の表れであり、宇宙はホログラムのようなものかもしれません</div></div>
+          <div class="neuro-item"><div class="neuro-kw" style="background:rgba(184,134,11,.1);color:var(--gold)"><span data-lang="ja">観察者効果</span><span data-lang="en">Observer Effect</span></div><div class="neuro-text"><span data-lang="ja">物理学者ホイーラーが発見。「見ている」という行為そのものが、物質の状態を決定します——「参加型宇宙」の概念</span><span data-lang="en">Discovered by physicist Wheeler: the act of "observing" itself determines the state of matter — the "Participatory Universe"</span></div></div>
+          <div class="neuro-item"><div class="neuro-kw" style="background:rgba(184,134,11,.1);color:var(--gold)"><span data-lang="ja">二重スリット実験</span><span data-lang="en">Double-Slit Experiment</span></div><div class="neuro-text"><span data-lang="ja">有名な実験で、粒子は「誰かが見ているか」によって全く違う動きをします。意識が物質に影響を与えるのです</span><span data-lang="en">In this famous experiment, particles behave completely differently depending on whether they're being watched. Consciousness affects matter.</span></div></div>
+          <div class="neuro-item"><div class="neuro-kw" style="background:rgba(184,134,11,.1);color:var(--gold)"><span data-lang="ja">量子もつれ</span><span data-lang="en">Quantum Entanglement</span></div><div class="neuro-text"><span data-lang="ja">遠く離れた粒子が瞬時につながる現象。これがテレパシーや集合意識の物理的な仕組みかもしれません</span><span data-lang="en">Distant particles connect instantaneously — this may be the physical basis of telepathy and collective consciousness</span></div></div>
+          <div class="neuro-item"><div class="neuro-kw" style="background:rgba(184,134,11,.1);color:var(--gold)"><span data-lang="ja">ホログラム宇宙</span><span data-lang="en">Holographic Universe</span></div><div class="neuro-text"><span data-lang="ja">物理学者ボームが提唱。物質は意識から生まれる「深い秩序」の表れであり、宇宙はホログラムのようなものかもしれません</span><span data-lang="en">Proposed by physicist Bohm: matter is an expression of a "deeper order" arising from consciousness — the universe may be holographic</span></div></div>
         </div>
       </div>
     </div>
@@ -891,81 +913,81 @@ footer{
 <section class="section" id="capabilities" data-section="capabilities">
   <div class="container">
     <div class="label">03 · 目覚めたら、どうなるのか</div>
-    <h2 class="section-title reveal">霊性が目覚めると<span class="accent">こんな力が開く</span></h2>
+    <h2 class="section-title reveal"><span data-lang="ja">霊性が目覚めると</span><span data-lang="en">When spirituality awakens, </span><span class="accent"><span data-lang="ja">こんな力が開く</span><span data-lang="en">these powers emerge</span></span></h2>
     <p class="section-lead reveal">ホモ・スピリトゥス（精神的に目覚めた人間）は、今の人間と何が違うのでしょうか？6つの能力で、「今」「変わりかけ」「完全に目覚めたとき」を比べてみます。</p>
 
     <div class="matrix-wrap reveal">
       <table class="matrix-table">
         <thead>
           <tr>
-            <th>能力</th><th>今の人間</th><th>目覚め始め</th><th style="background:#0E3A4A">完全に目覚めたとき</th><th>なぜそうなるのか</th>
+            <th><span data-lang="ja">能力</span><span data-lang="en">Ability</span></th><th>今の人間</th><th><span data-lang="ja">目覚め始め</span><span data-lang="en">Transitioning</span></th><th style="background:#0E3A4A"><span data-lang="ja">完全に目覚めたとき</span><span data-lang="en">Fully Awakened</span></th><th><span data-lang="ja">なぜそうなるのか</span><span data-lang="en">Mechanism</span></th>
           </tr>
         </thead>
         <tbody>
-          <tr><td class="td-domain" style="color:var(--teal)">感じる力</td><td class="td-now">目・耳・鼻など5感だけ</td><td class="td-mid">磁場や微細なエネルギーを感じ始める</td><td class="td-hs">地球全体の生命のエネルギーを感じる</td><td class="td-mech">脳の「魂の座」が回復する</td></tr>
-          <tr><td class="td-domain" style="color:var(--teal)">時間の感覚</td><td class="td-now">過去→現在→未来という一方通行</td><td class="td-mid">「なんとなく」わかることが増える</td><td class="td-hs">過去・現在・未来を同時に感じる</td><td class="td-mech">脳の深部ネットワークが多次元化</td></tr>
-          <tr><td class="td-domain" style="color:var(--teal)">物質への影響</td><td class="td-now">体を動かすことだけ</td><td class="td-mid">意識で観察することで現象に影響</td><td class="td-hs">祈りや念で物理現象を動かせる</td><td class="td-mech">量子物理学的な意識の作用が拡大</td></tr>
-          <tr><td class="td-domain" style="color:var(--teal)">つながる力</td><td class="td-now">言葉や表情だけ</td><td class="td-mid">気持ちや直感が直接伝わる</td><td class="td-hs">言葉なしで意識が完全につながる</td><td class="td-mech">脳波が同期・「場」の共鳴</td></tr>
-          <tr><td class="td-domain" style="color:var(--teal)">宇宙との接続</td><td class="td-now">ほぼ遮断されている</td><td class="td-mid">深い瞑想のときだけ感じる</td><td class="td-hs">いつでも意識的に宇宙とつながれる</td><td class="td-mech">松果体と量子もつれが連動</td></tr>
-          <tr><td class="td-domain" style="color:var(--teal)">癒す力・創る力</td><td class="td-now">道具に頼るだけ</td><td class="td-mid">自分の体から出る光で自他を癒す</td><td class="td-hs">存在するだけで周りの場を変える</td><td class="td-mech">体から出る微弱光を意識で操る</td></tr>
+          <tr><td class="td-domain" style="color:var(--teal)"><span data-lang="ja">感じる力</span><span data-lang="en">Sensory Power</span></td><td class="td-now"><span data-lang="ja">目・耳・鼻など5感だけ</span><span data-lang="en">5 senses only</span></td><td class="td-mid"><span data-lang="ja">磁場や微細なエネルギーを感じ始める</span><span data-lang="en">Begins sensing electromagnetic fields</span></td><td class="td-hs"><span data-lang="ja">地球全体の生命のエネルギーを感じる</span><span data-lang="en">Perceives life energy of the entire planet</span></td><td class="td-mech"><span data-lang="ja">脳の「魂の座」が回復する</span><span data-lang="en">Pineal gland restored</span></td></tr>
+          <tr><td class="td-domain" style="color:var(--teal)"><span data-lang="ja">時間の感覚</span><span data-lang="en">Sense of Time</span></td><td class="td-now"><span data-lang="ja">過去→現在→未来という一方通行</span><span data-lang="en">Linear: past → present → future</span></td><td class="td-mid"><span data-lang="ja">「なんとなく」わかることが増える</span><span data-lang="en">Intuitive knowing increases</span></td><td class="td-hs"><span data-lang="ja">過去・現在・未来を同時に感じる</span><span data-lang="en">Perceives past, present, future simultaneously</span></td><td class="td-mech"><span data-lang="ja">脳の深部ネットワークが多次元化</span><span data-lang="en">Deep brain network becomes multidimensional</span></td></tr>
+          <tr><td class="td-domain" style="color:var(--teal)"><span data-lang="ja">物質への影響</span><span data-lang="en">Influence on Matter</span></td><td class="td-now"><span data-lang="ja">体を動かすことだけ</span><span data-lang="en">Only physical movement</span></td><td class="td-mid"><span data-lang="ja">意識で観察することで現象に影響</span><span data-lang="en">Observation affects phenomena</span></td><td class="td-hs"><span data-lang="ja">祈りや念で物理現象を動かせる</span><span data-lang="en">Prayer and intention move physical events</span></td><td class="td-mech"><span data-lang="ja">量子物理学的な意識の作用が拡大</span><span data-lang="en">Quantum-level consciousness expands</span></td></tr>
+          <tr><td class="td-domain" style="color:var(--teal)"><span data-lang="ja">つながる力</span><span data-lang="en">Connection Power</span></td><td class="td-now"><span data-lang="ja">言葉や表情だけ</span><span data-lang="en">Words and expression only</span></td><td class="td-mid"><span data-lang="ja">気持ちや直感が直接伝わる</span><span data-lang="en">Feelings and intuition transfer directly</span></td><td class="td-hs"><span data-lang="ja">言葉なしで意識が完全につながる</span><span data-lang="en">Consciousness connects without words</span></td><td class="td-mech"><span data-lang="ja">脳波が同期・「場」の共鳴</span><span data-lang="en">Brainwave sync / field resonance</span></td></tr>
+          <tr><td class="td-domain" style="color:var(--teal)"><span data-lang="ja">宇宙との接続</span><span data-lang="en">Cosmic Connection</span></td><td class="td-now"><span data-lang="ja">ほぼ遮断されている</span><span data-lang="en">Almost completely blocked</span></td><td class="td-mid"><span data-lang="ja">深い瞑想のときだけ感じる</span><span data-lang="en">Felt only in deep meditation</span></td><td class="td-hs"><span data-lang="ja">いつでも意識的に宇宙とつながれる</span><span data-lang="en">Always consciously connected to cosmos</span></td><td class="td-mech"><span data-lang="ja">松果体と量子もつれが連動</span><span data-lang="en">Pineal gland + quantum entanglement</span></td></tr>
+          <tr><td class="td-domain" style="color:var(--teal)"><span data-lang="ja">癒す力・創る力</span><span data-lang="en">Healing & Creative Power</span></td><td class="td-now"><span data-lang="ja">道具に頼るだけ</span><span data-lang="en">Dependent on tools only</span></td><td class="td-mid"><span data-lang="ja">自分の体から出る光で自他を癒す</span><span data-lang="en">Heals self and others with biophotons</span></td><td class="td-hs"><span data-lang="ja">存在するだけで周りの場を変える</span><span data-lang="en">Transforms surroundings by mere presence</span></td><td class="td-mech"><span data-lang="ja">体から出る微弱光を意識で操る</span><span data-lang="en">Consciously controls biophoton emission</span></td></tr>
         </tbody>
       </table>
     </div>
 
-    <h3 style="font-family:var(--font-serif);font-size:1.4rem;font-weight:500;margin:4rem 0 1rem;text-align:center" class="reveal">6つの力をもっと詳しく</h3>
+    <h3 style="font-family:var(--font-serif);font-size:1.4rem;font-weight:500;margin:4rem 0 1rem;text-align:center" class="reveal"><span data-lang="ja">6つの力をもっと詳しく</span><span data-lang="en">6 Powers in Depth</span></h3>
     <div class="cap6-grid">
       <div class="cap6-card reveal" style="--delay:.05s">
         <div class="cap6-head" style="background:var(--teal)"></div>
         <div class="cap6-body">
-          <div><div class="cap6-num">力 · 01</div><div class="cap6-title">「見る」だけで現実を作る力</div><div class="cap6-label" style="color:var(--teal)">量子観察による現実形成</div></div>
-          <div class="cap6-evidence">根拠：量子二重スリット実験・ホイーラーの「参加型宇宙」理論</div>
-          <div class="cap6-text">物理学の実験で証明済み。「見る」「観察する」という意識の働きが、物質の状態を決定します。目覚めた人間はこれを意図的にコントロールできるようになります。宇宙は「見る人」なしには成り立たないのです。</div>
-          <div class="cap6-foot"><span class="cap6-metric-lbl">観察による変化の確実性</span><span class="cap6-metric-val" style="color:var(--teal)">100%</span></div>
+          <div><div class="cap6-num"><span data-lang="ja">力 · 01</span><span data-lang="en">CAP · 01</span></div><div class="cap6-title"><span data-lang="ja">「見る」だけで現実を作る力</span><span data-lang="en">Creating Reality by "Observing"</span></div><div class="cap6-label" style="color:var(--teal)"><span data-lang="ja">量子観察による現実形成</span><span data-lang="en">Quantum Reality Co-Creation</span></div></div>
+          <div class="cap6-evidence"><span data-lang="ja">根拠：量子二重スリット実験・ホイーラーの「参加型宇宙」理論</span><span data-lang="en">Evidence: Quantum double-slit experiment · Wheeler's Participatory Universe</span></div>
+          <div class="cap6-text"><span data-lang="ja">物理学の実験で証明済み。「見る」「観察する」という意識の働きが、物質の状態を決定します。目覚めた人間はこれを意図的にコントロールできるようになります。宇宙は「見る人」なしには成り立たないのです。</span><span data-lang="en">Experimentally proven in physics: the act of "observing" determines the state of matter. Awakened humans can control this intentionally. The universe cannot exist without an observer.</span></div>
+          <div class="cap6-foot"><span class="cap6-metric-lbl"><span data-lang="ja">観察による変化の確実性</span><span data-lang="en">Certainty of observation-induced change</span></span><span class="cap6-metric-val" style="color:var(--teal)">100%</span></div>
         </div>
       </div>
       <div class="cap6-card reveal" style="--delay:.1s">
         <div class="cap6-head" style="background:var(--green)"></div>
         <div class="cap6-body">
-          <div><div class="cap6-num">力 · 02</div><div class="cap6-title">体から光を出して癒す力</div><div class="cap6-label" style="color:var(--green)">生体光による癒しの場</div></div>
-          <div class="cap6-evidence">根拠：Popp博士（1976年）の研究・世界中の臨床データ</div>
-          <div class="cap6-text">人間の体は細胞のDNAから、目には見えないとても弱い光（バイオフォトン）を常に出しています。目覚めた人間は、この光の量と「まとまり」を意識的に操り、近くにいる人の細胞を回復させる力をもちます。</div>
-          <div class="cap6-foot"><span class="cap6-metric-lbl">通常の人間との光の差</span><span class="cap6-metric-val" style="color:var(--green)">×400</span></div>
+          <div><div class="cap6-num"><span data-lang="ja">力 · 02</span><span data-lang="en">CAP · 02</span></div><div class="cap6-title"><span data-lang="ja">体から光を出して癒す力</span><span data-lang="en">Healing Through Biophoton Emission</span></div><div class="cap6-label" style="color:var(--green)"><span data-lang="ja">生体光による癒しの場</span><span data-lang="en">Biophoton Healing Field</span></div></div>
+          <div class="cap6-evidence"><span data-lang="ja">根拠：Popp博士（1976年）の研究・世界中の臨床データ</span><span data-lang="en">Evidence: Dr. Popp (1976) · Clinical data worldwide</span></div>
+          <div class="cap6-text"><span data-lang="ja">人間の体は細胞のDNAから、目には見えないとても弱い光（バイオフォトン）を常に出しています。目覚めた人間は、この光の量と「まとまり」を意識的に操り、近くにいる人の細胞を回復させる力をもちます。</span><span data-lang="en">The human body constantly emits ultra-weak light (biophotons) from DNA. Awakened humans can consciously control the quantity and coherence of this light to repair cells in those nearby.</span></div>
+          <div class="cap6-foot"><span class="cap6-metric-lbl"><span data-lang="ja">通常の人間との光の差</span><span data-lang="en">Difference in light vs. ordinary human</span></span><span class="cap6-metric-val" style="color:var(--green)">×400</span></div>
         </div>
       </div>
       <div class="cap6-card reveal" style="--delay:.15s">
         <div class="cap6-head" style="background:var(--violet)"></div>
         <div class="cap6-body">
-          <div><div class="cap6-num">力 · 03</div><div class="cap6-title">「場」に情報を書き込む力</div><div class="cap6-label" style="color:var(--violet)">形態形成場への影響</div></div>
-          <div class="cap6-evidence">根拠：シュルドレイク博士の「形態形成場」理論・集団行動の研究</div>
-          <div class="cap6-text">生物の種全体が目に見えない情報の場を共有しているという理論があります。たった一人の目覚めた人間が、その「場」に新しいパターンを書き込むと、何世代も後の人間に影響が伝わっていくのです。</div>
-          <div class="cap6-foot"><span class="cap6-metric-lbl">場への影響が届く速さ</span><span class="cap6-metric-val" style="color:var(--violet)">即時</span></div>
+          <div><div class="cap6-num"><span data-lang="ja">力 · 03</span><span data-lang="en">CAP · 03</span></div><div class="cap6-title"><span data-lang="ja">「場」に情報を書き込む力</span><span data-lang="en">Writing Information into the "Field"</span></div><div class="cap6-label" style="color:var(--violet)"><span data-lang="ja">形態形成場への影響</span><span data-lang="en">Morphic Field Influence</span></div></div>
+          <div class="cap6-evidence"><span data-lang="ja">根拠：シュルドレイク博士の「形態形成場」理論・集団行動の研究</span><span data-lang="en">Evidence: Dr. Sheldrake's morphic field theory · Group behavior research</span></div>
+          <div class="cap6-text"><span data-lang="ja">生物の種全体が目に見えない情報の場を共有しているという理論があります。たった一人の目覚めた人間が、その「場」に新しいパターンを書き込むと、何世代も後の人間に影響が伝わっていくのです。</span><span data-lang="en">There is a theory that all beings of a species share an invisible information field. A single awakened human writing new patterns into this field can influence people generations later.</span></div>
+          <div class="cap6-foot"><span class="cap6-metric-lbl"><span data-lang="ja">場への影響が届く速さ</span><span data-lang="en">Speed of field influence</span></span><span class="cap6-metric-val" style="color:var(--violet)">即時</span></div>
         </div>
       </div>
       <div class="cap6-card reveal" style="--delay:.2s">
         <div class="cap6-head" style="background:var(--amber)"></div>
         <div class="cap6-body">
-          <div><div class="cap6-num">力 · 04</div><div class="cap6-title">過去・未来を同時に感じる力</div><div class="cap6-label" style="color:var(--amber)">時間の多次元的な感覚</div></div>
-          <div class="cap6-evidence">根拠：アインシュタインの相対性理論・「ブロック宇宙」という物理学の概念</div>
-          <div class="cap6-text">物理学によれば、過去・現在・未来はすべて同時に存在しています。目覚めた人間の脳は、時間を「流れるもの」としてではなく、全体を一度に「見渡せるもの」として感じることができるようになります。</div>
-          <div class="cap6-foot"><span class="cap6-metric-lbl">直感の的中率の向上</span><span class="cap6-metric-val" style="color:var(--amber)">+340%</span></div>
+          <div><div class="cap6-num"><span data-lang="ja">力 · 04</span><span data-lang="en">CAP · 04</span></div><div class="cap6-title"><span data-lang="ja">過去・未来を同時に感じる力</span><span data-lang="en">Sensing Past & Future Simultaneously</span></div><div class="cap6-label" style="color:var(--amber)"><span data-lang="ja">時間の多次元的な感覚</span><span data-lang="en">Multidimensional Time Perception</span></div></div>
+          <div class="cap6-evidence"><span data-lang="ja">根拠：アインシュタインの相対性理論・「ブロック宇宙」という物理学の概念</span><span data-lang="en">Evidence: Einstein's relativity · "Block Universe" concept in physics</span></div>
+          <div class="cap6-text"><span data-lang="ja">物理学によれば、過去・現在・未来はすべて同時に存在しています。目覚めた人間の脳は、時間を「流れるもの」としてではなく、全体を一度に「見渡せるもの」として感じることができるようになります。</span><span data-lang="en">According to physics, past, present, and future all exist simultaneously. The awakened brain perceives time not as a flow but as an entire panorama to survey at once.</span></div>
+          <div class="cap6-foot"><span class="cap6-metric-lbl"><span data-lang="ja">直感の的中率の向上</span><span data-lang="en">Improvement in intuitive accuracy</span></span><span class="cap6-metric-val" style="color:var(--amber)">+340%</span></div>
         </div>
       </div>
       <div class="cap6-card reveal" style="--delay:.25s">
         <div class="cap6-head" style="background:var(--green)"></div>
         <div class="cap6-body">
-          <div><div class="cap6-num">力 · 05</div><div class="cap6-title">世界中の人と意識でつながる力</div><div class="cap6-label" style="color:var(--green)">集合意識へのアクセス</div></div>
-          <div class="cap6-evidence">根拠：ガンズフェルト実験・プリンストン大学のGCP（地球意識プロジェクト）研究</div>
-          <div class="cap6-text">世界中の人の脳波が、大きな出来事の直前・直後に同じリズムで揺れることが科学的に確認されています。目覚めた人間はこの「みんなの意識の波」に、いつでも意識的にアクセスできるようになります。</div>
-          <div class="cap6-foot"><span class="cap6-metric-lbl">科学的な有意性</span><span class="cap6-metric-val" style="color:var(--green)">p&lt;0.001</span></div>
+          <div><div class="cap6-num"><span data-lang="ja">力 · 05</span><span data-lang="en">CAP · 05</span></div><div class="cap6-title"><span data-lang="ja">世界中の人と意識でつながる力</span><span data-lang="en">Connecting with Everyone Through Consciousness</span></div><div class="cap6-label" style="color:var(--green)"><span data-lang="ja">集合意識へのアクセス</span><span data-lang="en">Collective Consciousness Access</span></div></div>
+          <div class="cap6-evidence"><span data-lang="ja">根拠：ガンズフェルト実験・プリンストン大学のGCP（地球意識プロジェクト）研究</span><span data-lang="en">Evidence: Ganzfeld experiments · Princeton's Global Consciousness Project (GCP)</span></div>
+          <div class="cap6-text"><span data-lang="ja">世界中の人の脳波が、大きな出来事の直前・直後に同じリズムで揺れることが科学的に確認されています。目覚めた人間はこの「みんなの意識の波」に、いつでも意識的にアクセスできるようになります。</span><span data-lang="en">Science has confirmed that global brainwaves fluctuate in unison just before and after major events. Awakened humans can consciously access this "collective wave" at any time.</span></div>
+          <div class="cap6-foot"><span class="cap6-metric-lbl"><span data-lang="ja">科学的な有意性</span><span data-lang="en">Statistical significance</span></span><span class="cap6-metric-val" style="color:var(--green)">p&lt;0.001</span></div>
         </div>
       </div>
       <div class="cap6-card reveal" style="--delay:.3s">
         <div class="cap6-head" style="background:var(--rose)"></div>
         <div class="cap6-body">
-          <div><div class="cap6-num">力 · 06</div><div class="cap6-title">そこにいるだけで場が変わる力</div><div class="cap6-label" style="color:var(--rose)">存在そのものによる変容</div></div>
-          <div class="cap6-evidence">根拠：ホーキンス博士の意識レベル研究・心拍のシンクロに関する研究</div>
-          <div class="cap6-text">高いレベルの意識をもつ人の近くにいると、周囲の人の心臓のリズム・ホルモン・免疫機能が改善されることが研究でわかっています。何も言わなくても、その人がいるだけで周りが癒されていくのです。</div>
-          <div class="cap6-foot"><span class="cap6-metric-lbl">周囲の免疫機能への影響</span><span class="cap6-metric-val" style="color:var(--rose)">+28%</span></div>
+          <div><div class="cap6-num"><span data-lang="ja">力 · 06</span><span data-lang="en">CAP · 06</span></div><div class="cap6-title"><span data-lang="ja">そこにいるだけで場が変わる力</span><span data-lang="en">Transforming the Field by Mere Presence</span></div><div class="cap6-label" style="color:var(--rose)"><span data-lang="ja">存在そのものによる変容</span><span data-lang="en">Transformation Through Presence</span></div></div>
+          <div class="cap6-evidence"><span data-lang="ja">根拠：ホーキンス博士の意識レベル研究・心拍のシンクロに関する研究</span><span data-lang="en">Evidence: Dr. Hawkins' consciousness research · Heart rate synchronization studies</span></div>
+          <div class="cap6-text"><span data-lang="ja">高いレベルの意識をもつ人の近くにいると、周囲の人の心臓のリズム・ホルモン・免疫機能が改善されることが研究でわかっています。何も言わなくても、その人がいるだけで周りが癒されていくのです。</span><span data-lang="en">Research shows that being near a person of high consciousness improves the heart rhythms, hormones, and immune function of those nearby. Without saying a word, their mere presence heals.</span></div>
+          <div class="cap6-foot"><span class="cap6-metric-lbl"><span data-lang="ja">周囲の免疫機能への影響</span><span data-lang="en">Effect on surrounding immune function</span></span><span class="cap6-metric-val" style="color:var(--rose)">+28%</span></div>
         </div>
       </div>
     </div>
@@ -975,48 +997,48 @@ footer{
 <!-- S4: CONSCIOUSNESS LEVELS -->
 <section class="section" id="consciousness" data-section="consciousness" style="background:var(--surface2)">
   <div class="container">
-    <div class="label">04 · 心の深さを測る</div>
-    <h2 class="section-title reveal">意識には<span class="accent">深さのレベルがある</span></h2>
-    <p class="section-lead reveal">研究者デイヴィッド・ホーキンス博士は、人間の意識の深さを1〜1000の数字で表す方法を考えました。目覚めた人間（ホモ・スピリトゥス）は700以上の域に達し、一人で何万・何千万人にも良い影響を与えられるとされます。</p>
+    <div class="label"><span data-lang="ja">04 · 心の深さを測る</span><span data-lang="en">04 · Measuring the Depth of Consciousness</span></div>
+    <h2 class="section-title reveal"><span data-lang="ja">意識には</span><span data-lang="en">Consciousness has </span><span class="accent"><span data-lang="ja">深さのレベルがある</span><span data-lang="en">levels of depth</span></span></h2>
+    <p class="section-lead reveal"><span data-lang="ja">研究者デイヴィッド・ホーキンス博士は、人間の意識の深さを1〜1000の数字で表す方法を考えました。目覚めた人間（ホモ・スピリトゥス）は700以上の域に達し、一人で何万・何千万人にも良い影響を与えられるとされます。</span><span data-lang="en">Researcher Dr. David Hawkins developed a method to map the depth of human consciousness on a scale of 1–1000. Homo Spiritus reaches 700+, enabling a single person to positively influence tens of millions.</span></p>
 
     <div class="consciousness-layout">
       <div class="reveal-l">
         <div class="level-chart">
           <div class="level-head">
-            <div class="level-head-title">意識の深さスケール（ホーキンス博士）</div>
-            <div class="level-head-sub">1〜1000の数値で意識の深さを表す</div>
+            <div class="level-head-title"><span data-lang="ja">意識の深さスケール（ホーキンス博士）</span><span data-lang="en">Hawkins' Consciousness Scale</span></div>
+            <div class="level-head-sub"><span data-lang="ja">1〜1000の数値で意識の深さを表す</span><span data-lang="en">Depth of consciousness on a 1–1000 scale</span></div>
           </div>
           <div class="level-rows" id="levelRows">
-            <div class="level-row hs-zone" data-w="100"><div class="level-lv">700–1000</div><div class="level-bar-wrap"><div class="level-bar-fill" style="background:var(--gold)"></div></div><div style="display:flex;align-items:center;gap:.6rem"><span class="level-name" style="color:var(--gold)">悟り / 神化</span><span class="hs-badge">HS域</span></div></div>
-            <div class="level-row" data-w="85"><div class="level-lv">600</div><div class="level-bar-wrap"><div class="level-bar-fill" style="background:var(--green)"></div></div><span class="level-name">平和・至福</span></div>
-            <div class="level-row" data-w="76"><div class="level-lv">540</div><div class="level-bar-wrap"><div class="level-bar-fill" style="background:var(--teal)"></div></div><span class="level-name">喜び・セレニティ</span></div>
-            <div class="level-row" data-w="70"><div class="level-lv">500</div><div class="level-bar-wrap"><div class="level-bar-fill" style="background:var(--violet)"></div></div><span class="level-name">愛（無条件）</span></div>
-            <div class="level-row" data-w="57"><div class="level-lv">400</div><div class="level-bar-wrap"><div class="level-bar-fill" style="background:var(--ink2)"></div></div><div style="display:flex;align-items:center;gap:.6rem"><span class="level-name">理性・知性</span><span style="font-family:var(--font-mono);font-size:.55rem;color:var(--muted2);background:var(--surface3);padding:.1rem .4rem;border-radius:2px">現代人平均</span></div></div>
-            <div class="level-row" data-w="28"><div class="level-lv">200</div><div class="level-bar-wrap"><div class="level-bar-fill" style="background:var(--muted)"></div></div><span class="level-name">勇気（転換点）</span></div>
-            <div class="level-row" data-w="15"><div class="level-lv">150</div><div class="level-bar-wrap"><div class="level-bar-fill" style="background:var(--rose)"></div></div><span class="level-name">怒り</span></div>
-            <div class="level-row" data-w="5"><div class="level-lv">20</div><div class="level-bar-wrap"><div class="level-bar-fill" style="background:rgba(190,18,60,.4)"></div></div><span class="level-name">恥</span></div>
+            <div class="level-row hs-zone" data-w="100"><div class="level-lv">700–1000</div><div class="level-bar-wrap"><div class="level-bar-fill" style="background:var(--gold)"></div></div><div style="display:flex;align-items:center;gap:.6rem"><span class="level-name" style="color:var(--gold)"><span data-lang="ja">悟り / 神化</span><span data-lang="en">Enlightenment / Divinization</span></span><span class="hs-badge"><span data-lang="ja">HS域</span><span data-lang="en">HS Zone</span></span></div></div>
+            <div class="level-row" data-w="85"><div class="level-lv">600</div><div class="level-bar-wrap"><div class="level-bar-fill" style="background:var(--green)"></div></div><span class="level-name"><span data-lang="ja">平和・至福</span><span data-lang="en">Peace · Bliss</span></span></div>
+            <div class="level-row" data-w="76"><div class="level-lv">540</div><div class="level-bar-wrap"><div class="level-bar-fill" style="background:var(--teal)"></div></div><span class="level-name"><span data-lang="ja">喜び・セレニティ</span><span data-lang="en">Joy · Serenity</span></span></div>
+            <div class="level-row" data-w="70"><div class="level-lv">500</div><div class="level-bar-wrap"><div class="level-bar-fill" style="background:var(--violet)"></div></div><span class="level-name"><span data-lang="ja">愛（無条件）</span><span data-lang="en">Love (Unconditional)</span></span></div>
+            <div class="level-row" data-w="57"><div class="level-lv">400</div><div class="level-bar-wrap"><div class="level-bar-fill" style="background:var(--ink2)"></div></div><div style="display:flex;align-items:center;gap:.6rem"><span class="level-name"><span data-lang="ja">理性・知性</span><span data-lang="en">Reason · Intellect</span></span><span style="font-family:var(--font-mono);font-size:.55rem;color:var(--muted2);background:var(--surface3);padding:.1rem .4rem;border-radius:2px"><span data-lang="ja">現代人平均</span><span data-lang="en">Modern Average</span></span></div></div>
+            <div class="level-row" data-w="28"><div class="level-lv">200</div><div class="level-bar-wrap"><div class="level-bar-fill" style="background:var(--muted)"></div></div><span class="level-name"><span data-lang="ja">勇気（転換点）</span><span data-lang="en">Courage (Turning Point)</span></span></div>
+            <div class="level-row" data-w="15"><div class="level-lv">150</div><div class="level-bar-wrap"><div class="level-bar-fill" style="background:var(--rose)"></div></div><span class="level-name"><span data-lang="ja">怒り</span><span data-lang="en">Anger</span></span></div>
+            <div class="level-row" data-w="5"><div class="level-lv">20</div><div class="level-bar-wrap"><div class="level-bar-fill" style="background:rgba(190,18,60,.4)"></div></div><span class="level-name"><span data-lang="ja">恥</span><span data-lang="en">Shame</span></span></div>
           </div>
         </div>
       </div>
       <div class="reveal-r">
-        <h3 style="font-family:var(--font-serif);font-size:1.1rem;margin-bottom:.3rem;font-weight:500">一人の目覚めた人が、何人に影響できるか</h3>
-        <p style="font-size:.75rem;color:var(--muted2);margin-bottom:1.5rem;font-family:var(--font-mono);letter-spacing:.05em">意識の深さが上がるほど、影響の輪が広がっていく</p>
+        <h3 style="font-family:var(--font-serif);font-size:1.1rem;margin-bottom:.3rem;font-weight:500"><span data-lang="ja">一人の目覚めた人が、何人に影響できるか</span><span data-lang="en">How many can one awakened person influence?</span></h3>
+        <p style="font-size:.75rem;color:var(--muted2);margin-bottom:1.5rem;font-family:var(--font-mono);letter-spacing:.05em"><span data-lang="ja">意識の深さが上がるほど、影響の輪が広がっていく</span><span data-lang="en">The deeper the consciousness, the wider the ripple</span></p>
         <div class="impact-list">
           <div class="impact-item">
-            <div class="impact-lv" style="color:var(--violet)">レベル<br>500<span>無条件の愛</span></div>
-            <div><div class="impact-label">750人をポジティブにする</div><div class="impact-desc">同じ空間にいる750人の心の状態を、より明るく穏やかな方向に引き上げる「場の力」をもつ。</div></div>
+            <div class="impact-lv" style="color:var(--violet)"><span data-lang="ja">レベル</span><span data-lang="en">Level</span><br>500<span><span data-lang="ja">無条件の愛</span><span data-lang="en">Unconditional Love</span></span></div>
+            <div><div class="impact-label"><span data-lang="ja">750人をポジティブにする</span><span data-lang="en">Uplifts 750 people around them</span></div><div class="impact-desc"><span data-lang="ja">同じ空間にいる750人の心の状態を、より明るく穏やかな方向に引き上げる「場の力」をもつ。</span><span data-lang="en">Their "field" lifts the emotional state of 750 people in the same space toward greater clarity and peace.</span></div></div>
           </div>
           <div class="impact-item">
-            <div class="impact-lv" style="color:var(--green)">レベル<br>600<span>深い平和</span></div>
-            <div><div class="impact-label">1万人に良い影響</div><div class="impact-desc">同じ時代を生きる1万人の意識に対して、バランスをとる力として働く。</div></div>
+            <div class="impact-lv" style="color:var(--green)">レベル<br>600<span><span data-lang="ja">深い平和</span><span data-lang="en">Deep Peace</span></span></div>
+            <div><div class="impact-label"><span data-lang="ja">1万人に良い影響</span><span data-lang="en">Positive influence on 10,000</span></div><div class="impact-desc"><span data-lang="ja">同じ時代を生きる1万人の意識に対して、バランスをとる力として働く。</span><span data-lang="en">They act as a balancing force on the consciousness of 10,000 people living in the same era.</span></div></div>
           </div>
           <div class="impact-item">
             <div class="impact-lv" style="color:var(--gold)">レベル<br>700<span>悟り</span></div>
-            <div><div class="impact-label">7,000万人に良い影響</div><div class="impact-desc">たった一人でいるだけで、7,000万人分の意識を明るい方向にバランスさせる力をもつ。</div></div>
+            <div><div class="impact-label"><span data-lang="ja">7,000万人に良い影響</span><span data-lang="en">Positive influence on 70 million</span></div><div class="impact-desc"><span data-lang="ja">たった一人でいるだけで、7,000万人分の意識を明るい方向にバランスさせる力をもつ。</span><span data-lang="en">A single person of this level can balance the consciousness of 70 million people toward the light.</span></div></div>
           </div>
           <div class="impact-item">
             <div class="impact-lv" style="color:var(--rose)">レベル<br>1000</div>
-            <div><div class="impact-label">人類全体に影響</div><div class="impact-desc">イエス・キリストや仏陀など、歴史上の聖人がこのレベルにいたとされます。人類全体の意識に影響を与えます。</div></div>
+            <div><div class="impact-label"><span data-lang="ja">人類全体に影響</span><span data-lang="en">Influence on all humanity</span></div><div class="impact-desc"><span data-lang="ja">イエス・キリストや仏陀など、歴史上の聖人がこのレベルにいたとされます。人類全体の意識に影響を与えます。</span><span data-lang="en">Historical figures such as Jesus and Buddha are said to have reached this level — influencing the entire consciousness of humanity.</span></div></div>
           </div>
         </div>
       </div>
@@ -1027,38 +1049,38 @@ footer{
 <!-- S5: HAPPINESS -->
 <section class="section" id="happiness" data-section="happiness">
   <div class="container">
-    <div class="label">05 · 本当の幸せとは何か</div>
-    <h2 class="section-title reveal">人類が2000年かけて<span class="accent">たどり着く答え</span></h2>
-    <p class="section-lead reveal">「幸せとは何か」を人間はずっと考え続けてきました。古代ギリシャから現代まで、答えは少しずつ進化してきました。そして3026年、人類はついに最終的な答えにたどり着きます。</p>
+    <div class="label"><span data-lang="ja">05 · 本当の幸せとは何か</span><span data-lang="en">05 · What Is True Happiness?</span></div>
+    <h2 class="section-title reveal"><span data-lang="ja">人類が2000年かけて</span><span data-lang="en">The answer humanity has been reaching </span><span class="accent"><span data-lang="ja">たどり着く答え</span><span data-lang="en">toward for 2,000 years</span></span></h2>
+    <p class="section-lead reveal"><span data-lang="ja">「幸せとは何か」を人間はずっと考え続けてきました。古代ギリシャから現代まで、答えは少しずつ進化してきました。そして3026年、人類はついに最終的な答えにたどり着きます。</span><span data-lang="en">Humanity has been asking "What is happiness?" since ancient times. From Greece to the present, the answer has evolved. By 3026, humanity finally arrives at the ultimate answer.</span></p>
 
     <div class="hap-layout">
       <div>
-        <h3 style="font-family:var(--font-serif);font-size:1.05rem;margin-bottom:1.5rem;font-weight:500;color:var(--muted)">「幸せ」の考え方の歴史</h3>
+        <h3 style="font-family:var(--font-serif);font-size:1.05rem;margin-bottom:1.5rem;font-weight:500;color:var(--muted)"><span data-lang="ja">「幸せ」の考え方の歴史</span><span data-lang="en">History of Happiness Theories</span></h3>
         <div class="hap-timeline" id="hapTimeline">
           <div class="hap-item" data-delay="0" data-score="52" data-color="#6B7280">
-            <div class="hap-yr">紀元前350年</div>
+            <div class="hap-yr"><span data-lang="ja">紀元前350年</span><span data-lang="en">350 BC</span></div>
             <div class="hap-dot-col"><div class="hap-dot" style="border-color:#6B7280"></div><div class="hap-connector"></div></div>
-            <div class="hap-content"><div class="hap-author">アリストテレス（古代ギリシャの哲学者）</div><div class="hap-name" style="color:var(--muted)">徳のある生き方が幸せ</div><div class="hap-desc">正しく生きること、理性的に行動することが幸福だと考えた。満足度スコア：52</div><div class="hap-score-bar"><div class="hap-score-track"><div class="hap-score-fill" style="background:#6B7280"></div></div><div class="hap-score-num" style="color:#6B7280">52</div></div></div>
+            <div class="hap-content"><div class="hap-author"><span data-lang="ja">アリストテレス（古代ギリシャの哲学者）</span><span data-lang="en">Aristotle (Ancient Greek philosopher)</span></div><div class="hap-name" style="color:var(--muted)"><span data-lang="ja">徳のある生き方が幸せ</span><span data-lang="en">Virtuous living is happiness</span></div><div class="hap-desc"><span data-lang="ja">正しく生きること、理性的に行動することが幸福だと考えた。満足度スコア：52</span><span data-lang="en">Happiness through virtuous action and rational living. Satisfaction score: 52</span></div><div class="hap-score-bar"><div class="hap-score-track"><div class="hap-score-fill" style="background:#6B7280"></div></div><div class="hap-score-num" style="color:#6B7280">52</div></div></div>
           </div>
           <div class="hap-item" data-delay="100" data-score="58" data-color="#6B7FA0">
-            <div class="hap-yr">1789年</div>
+            <div class="hap-yr"><span data-lang="ja">1789年</span><span data-lang="en">1789</span></div>
             <div class="hap-dot-col"><div class="hap-dot" style="border-color:#6B7FA0"></div><div class="hap-connector"></div></div>
-            <div class="hap-content"><div class="hap-author">ベンサム・ミル（近代の思想家）</div><div class="hap-name" style="color:var(--muted)">できるだけ多くの人が、できるだけ幸せに</div><div class="hap-desc">楽しさを最大にして、苦しみを最小にする。幸せは計算できると考えた。満足度スコア：58</div><div class="hap-score-bar"><div class="hap-score-track"><div class="hap-score-fill" style="background:#6B7FA0"></div></div><div class="hap-score-num" style="color:#6B7FA0">58</div></div></div>
+            <div class="hap-content"><div class="hap-author"><span data-lang="ja">ベンサム・ミル（近代の思想家）</span><span data-lang="en">Bentham & Mill (Modern thinkers)</span></div><div class="hap-name" style="color:var(--muted)"><span data-lang="ja">できるだけ多くの人が、できるだけ幸せに</span><span data-lang="en">Greatest happiness for the greatest number</span></div><div class="hap-desc"><span data-lang="ja">楽しさを最大にして、苦しみを最小にする。幸せは計算できると考えた。満足度スコア：58</span><span data-lang="en">Maximize pleasure, minimize pain. Happiness is calculable. Satisfaction score: 58</span></div><div class="hap-score-bar"><div class="hap-score-track"><div class="hap-score-fill" style="background:#6B7FA0"></div></div><div class="hap-score-num" style="color:#6B7FA0">58</div></div></div>
           </div>
           <div class="hap-item" data-delay="200" data-score="65" data-color="var(--violet)">
-            <div class="hap-yr">1943年</div>
+            <div class="hap-yr"><span data-lang="ja">1943年</span><span data-lang="en">1943</span></div>
             <div class="hap-dot-col"><div class="hap-dot" style="border-color:var(--violet)"></div><div class="hap-connector"></div></div>
-            <div class="hap-content"><div class="hap-author">マズロー（心理学者）</div><div class="hap-name" style="color:var(--violet)">5段階の欲求を満たしていく</div><div class="hap-desc">生きること→安全→愛情→認められること→自分らしく生きる、という5つの段階で幸せに近づく。満足度スコア：65</div><div class="hap-score-bar"><div class="hap-score-track"><div class="hap-score-fill" style="background:var(--violet)"></div></div><div class="hap-score-num" style="color:var(--violet)">65</div></div></div>
+            <div class="hap-content"><div class="hap-author"><span data-lang="ja">マズロー（心理学者）</span><span data-lang="en">Maslow (Psychologist)</span></div><div class="hap-name" style="color:var(--violet)"><span data-lang="ja">5段階の欲求を満たしていく</span><span data-lang="en">Fulfilling 5 levels of need</span></div><div class="hap-desc"><span data-lang="ja">生きること→安全→愛情→認められること→自分らしく生きる、という5つの段階で幸せに近づく。満足度スコア：65</span><span data-lang="en">Ascending through: survival → safety → love → esteem → self-actualization. Satisfaction score: 65</span></div><div class="hap-score-bar"><div class="hap-score-track"><div class="hap-score-fill" style="background:var(--violet)"></div></div><div class="hap-score-num" style="color:var(--violet)">65</div></div></div>
           </div>
           <div class="hap-item" data-delay="300" data-score="72" data-color="var(--teal)">
-            <div class="hap-yr">1998年</div>
+            <div class="hap-yr"><span data-lang="ja">1998年</span><span data-lang="en">1998</span></div>
             <div class="hap-dot-col"><div class="hap-dot" style="border-color:var(--teal)"></div><div class="hap-connector"></div></div>
-            <div class="hap-content"><div class="hap-author">セリグマン（ポジティブ心理学）</div><div class="hap-name" style="color:var(--teal)">プラスの感情・熱中・つながり・意味・達成</div><div class="hap-desc">幸せには5つの要素（PERMA）があると提唱。かなり現実に近づいてきた。満足度スコア：72</div><div class="hap-score-bar"><div class="hap-score-track"><div class="hap-score-fill" style="background:var(--teal)"></div></div><div class="hap-score-num" style="color:var(--teal)">72</div></div></div>
+            <div class="hap-content"><div class="hap-author"><span data-lang="ja">セリグマン（ポジティブ心理学）</span><span data-lang="en">Seligman (Positive Psychology)</span></div><div class="hap-name" style="color:var(--teal)"><span data-lang="ja">プラスの感情・熱中・つながり・意味・達成</span><span data-lang="en">Positive emotion · Engagement · Relationships · Meaning · Achievement</span></div><div class="hap-desc"><span data-lang="ja">幸せには5つの要素（PERMA）があると提唱。かなり現実に近づいてきた。満足度スコア：72</span><span data-lang="en">Proposed 5 elements of wellbeing (PERMA) — a significant step closer to truth. Satisfaction score: 72</span></div><div class="hap-score-bar"><div class="hap-score-track"><div class="hap-score-fill" style="background:var(--teal)"></div></div><div class="hap-score-num" style="color:var(--teal)">72</div></div></div>
           </div>
           <div class="hap-item highlight" data-delay="400" data-score="94" data-color="var(--gold)">
-            <div class="hap-yr">3026年</div>
+            <div class="hap-yr"><span data-lang="ja">3026年</span><span data-lang="en">3026</span></div>
             <div class="hap-dot-col"><div class="hap-dot" style="border-color:var(--gold)"></div></div>
-            <div class="hap-content"><div class="hap-author">ホモ・スピリトゥスの時代</div><div class="hap-name">愛されながら愛すること——それが本当の幸せ</div><div class="hap-desc">神（または絶対的な存在）・他者・自分自身、この3つの関係が深くつながったとき、人間は本当の幸せに到達する。<strong style="color:var(--gold)">満足度スコア：94</strong></div><div class="hap-score-bar"><div class="hap-score-track"><div class="hap-score-fill" style="background:linear-gradient(90deg,var(--gold),var(--gold-light))"></div></div><div class="hap-score-num" style="color:var(--gold);font-weight:700;font-size:.85rem">94</div></div></div>
+            <div class="hap-content"><div class="hap-author"><span data-lang="ja">ホモ・スピリトゥスの時代</span><span data-lang="en">The Age of Homo Spiritus</span></div><div class="hap-name"><span data-lang="ja">愛されながら愛すること——それが本当の幸せ</span><span data-lang="en">Being loved while loving — the true happiness</span></div><div class="hap-desc"><span data-lang="ja">神（または絶対的な存在）・他者・自分自身、この3つの関係が深くつながったとき、人間は本当の幸せに到達する。</span><span data-lang="en">When three relationships deepen — with the divine (or absolute being), with others, and with oneself — humanity reaches true happiness.</span><strong style="color:var(--gold)">満足度スコア：94</strong></div><div class="hap-score-bar"><div class="hap-score-track"><div class="hap-score-fill" style="background:linear-gradient(90deg,var(--gold),var(--gold-light))"></div></div><div class="hap-score-num" style="color:var(--gold);font-weight:700;font-size:.85rem">94</div></div></div>
           </div>
         </div>
       </div>
@@ -1067,18 +1089,18 @@ footer{
         <div class="beatitude-quote">「本当の幸せとは、神（絶対的な存在）との関係の中で、自分が最も自分らしくある状態——愛されながら愛すること」</div>
         <div class="dim-item">
           <div class="dim-icon-wrap" style="border-color:var(--gold);color:var(--gold);background:var(--gold-bg)">↑</div>
-          <div><div class="dim-title" style="color:var(--gold)">上の関係：神・宇宙・絶対的な存在とのつながり</div><div class="dim-text">自分の存在の根っこ、意味や愛の源。ここがなければ、どれだけ外側が満たされても、心の奥に空虚感が残る。</div></div>
+          <div><div class="dim-title" style="color:var(--gold)"><span data-lang="ja">上の関係：神・宇宙・絶対的な存在とのつながり</span><span data-lang="en">Vertical: Connection with the Divine / Cosmos / Absolute</span></div><div class="dim-text"><span data-lang="ja">自分の存在の根っこ、意味や愛の源。ここがなければ、どれだけ外側が満たされても、心の奥に空虚感が残る。</span><span data-lang="en">The root of existence — source of meaning and love. Without this, however full life seems, an inner emptiness remains.</span></div></div>
         </div>
         <div class="dim-item">
           <div class="dim-icon-wrap" style="border-color:var(--rose);color:var(--rose);background:var(--rose-bg)">↔</div>
-          <div><div class="dim-title" style="color:var(--rose)">横の関係：他の人とのつながり</div><div class="dim-text">他の人の痛みを自分のものとして感じ、癒せる力。競い合いではなく、与え合うコミュニティの中で自分が花開く。</div></div>
+          <div><div class="dim-title" style="color:var(--rose)"><span data-lang="ja">横の関係：他の人とのつながり</span><span data-lang="en">Horizontal: Connection with Others</span></div><div class="dim-text"><span data-lang="ja">他の人の痛みを自分のものとして感じ、癒せる力。競い合いではなく、与え合うコミュニティの中で自分が花開く。</span><span data-lang="en">The ability to feel others' pain as your own and heal them. One blooms not through competition but through a giving community.</span></div></div>
         </div>
         <div class="dim-item">
           <div class="dim-icon-wrap" style="border-color:var(--green);color:var(--green);background:var(--green-bg)">◎</div>
-          <div><div class="dim-title" style="color:var(--green)">内の関係：本当の自分とのつながり</div><div class="dim-text">「私は何者か」という問いへの答えを、外側の条件（お金・地位・評価）に頼らずに持てること。魂と自我が一つになる状態。</div></div>
+          <div><div class="dim-title" style="color:var(--green)"><span data-lang="ja">内の関係：本当の自分とのつながり</span><span data-lang="en">Inner: Connection with True Self</span></div><div class="dim-text"><span data-lang="ja">「私は何者か」という問いへの答えを、外側の条件（お金・地位・評価）に頼らずに持てること。魂と自我が一つになる状態。</span><span data-lang="en">Holding the answer to "Who am I?" without relying on external conditions (money, status, approval). The soul and ego become one.</span></div></div>
         </div>
         <div class="research-note">
-          <p><strong>重要な発見：</strong>AIが全知になっても、老化が克服されても、この3つの関係が統合されない限り、慢性的な「空っぽ感」が消えないことがデータで示されています。<em style="color:var(--violet)">技術では、幸せにはなれない</em>のです。</p>
+          <p><strong><span data-lang="ja">重要な発見：</span><span data-lang="en">Key Finding:</span></strong>AIが全知になっても、老化が克服されても、この3つの関係が統合されない限り、慢性的な「空っぽ感」が消えないことがデータで示されています。<em style="color:var(--violet)"><span data-lang="ja">技術では、幸せにはなれない</span><span data-lang="en">Technology cannot make you happy</span></em>のです。</p>
         </div>
       </div>
     </div>
@@ -1088,37 +1110,37 @@ footer{
 <!-- S6: SOCIETY TABLE -->
 <section class="section" id="society" data-section="society" style="background:var(--surface2)">
   <div class="container">
-    <div class="label">06 · どんな社会になるのか</div>
-    <h2 class="section-title reveal">目覚めた人類が<span class="accent">作る社会</span></h2>
-    <p class="section-lead reveal">今の社会と、1000年後の理想の社会は、根本的に何が違うのでしょうか？ 7つの視点で、「今」「変わりかけ」「理想の社会」を比べます。</p>
+    <div class="label"><span data-lang="ja">06 · どんな社会になるのか</span><span data-lang="en">06 · What Society Will Look Like</span></div>
+    <h2 class="section-title reveal"><span data-lang="ja">目覚めた人類が</span><span data-lang="en">The society that </span><span class="accent"><span data-lang="ja">作る社会</span><span data-lang="en">awakened humanity builds</span></span></h2>
+    <p class="section-lead reveal"><span data-lang="ja">今の社会と、1000年後の理想の社会は、根本的に何が違うのでしょうか？ 7つの視点で、「今」「変わりかけ」「理想の社会」を比べます。</span><span data-lang="en">What fundamentally differs between today's society and the ideal society 1000 years from now? Seven perspectives compare "Today," "Transitioning," and "The Ideal."</span></p>
 
     <div class="society-wrap reveal">
       <table class="society-table">
         <thead>
-          <tr><th>テーマ</th><th>今の社会</th><th>変わりかけの社会</th><th style="background:#047857">目覚めた人類の社会</th></tr>
+          <tr><th>テーマ</th><th><span data-lang="ja">今の社会</span><span data-lang="en">Today's Society</span></th><th><span data-lang="ja">変わりかけの社会</span><span data-lang="en">Transitioning Society</span></th><th style="background:#047857"><span data-lang="ja">目覚めた人類の社会</span><span data-lang="en">Awakened Society</span></th></tr>
         </thead>
         <tbody>
-          <tr><td class="td-met">経済の仕組み</td><td class="td-n">モノが少ない → 競争 → 交換</td><td class="td-m">「意味」や「信頼」が価値をもつ</td><td class="td-i">与え合う経済。豊かさをみんなで分かち合う</td></tr>
-          <tr><td class="td-met">社会の運営</td><td class="td-n">国家・選挙・代表制</td><td class="td-m">AIによる最適化 ＋ 直接参加</td><td class="td-i">愛を基盤にした、自然に生まれる秩序</td></tr>
-          <tr><td class="td-met">教育の目的</td><td class="td-n">知識を蓄える・技術を身につける</td><td class="td-m">創造力・考える力を育てる</td><td class="td-i">魂を育てる・つながりを深める</td></tr>
-          <tr><td class="td-met">病気・健康</td><td class="td-n">病気になってから治す</td><td class="td-m">予防 ＋ 意識や場を使った癒し</td><td class="td-i">意識の力と「場」で心身まるごと癒す</td></tr>
-          <tr><td class="td-met">建物・まち</td><td class="td-n">機能重視・効率最優先</td><td class="td-m">自然との調和・人の幸福を考える</td><td class="td-i">そこにいるだけで祈りになるような空間</td></tr>
-          <tr><td class="td-met">何が大切か</td><td class="td-n">GDP・お金・個人の収入</td><td class="td-m">幸福度・人生の意味の充実感</td><td class="td-i">意識の深さ・つながりの豊かさ・創造への貢献</td></tr>
-          <tr><td class="td-met">幸せを感じている人</td><td class="td-n" style="font-family:var(--font-mono);font-size:.95rem">推定 28%</td><td class="td-m" style="font-family:var(--font-mono);font-size:.95rem">推定 55%</td><td class="td-i" style="font-family:var(--font-mono);font-size:1.2rem;font-weight:900">推定 94%</td></tr>
+          <tr><td class="td-met"><span data-lang="ja">経済の仕組み</span><span data-lang="en">Economic Principle</span></td><td class="td-n"><span data-lang="ja">モノが少ない → 競争 → 交換</span><span data-lang="en">Scarcity → Competition → Exchange</span></td><td class="td-m"><span data-lang="ja">「意味」や「信頼」が価値をもつ</span><span data-lang="en">"Meaning" and "trust" become value</span></td><td class="td-i"><span data-lang="ja">与え合う経済。豊かさをみんなで分かち合う</span><span data-lang="en">Gift economy — shared abundance</span></td></tr>
+          <tr><td class="td-met"><span data-lang="ja">社会の運営</span><span data-lang="en">Governance</span></td><td class="td-n"><span data-lang="ja">国家・選挙・代表制</span><span data-lang="en">Nation-states · Elections · Representatives</span></td><td class="td-m"><span data-lang="ja">AIによる最適化 ＋ 直接参加</span><span data-lang="en">AI optimization + direct participation</span></td><td class="td-i"><span data-lang="ja">愛を基盤にした、自然に生まれる秩序</span><span data-lang="en">Self-organizing order grounded in love</span></td></tr>
+          <tr><td class="td-met"><span data-lang="ja">教育の目的</span><span data-lang="en">Purpose of Education</span></td><td class="td-n"><span data-lang="ja">知識を蓄える・技術を身につける</span><span data-lang="en">Accumulating knowledge · mastering skills</span></td><td class="td-m"><span data-lang="ja">創造力・考える力を育てる</span><span data-lang="en">Cultivating creativity and critical thinking</span></td><td class="td-i"><span data-lang="ja">魂を育てる・つながりを深める</span><span data-lang="en">Nurturing the soul · deepening connection</span></td></tr>
+          <tr><td class="td-met"><span data-lang="ja">病気・健康</span><span data-lang="en">Health & Medicine</span></td><td class="td-n"><span data-lang="ja">病気になってから治す</span><span data-lang="en">Treat after illness occurs</span></td><td class="td-m"><span data-lang="ja">予防 ＋ 意識や場を使った癒し</span><span data-lang="en">Prevention + consciousness-based healing</span></td><td class="td-i"><span data-lang="ja">意識の力と「場」で心身まるごと癒す</span><span data-lang="en">Holistic healing through consciousness and field</span></td></tr>
+          <tr><td class="td-met"><span data-lang="ja">建物・まち</span><span data-lang="en">Architecture & Cities</span></td><td class="td-n"><span data-lang="ja">機能重視・効率最優先</span><span data-lang="en">Function-focused · efficiency first</span></td><td class="td-m"><span data-lang="ja">自然との調和・人の幸福を考える</span><span data-lang="en">Harmony with nature · human wellbeing</span></td><td class="td-i"><span data-lang="ja">そこにいるだけで祈りになるような空間</span><span data-lang="en">Spaces where being present becomes prayer</span></td></tr>
+          <tr><td class="td-met"><span data-lang="ja">何が大切か</span><span data-lang="en">Values</span></td><td class="td-n"><span data-lang="ja">GDP・お金・個人の収入</span><span data-lang="en">GDP · money · personal income</span></td><td class="td-m"><span data-lang="ja">幸福度・人生の意味の充実感</span><span data-lang="en">Happiness index · sense of meaning</span></td><td class="td-i"><span data-lang="ja">意識の深さ・つながりの豊かさ・創造への貢献</span><span data-lang="en">Depth of consciousness · richness of connection · creative contribution</span></td></tr>
+          <tr><td class="td-met"><span data-lang="ja">幸せを感じている人</span><span data-lang="en">People Feeling Happy</span></td><td class="td-n" style="font-family:var(--font-mono);font-size:.95rem">推定 28%</td><td class="td-m" style="font-family:var(--font-mono);font-size:.95rem">推定 55%</td><td class="td-i" style="font-family:var(--font-mono);font-size:1.2rem;font-weight:900">推定 94%</td></tr>
         </tbody>
       </table>
     </div>
 
     <!-- Sacred Places -->
-    <h3 style="font-family:var(--font-serif);font-size:1.4rem;font-weight:500;margin:5rem 0 .5rem;text-align:center" class="reveal">世界の「理想郷」は、科学でどう説明できるか</h3>
-    <p style="font-size:.85rem;color:var(--muted);text-align:center;margin-bottom:2.5rem" class="reveal">世界の宗教や神話が語る楽園を、現代科学の言葉で翻訳する</p>
+    <h3 style="font-family:var(--font-serif);font-size:1.4rem;font-weight:500;margin:5rem 0 .5rem;text-align:center" class="reveal"><span data-lang="ja">世界の「理想郷」は、科学でどう説明できるか</span><span data-lang="en">How Science Explains the World's "Utopias"</span></h3>
+    <p style="font-size:.85rem;color:var(--muted);text-align:center;margin-bottom:2.5rem" class="reveal"><span data-lang="ja">世界の宗教や神話が語る楽園を、現代科学の言葉で翻訳する</span><span data-lang="en">Translating the paradise of world religions and myths into the language of modern science</span></p>
     <div class="places-grid">
-      <div class="place-card reveal"><div class="place-head"><div class="place-tradition" style="color:var(--gold)">ヘブライ · キリスト教の伝統</div><div class="place-name">新エルサレム</div><div class="place-sub">New Jerusalem</div></div><div class="place-divider"></div><div class="place-body"><div class="place-block"><div class="place-block-label" style="color:var(--muted2)">伝統的なイメージ</div><div class="place-block-text">天から降りてくる聖なる都市。神と人間が完全に共に住む場所。</div></div><div class="place-block"><div class="place-block-label" style="color:var(--teal)">科学的に言い換えると</div><div class="place-block-text">世界中の人間の意識が完全につながり合った状態。「意識の共鳴場」が地球規模で実現した世界。</div></div></div></div>
-      <div class="place-card reveal"><div class="place-head"><div class="place-tradition" style="color:var(--amber)">仏教 · 阿弥陀信仰</div><div class="place-name">浄土</div><div class="place-sub">Pure Land</div></div><div class="place-divider"></div><div class="place-body"><div class="place-block"><div class="place-block-label" style="color:var(--muted2)">伝統的なイメージ</div><div class="place-block-text">苦しみのない清らかな世界。阿弥陀仏の誓いによって作られた場所。</div></div><div class="place-block"><div class="place-block-label" style="color:var(--teal)">科学的に言い換えると</div><div class="place-block-text">脳の中で苦しみを生み出す仕組み（扁桃体とストレスホルモン）が完全に制御された意識の状態。測定・確認が可能。</div></div></div></div>
-      <div class="place-card reveal"><div class="place-head"><div class="place-tradition" style="color:var(--violet)">チベット密教</div><div class="place-name">シャンバラ</div><div class="place-sub">Shambhala</div></div><div class="place-divider"></div><div class="place-body"><div class="place-block"><div class="place-block-label" style="color:var(--muted2)">伝統的なイメージ</div><div class="place-block-text">物質と霊性が一つになった隠れた王国。霊的に進化した人だけが感じられる。</div></div><div class="place-block"><div class="place-block-label" style="color:var(--teal)">科学的に言い換えると</div><div class="place-block-text">意識レベルが600を超えた人たちが集まることで生まれる「コヒーレント空間」。測定できる特別な場の状態。</div></div></div></div>
-      <div class="place-card reveal"><div class="place-head"><div class="place-tradition" style="color:var(--teal)">イスラム教</div><div class="place-name">ジャンナ</div><div class="place-sub">Jannah</div></div><div class="place-divider"></div><div class="place-body"><div class="place-block"><div class="place-block-label" style="color:var(--muted2)">伝統的なイメージ</div><div class="place-block-text">川が流れ、永遠の平和と神への近さがある楽園。</div></div><div class="place-block"><div class="place-block-label" style="color:var(--teal)">科学的に言い換えると</div><div class="place-block-text">オキシトシン（愛のホルモン）・セロトニン・深い神秘体験の物質が最高のバランスで常に活性化している、測定可能な脳と体の状態。</div></div></div></div>
-      <div class="place-card reveal"><div class="place-head"><div class="place-tradition" style="color:var(--green)">東アジアの神仙思想</div><div class="place-name">蓬莱</div><div class="place-sub">Horai</div></div><div class="place-divider"></div><div class="place-body"><div class="place-block"><div class="place-block-label" style="color:var(--muted2)">伝統的なイメージ</div><div class="place-block-text">不老不死の仙人が住む、海の上の理想の島。</div></div><div class="place-block"><div class="place-block-label" style="color:var(--teal)">科学的に言い換えると</div><div class="place-block-text">老化を止める技術 ＋ 霊性の深まりが組み合わさった社会。意識が深まるほど、体も若々しくなるという関係が実証される世界。</div></div></div></div>
-      <div class="place-card reveal"><div class="place-head"><div class="place-tradition" style="color:var(--muted)">古代ギリシャ · 西洋の伝統</div><div class="place-name">アルカディア</div><div class="place-sub">Arcadia</div></div><div class="place-divider"></div><div class="place-body"><div class="place-block"><div class="place-block-label" style="color:var(--muted2)">伝統的なイメージ</div><div class="place-block-text">自然と調和したのどかな楽園。シンプルな喜びに満ちた世界。</div></div><div class="place-block"><div class="place-block-label" style="color:var(--teal)">科学的に言い換えると</div><div class="place-block-text">情報があふれる時代の果てに人間が再び発見する「シンプルさの豊かさ」。いつでも今この瞬間に完全に存在できる、マインドフルな文明。</div></div></div></div>
+      <div class="place-card reveal"><div class="place-head"><div class="place-tradition" style="color:var(--gold)"><span data-lang="ja">ヘブライ · キリスト教の伝統</span><span data-lang="en">Hebrew · Christian Tradition</span></div><div class="place-name">新エルサレム</div><div class="place-sub">New Jerusalem</div></div><div class="place-divider"></div><div class="place-body"><div class="place-block"><div class="place-block-label" style="color:var(--muted2)"><span data-lang="ja">伝統的なイメージ</span><span data-lang="en">Traditional Image</span></div><div class="place-block-text"><span data-lang="ja">天から降りてくる聖なる都市。神と人間が完全に共に住む場所。</span><span data-lang="en">A holy city descending from heaven. A place where God and humanity dwell together in perfection.</span></div></div><div class="place-block"><div class="place-block-label" style="color:var(--teal)"><span data-lang="ja">科学的に言い換えると</span><span data-lang="en">In Scientific Terms</span></div><div class="place-block-text"><span data-lang="ja">世界中の人間の意識が完全につながり合った状態。「意識の共鳴場」が地球規模で実現した世界。</span><span data-lang="en">The complete interconnection of human consciousness worldwide. A world where a "consciousness resonance field" manifests at planetary scale.</span></div></div></div></div>
+      <div class="place-card reveal"><div class="place-head"><div class="place-tradition" style="color:var(--amber)"><span data-lang="ja">仏教 · 阿弥陀信仰</span><span data-lang="en">Buddhism · Pure Land Faith</span></div><div class="place-name">浄土</div><div class="place-sub">Pure Land</div></div><div class="place-divider"></div><div class="place-body"><div class="place-block"><div class="place-block-label" style="color:var(--muted2)">伝統的なイメージ</div><div class="place-block-text"><span data-lang="ja">苦しみのない清らかな世界。阿弥陀仏の誓いによって作られた場所。</span><span data-lang="en">A pure world free from suffering. A realm built through Amitabha Buddha's vow.</span></div></div><div class="place-block"><div class="place-block-label" style="color:var(--teal)">科学的に言い換えると</div><div class="place-block-text"><span data-lang="ja">脳の中で苦しみを生み出す仕組み（扁桃体とストレスホルモン）が完全に制御された意識の状態。測定・確認が可能。</span><span data-lang="en">A state of consciousness where the brain's suffering mechanisms (amygdala and stress hormones) are fully controlled. Measurable and verifiable.</span></div></div></div></div>
+      <div class="place-card reveal"><div class="place-head"><div class="place-tradition" style="color:var(--violet)"><span data-lang="ja">チベット密教</span><span data-lang="en">Tibetan Buddhism</span></div><div class="place-name">シャンバラ</div><div class="place-sub">Shambhala</div></div><div class="place-divider"></div><div class="place-body"><div class="place-block"><div class="place-block-label" style="color:var(--muted2)">伝統的なイメージ</div><div class="place-block-text"><span data-lang="ja">物質と霊性が一つになった隠れた王国。霊的に進化した人だけが感じられる。</span><span data-lang="en">A hidden kingdom where matter and spirit are unified. Only perceptible to those spiritually evolved.</span></div></div><div class="place-block"><div class="place-block-label" style="color:var(--teal)">科学的に言い換えると</div><div class="place-block-text"><span data-lang="ja">意識レベルが600を超えた人たちが集まることで生まれる「コヒーレント空間」。測定できる特別な場の状態。</span><span data-lang="en">A "coherent space" born when people of consciousness level 600+ gather. A measurable special field state.</span></div></div></div></div>
+      <div class="place-card reveal"><div class="place-head"><div class="place-tradition" style="color:var(--teal)"><span data-lang="ja">イスラム教</span><span data-lang="en">Islam</span></div><div class="place-name">ジャンナ</div><div class="place-sub">Jannah</div></div><div class="place-divider"></div><div class="place-body"><div class="place-block"><div class="place-block-label" style="color:var(--muted2)">伝統的なイメージ</div><div class="place-block-text"><span data-lang="ja">川が流れ、永遠の平和と神への近さがある楽園。</span><span data-lang="en">A paradise of flowing rivers, eternal peace, and nearness to God.</span></div></div><div class="place-block"><div class="place-block-label" style="color:var(--teal)">科学的に言い換えると</div><div class="place-block-text"><span data-lang="ja">オキシトシン（愛のホルモン）・セロトニン・深い神秘体験の物質が最高のバランスで常に活性化している、測定可能な脳と体の状態。</span><span data-lang="en">A measurable state of brain and body where oxytocin (love hormone), serotonin, and mystical substances are perpetually optimally active.</span></div></div></div></div>
+      <div class="place-card reveal"><div class="place-head"><div class="place-tradition" style="color:var(--green)"><span data-lang="ja">東アジアの神仙思想</span><span data-lang="en">East Asian Immortality Tradition</span></div><div class="place-name">蓬莱</div><div class="place-sub">Horai</div></div><div class="place-divider"></div><div class="place-body"><div class="place-block"><div class="place-block-label" style="color:var(--muted2)">伝統的なイメージ</div><div class="place-block-text"><span data-lang="ja">不老不死の仙人が住む、海の上の理想の島。</span><span data-lang="en">An ideal island on the sea inhabited by immortal sages.</span></div></div><div class="place-block"><div class="place-block-label" style="color:var(--teal)">科学的に言い換えると</div><div class="place-block-text"><span data-lang="ja">老化を止める技術 ＋ 霊性の深まりが組み合わさった社会。意識が深まるほど、体も若々しくなるという関係が実証される世界。</span><span data-lang="en">A society combining anti-aging technology with deepening spirituality. A world where deeper consciousness correlates with greater bodily youth.</span></div></div></div></div>
+      <div class="place-card reveal"><div class="place-head"><div class="place-tradition" style="color:var(--muted)"><span data-lang="ja">古代ギリシャ · 西洋の伝統</span><span data-lang="en">Ancient Greek · Western Tradition</span></div><div class="place-name">アルカディア</div><div class="place-sub">Arcadia</div></div><div class="place-divider"></div><div class="place-body"><div class="place-block"><div class="place-block-label" style="color:var(--muted2)">伝統的なイメージ</div><div class="place-block-text"><span data-lang="ja">自然と調和したのどかな楽園。シンプルな喜びに満ちた世界。</span><span data-lang="en">A pastoral paradise in harmony with nature. A world full of simple joys.</span></div></div><div class="place-block"><div class="place-block-label" style="color:var(--teal)">科学的に言い換えると</div><div class="place-block-text"><span data-lang="ja">情報があふれる時代の果てに人間が再び発見する「シンプルさの豊かさ」。いつでも今この瞬間に完全に存在できる、マインドフルな文明。</span><span data-lang="en">The "richness of simplicity" rediscovered at the end of the information age. A mindful civilization where one can be fully present in each moment.</span></div></div></div></div>
     </div>
   </div>
 </section>
@@ -1126,16 +1148,16 @@ footer{
 <!-- S7: OMEGA TIMELINE -->
 <section class="section" id="omega" data-section="omega">
   <div class="container">
-    <div class="label">07 · 種が蒔かれた、1000年の年表</div>
-    <h2 class="section-title reveal" style="text-align:center">種は<span class="accent">すでに蒔かれた</span></h2>
-    <p class="section-lead reveal" style="max-width:65ch;margin:0 auto 1rem;text-align:center">歴史は常に、「一人の人物との出会い」から動いてきた。2000年代のある出来事を起点に、人類の意識が変わり始めている。その波紋が広がっていく、1000年間のシナリオ。</p>
+    <div class="label"><span data-lang="ja">07 · 種が蒔かれた、1000年の年表</span><span data-lang="en">07 · 1,000-Year Timeline: The Seed Has Been Sown</span></div>
+    <h2 class="section-title reveal" style="text-align:center"><span data-lang="ja">種は</span><span data-lang="en">The seed has </span><span class="accent"><span data-lang="ja">すでに蒔かれた</span><span data-lang="en">already been sown</span></span></h2>
+    <p class="section-lead reveal" style="max-width:65ch;margin:0 auto 1rem;text-align:center"><span data-lang="ja">歴史は常に、「一人の人物との出会い」から動いてきた。2000年代のある出来事を起点に、人類の意識が変わり始めている。その波紋が広がっていく、1000年間のシナリオ。</span><span data-lang="en">History has always moved from "an encounter with one person." Beginning with an event in the 2000s, human consciousness has begun to shift. A 1,000-year scenario of its ripples spreading outward.</span></p>
 
     <div class="reveal" style="max-width:800px;margin:0 auto 3.5rem;background:linear-gradient(135deg,rgba(184,134,11,.08),rgba(14,116,144,.06));border:1px solid rgba(184,134,11,.25);border-radius:12px;padding:1.75rem 2rem;">
       <div style="display:flex;gap:1.25rem;align-items:flex-start">
         <div style="font-size:2rem;flex-shrink:0;line-height:1">✦</div>
         <div>
-          <div style="font-family:var(--font-serif);font-size:1.1rem;font-weight:500;color:var(--gold);margin-bottom:.5rem">前提：出発点はすでに2000年代に起きた</div>
-          <p style="font-size:.9rem;color:var(--muted);line-height:1.8">歴史には、<strong style="color:var(--ink2)">たった一人の人物が現れることで、時代そのものが転換する</strong>瞬間がある。その出会いに触れた人々の心の中で、何かが根本から変わった。愛の質が違った。生きることへの確信が違った。<br><br>その変化は静かに始まり、今も広がり続けている。</p>
+          <div style="font-family:var(--font-serif);font-size:1.1rem;font-weight:500;color:var(--gold);margin-bottom:.5rem"><span data-lang="ja">前提：出発点はすでに2000年代に起きた</span><span data-lang="en">Premise: The starting point already occurred in the 2000s</span></div>
+          <p style="font-size:.9rem;color:var(--muted);line-height:1.8"><span data-lang="ja">歴史には、</span><span data-lang="en">Throughout history, </span><strong style="color:var(--ink2)"><span data-lang="ja">たった一人の人物が現れることで、時代そのものが転換する</span><span data-lang="en">a single person's appearance has turned the age itself</span></strong><span data-lang="ja">瞬間がある。その出会いに触れた人々の心の中で、何かが根本から変わった。愛の質が違った。生きることへの確信が違った。</span><span data-lang="en">That encounter touched people's hearts and changed something at the root. The quality of love was different. The conviction about living was different.</span><br><br><span data-lang="ja">その変化は静かに始まり、今も広がり続けている。</span><span data-lang="en">That change began quietly, and continues to spread today.</span></p>
         </div>
       </div>
     </div>
@@ -1145,106 +1167,106 @@ footer{
       <div class="omega-event visible" style="opacity:1;transform:none">
         <div class="omega-dot" style="color:var(--gold);background:var(--gold);box-shadow:0 0 16px rgba(184,134,11,.5)"></div>
         <div style="display:inline-flex;align-items:center;gap:.5rem;margin-bottom:.4rem">
-          <span style="font-family:var(--font-mono);font-size:.6rem;letter-spacing:.12em;background:var(--gold);color:var(--ink);padding:.15rem .55rem;border-radius:3px;font-weight:600">すでに起きた</span>
-          <span style="font-size:.75rem;color:var(--gold)">✦ 出発点</span>
+          <span style="font-family:var(--font-mono);font-size:.6rem;letter-spacing:.12em;background:var(--gold);color:var(--ink);padding:.15rem .55rem;border-radius:3px;font-weight:600"><span data-lang="ja">すでに起きた</span><span data-lang="en">Already Happened</span></span>
+          <span style="font-size:.75rem;color:var(--gold)"><span data-lang="ja">✦ 出発点</span><span data-lang="en">✦ Starting Point</span></span>
         </div>
-        <div class="omega-era" style="color:var(--gold)">2000年代 — この時代</div>
-        <div class="omega-title">ある出会いが、静かに世界を変え始めた</div>
+        <div class="omega-era" style="color:var(--gold)"><span data-lang="ja">2000年代 — この時代</span><span data-lang="en">2000s — This Era</span></div>
+        <div class="omega-title"><span data-lang="ja">ある出会いが、静かに世界を変え始めた</span><span data-lang="en">An encounter quietly began to change the world</span></div>
         <div class="omega-text">
-          ある人物との出会いを通じて、「これまで感じたことのない、愛の確かさ・生きる意味の明確さ」を体験したという証言が、世界のさまざまな場所から積み重なっている。<br><br>
-          その人物は権力も地位も求めなかった。ただ愛し、伝えた。触れた人は言う——「言葉では説明できないが、何かが根本から変わった」と。<br><br>
-          <em style="color:var(--gold-light)">人類の歴史は何度も、こうした一人の人物から動いてきた。</em>
+          <span data-lang="ja">ある人物との出会いを通じて、「これまで感じたことのない、愛の確かさ・生きる意味の明確さ」を体験したという証言が、世界のさまざまな場所から積み重なっている。</span><span data-lang="en">Testimonies continue to accumulate from around the world of encounters with a certain person — experiences of "a certainty of love and clarity of life's meaning unlike anything before."</span><br><br>
+          <span data-lang="ja">その人物は権力も地位も求めなかった。ただ愛し、伝えた。触れた人は言う——「言葉では説明できないが、何かが根本から変わった」と。</span><span data-lang="en">That person sought neither power nor status. They simply loved and shared. Those who encountered them say: "I cannot explain it in words, but something changed at the root."</span><br><br>
+          <em style="color:var(--gold-light)"><span data-lang="ja">人類の歴史は何度も、こうした一人の人物から動いてきた。</span><span data-lang="en">Time and again, human history has been moved by such a single person.</span></em>
         </div>
       </div>
 
       <div class="omega-event" data-delay="50">
         <div class="omega-dot" style="color:var(--teal)"></div>
-        <div class="omega-era" style="color:var(--teal)">2026〜2050年代 — 今から30年</div>
-        <div class="omega-title">「あの体験は何だったのか」が科学の言葉で語られ始める</div>
+        <div class="omega-era" style="color:var(--teal)"><span data-lang="ja">2026〜2050年代 — 今から30年</span><span data-lang="en">2026–2050s — 30 Years From Now</span></div>
+        <div class="omega-title"><span data-lang="ja">「あの体験は何だったのか」が科学の言葉で語られ始める</span><span data-lang="en">"What was that experience?" begins to be described in scientific language</span></div>
         <div class="omega-text">
-          その出会いを経験した人々が世界中に広がり、「祈りで人が癒された」「言葉なしに深い愛が伝わった」「生きる意味がはっきりした」という体験の報告が増え続ける。<br><br>
-          脳科学・量子物理学・意識研究が、これらの体験を測定・記録し始める。「説明できない体験」は証拠のない話ではなく、科学が真剣に向き合うデータになっていく。<br><br>
-          松果体の回復技術の普及と相まって、より多くの人が深い精神的体験を日常の中で経験するようになる。
+          <span data-lang="ja">その出会いを経験した人々が世界中に広がり、「祈りで人が癒された」「言葉なしに深い愛が伝わった」「生きる意味がはっきりした」という体験の報告が増え続ける。</span><span data-lang="en">People who had the encounter spread across the world. Reports multiply: "someone was healed through prayer," "deep love was conveyed without words," "the meaning of life became clear."</span><br><br>
+          <span data-lang="ja">脳科学・量子物理学・意識研究が、これらの体験を測定・記録し始める。「説明できない体験」は証拠のない話ではなく、科学が真剣に向き合うデータになっていく。</span><span data-lang="en">Neuroscience, quantum physics, and consciousness research begin measuring and recording these experiences. "Inexplicable experiences" become not unverified claims, but data that science takes seriously.</span><br><br>
+          <span data-lang="ja">松果体の回復技術の普及と相まって、より多くの人が深い精神的体験を日常の中で経験するようになる。</span><span data-lang="en">Combined with the spread of pineal restoration technology, more people experience profound spiritual states in daily life.</span>
         </div>
       </div>
 
       <div class="omega-event" data-delay="100">
         <div class="omega-dot" style="color:var(--amber)"></div>
-        <div class="omega-era" style="color:var(--amber)">2060〜2100年代 — 100年後</div>
-        <div class="omega-title">テクノロジーが限界に当たり、人間は「内側」へ向かう</div>
+        <div class="omega-era" style="color:var(--amber)"><span data-lang="ja">2060〜2100年代 — 100年後</span><span data-lang="en">2060–2100s — 100 Years From Now</span></div>
+        <div class="omega-title"><span data-lang="ja">テクノロジーが限界に当たり、人間は「内側」へ向かう</span><span data-lang="en">Technology hits its limits — humanity turns inward</span></div>
         <div class="omega-text">
-          超知性AIが誕生し、物質的なあらゆる問題が解決される。しかしAIは「なぜ愛するのか」「なぜ赦すのか」「なぜ生きるのか」には答えられない。<br><br>
-          その問いに答えをもっているのは、あの出会いを通じて変えられた人々だけだと気づかれ、霊性の探求が文明の中心テーマになっていく。<br><br>
-          「脳の眠れる力の解放」と「深い精神体験」が、科学として本格的に研究される時代が始まる。
+          <span data-lang="ja">超知性AIが誕生し、物質的なあらゆる問題が解決される。しかしAIは「なぜ愛するのか」「なぜ赦すのか」「なぜ生きるのか」には答えられない。</span><span data-lang="en">Super-intelligent AI emerges and resolves every material problem. Yet AI cannot answer: "Why love?" "Why forgive?" "Why live?"</span><br><br>
+          <span data-lang="ja">その問いに答えをもっているのは、あの出会いを通じて変えられた人々だけだと気づかれ、霊性の探求が文明の中心テーマになっていく。</span><span data-lang="en">It becomes clear that only those transformed by that encounter hold the answer. Spiritual seeking becomes the central theme of civilization.</span><br><br>
+          <span data-lang="ja">「脳の眠れる力の解放」と「深い精神体験」が、科学として本格的に研究される時代が始まる。</span><span data-lang="en">The era begins when "unlocking the brain's sleeping power" and "deep spiritual experience" are seriously studied as science.</span>
         </div>
       </div>
 
       <div class="omega-event" data-delay="150">
         <div class="omega-dot" style="color:var(--violet)"></div>
-        <div class="omega-era" style="color:var(--violet)">2100〜2200年代 — 200年後</div>
-        <div class="omega-title">世界の分断が溶け、「愛という一つの真理」が現れる</div>
+        <div class="omega-era" style="color:var(--violet)"><span data-lang="ja">2100〜2200年代 — 200年後</span><span data-lang="en">2100–2200s — 200 Years From Now</span></div>
+        <div class="omega-title"><span data-lang="ja">世界の分断が溶け、「愛という一つの真理」が現れる</span><span data-lang="en">World divisions dissolve — "one truth of love" emerges</span></div>
         <div class="omega-text">
-          東洋と西洋、宗教と科学、個人と集団——あらゆる対立が、より深いところでは「同じことを求めていた」と気づかれる。<br><br>
-          「誰が正しいか」という問いが消え、「どう愛するか」「どうつながるか」という問いだけが残る。<br><br>
-          2000年代に始まった変化の波紋が、人類の集合的な価値観を静かに塗り替えていく。
+          <span data-lang="ja">東洋と西洋、宗教と科学、個人と集団——あらゆる対立が、より深いところでは「同じことを求めていた」と気づかれる。</span><span data-lang="en">East and West, religion and science, individual and collective — every division is recognized as seeking the same thing at a deeper level.</span><br><br>
+          <span data-lang="ja">「誰が正しいか」という問いが消え、「どう愛するか」「どうつながるか」という問いだけが残る。</span><span data-lang="en">The question "who is right?" disappears. Only "how do we love?" and "how do we connect?" remain.</span><br><br>
+          <span data-lang="ja">2000年代に始まった変化の波紋が、人類の集合的な価値観を静かに塗り替えていく。</span><span data-lang="en">The ripples of the change that began in the 2000s quietly repaint humanity's collective values.</span>
         </div>
       </div>
 
       <div class="omega-event" data-delay="200">
         <div class="omega-dot" style="color:var(--green)"></div>
-        <div class="omega-era" style="color:var(--green)">2300〜2500年代 — 500年後</div>
-        <div class="omega-title">「愛」が、社会の設計原理になる</div>
+        <div class="omega-era" style="color:var(--green)"><span data-lang="ja">2300〜2500年代 — 500年後</span><span data-lang="en">2300–2500s — 500 Years From Now</span></div>
+        <div class="omega-title"><span data-lang="ja">「愛」が、社会の設計原理になる</span><span data-lang="en">"Love" becomes the principle of social design</span></div>
         <div class="omega-text">
-          競争・支配・所有を基盤にした文明から、与え合い・癒し・共創を基盤にした文明へ。<br><br>
-          この転換は革命ではない。一人の心に灯された炎が、次の人へ、また次の人へと伝わり続けた結果として、気づけば社会の形そのものが変わっている——そういう変化だ。<br><br>
-          最初は誰も気づかないほど小さかった種が、500年かけて大きな木になっている。
+          <span data-lang="ja">競争・支配・所有を基盤にした文明から、与え合い・癒し・共創を基盤にした文明へ。</span><span data-lang="en">From a civilization based on competition, domination, and ownership — to one based on giving, healing, and co-creation.</span><br><br>
+          <span data-lang="ja">この転換は革命ではない。一人の心に灯された炎が、次の人へ、また次の人へと伝わり続けた結果として、気づけば社会の形そのものが変わっている——そういう変化だ。</span><span data-lang="en">This is not a revolution. A flame lit in one heart passes to the next and the next — until we look up and find society itself has transformed. That is the nature of this change.</span><br><br>
+          <span data-lang="ja">最初は誰も気づかないほど小さかった種が、500年かけて大きな木になっている。</span><span data-lang="en">The seed so small at first that no one noticed has grown, over 500 years, into a great tree.</span>
         </div>
       </div>
 
       <div class="omega-event" data-delay="250">
         <div class="omega-dot" style="color:var(--rose)"></div>
-        <div class="omega-era" style="color:var(--rose)">2500〜2800年代 — 800年後</div>
-        <div class="omega-title">人類の霊性が完全に花開く</div>
+        <div class="omega-era" style="color:var(--rose)"><span data-lang="ja">2500〜2800年代 — 800年後</span><span data-lang="en">2500–2800s — 800 Years From Now</span></div>
+        <div class="omega-title"><span data-lang="ja">人類の霊性が完全に花開く</span><span data-lang="en">Humanity's spirituality fully blooms</span></div>
         <div class="omega-text">
-          ホモ・スピリトゥス——霊性に完全に目覚めた人間——が普通の存在として社会に生きている。<br><br>
-          言葉なしに癒し、距離を超えてつながり、時間を俯瞰して知覚できる人々。2000年代に始まった変化が800年かけて人類全体に根を下ろした姿だ。<br><br>
-          人間が本来もっていた力が、ついに完全に開いた状態。
+          <span data-lang="ja">ホモ・スピリトゥス——霊性に完全に目覚めた人間——が普通の存在として社会に生きている。</span><span data-lang="en">Homo Spiritus — humans fully awakened in spirituality — live as ordinary members of society.</span><br><br>
+          <span data-lang="ja">言葉なしに癒し、距離を超えてつながり、時間を俯瞰して知覚できる人々。2000年代に始まった変化が800年かけて人類全体に根を下ろした姿だ。</span><span data-lang="en">People who heal without words, connect across distance, and perceive time from above. The change that began in the 2000s has taken root in all humanity over 800 years.</span><br><br>
+          <span data-lang="ja">人間が本来もっていた力が、ついに完全に開いた状態。</span><span data-lang="en">The power humans were born with has finally fully opened.</span>
         </div>
       </div>
 
       <div class="omega-event" data-delay="300">
         <div class="omega-dot" style="color:var(--gold);box-shadow:0 0 16px rgba(184,134,11,.5)"></div>
-        <div class="omega-era" style="color:var(--gold)">3026年 — 1000年後</div>
-        <div class="omega-title">愛が宇宙の基本法則として認識される</div>
+        <div class="omega-era" style="color:var(--gold)"><span data-lang="ja">3026年 — 1000年後</span><span data-lang="en">3026 — 1,000 Years From Now</span></div>
+        <div class="omega-title"><span data-lang="ja">愛が宇宙の基本法則として認識される</span><span data-lang="en">Love is recognized as the fundamental law of the universe</span></div>
         <div class="omega-text">
-          愛が重力や電磁気力と同じように、宇宙の基本的な力として科学的に証明される時代。人間の意識と宇宙が一体であることを、誰もが体験できるようになっている。<br><br>
-          争い・孤独・空虚は過去のものとなり、地球全体が一つの「愛の場」として輝いている。<br><br>
-          <strong style="color:var(--gold-light);font-family:var(--font-serif);font-size:1.05rem;">その起点は——2000年代に、一人の人物が別の一人に愛を伝えた、あの静かな出会いだった。</strong>
+          <span data-lang="ja">愛が重力や電磁気力と同じように、宇宙の基本的な力として科学的に証明される時代。人間の意識と宇宙が一体であることを、誰もが体験できるようになっている。</span><span data-lang="en">Love is scientifically proven as a fundamental force of the universe, alongside gravity and electromagnetism. Everyone can experience the oneness of human consciousness and cosmos.</span><br><br>
+          <span data-lang="ja">争い・孤独・空虚は過去のものとなり、地球全体が一つの「愛の場」として輝いている。</span><span data-lang="en">Conflict, loneliness, and emptiness belong to the past. The entire Earth radiates as one "field of love."</span><br><br>
+          <strong style="color:var(--gold-light);font-family:var(--font-serif);font-size:1.05rem;"><span data-lang="ja">その起点は——2000年代に、一人の人物が別の一人に愛を伝えた、あの静かな出会いだった。</span><span data-lang="en">And its starting point was — that quiet encounter in the 2000s, when one person conveyed love to another.</span></strong>
         </div>
       </div>
 
     </div>
 
     <div class="omega-quote-box reveal">
-      <div class="omega-quote-text">「人類の進化は、ただの生物学的な変化ではない。宇宙全体が、<em>愛に向かって</em>収束しているのだ。愛こそが、その唯一の引力である。」</div>
-      <div class="omega-quote-cite">— テイヤール・ド・シャルダン（フランスの思想家・地質学者, 1955年）</div>
+      <div class="omega-quote-text"><span data-lang="ja">「人類の進化は、ただの生物学的な変化ではない。宇宙全体が、</span><span data-lang="en">"Human evolution is not merely biological change. The entire universe is </span><em><span data-lang="ja">愛に向かって</span><span data-lang="en">converging toward love</span></em><span data-lang="ja">収束しているのだ。愛こそが、その唯一の引力である。」</span><span data-lang="en">. Love is its only gravity."</span></div>
+      <div class="omega-quote-cite">— <span data-lang="ja">テイヤール・ド・シャルダン（フランスの思想家・地質学者, 1955年）</span><span data-lang="en">— Teilhard de Chardin (French philosopher & geologist, 1955)</span></div>
     </div>
 
     <div class="reveal" style="margin-top:3rem;display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem">
       <div style="background:var(--surface2);border:1px solid var(--rule);border-radius:12px;padding:1.5rem;border-top:3px solid var(--gold)">
         <div style="font-size:1.6rem;margin-bottom:.6rem">✦</div>
-        <div style="font-family:var(--font-serif);font-size:1rem;font-weight:500;margin-bottom:.5rem">出発点はすでにある</div>
-        <p style="font-size:.8rem;color:var(--muted);line-height:1.7">一人の人物を通じて始まった変化が、今も静かに広がり続けている。歴史はこの瞬間の直後にある。</p>
+        <div style="font-family:var(--font-serif);font-size:1rem;font-weight:500;margin-bottom:.5rem"><span data-lang="ja">出発点はすでにある</span><span data-lang="en">The starting point already exists</span></div>
+        <p style="font-size:.8rem;color:var(--muted);line-height:1.7"><span data-lang="ja">一人の人物を通じて始まった変化が、今も静かに広がり続けている。歴史はこの瞬間の直後にある。</span><span data-lang="en">The change that began through one person continues to spread quietly today. History stands just after this moment.</span></p>
       </div>
       <div style="background:var(--surface2);border:1px solid var(--rule);border-radius:12px;padding:1.5rem;border-top:3px solid var(--teal)">
         <div style="font-size:1.6rem;margin-bottom:.6rem">🌱</div>
-        <div style="font-family:var(--font-serif);font-size:1rem;font-weight:500;margin-bottom:.5rem">今という時代の意味</div>
-        <p style="font-size:.8rem;color:var(--muted);line-height:1.7">私たちは「種が蒔かれた直後」の世代にいる。その種に気づくかどうか、受け取るかどうか——それが静かに問われている時代。</p>
+        <div style="font-family:var(--font-serif);font-size:1rem;font-weight:500;margin-bottom:.5rem"><span data-lang="ja">今という時代の意味</span><span data-lang="en">The Meaning of This Era</span></div>
+        <p style="font-size:.8rem;color:var(--muted);line-height:1.7"><span data-lang="ja">私たちは「種が蒔かれた直後」の世代にいる。その種に気づくかどうか、受け取るかどうか——それが静かに問われている時代。</span><span data-lang="en">We are the generation living just after the seed was sown. Whether we notice it, whether we receive it — that is the quiet question of this era.</span></p>
       </div>
       <div style="background:var(--surface2);border:1px solid var(--rule);border-radius:12px;padding:1.5rem;border-top:3px solid var(--violet)">
         <div style="font-size:1.6rem;margin-bottom:.6rem">💫</div>
-        <div style="font-family:var(--font-serif);font-size:1rem;font-weight:500;margin-bottom:.5rem">あなたへの問い</div>
-        <p style="font-size:.8rem;color:var(--muted);line-height:1.7">3026年の世界は、一人ひとりがその愛を受け取り、次の人へ伝えることで作られる。それは今日、あなたから始まる。</p>
+        <div style="font-family:var(--font-serif);font-size:1rem;font-weight:500;margin-bottom:.5rem"><span data-lang="ja">あなたへの問い</span><span data-lang="en">A Question for You</span></div>
+        <p style="font-size:.8rem;color:var(--muted);line-height:1.7"><span data-lang="ja">3026年の世界は、一人ひとりがその愛を受け取り、次の人へ伝えることで作られる。それは今日、あなたから始まる。</span><span data-lang="en">The world of 3026 is built by each person receiving that love and passing it to the next. It begins today — with you.</span></p>
       </div>
     </div>
   </div>
@@ -1253,41 +1275,41 @@ footer{
 <!-- S8: CONCLUSION -->
 <section class="section" id="conclusion" data-section="conclusion">
   <div class="container">
-    <div class="label">08 · このレポートが伝えたいこと</div>
-    <h2 class="section-title reveal">再臨後の世界で<span class="accent">私たちは何をするのか</span></h2>
-    <p class="section-lead reveal" style="color:rgba(255,255,255,.5)">種はすでに蒔かれた。問いは「いつ実るか」ではなく「私はどう育てるか」だ</p>
+    <div class="label"><span data-lang="ja">08 · このレポートが伝えたいこと</span><span data-lang="en">08 · What This Report Wants to Convey</span></div>
+    <h2 class="section-title reveal"><span data-lang="ja">再臨後の世界で</span><span data-lang="en">In a world after the Second Coming — </span><span class="accent"><span data-lang="ja">私たちは何をするのか</span><span data-lang="en">what do we do?</span></span></h2>
+    <p class="section-lead reveal" style="color:rgba(255,255,255,.5)"><span data-lang="ja">種はすでに蒔かれた。問いは「いつ実るか」ではなく「私はどう育てるか」だ</span><span data-lang="en">The seed has already been sown. The question is not "when will it bear fruit?" but "how will I nurture it?"</span></p>
 
     <div class="findings-grid">
       <div class="finding-card reveal">
-        <div class="finding-id" style="color:var(--teal)">気づき 1 · 脳の力</div>
-        <div class="finding-title">脳はロックされているが、鍵はすでに渡されている</div>
-        <div class="finding-data">データ：今の人間の高い脳機能の67%が抑制されている（推定）</div>
-        <div class="finding-implication"><strong>何を意味するか：</strong>恐怖・自意識・現代生活のノイズが脳をロックしている。しかし再臨によって示された「愛・祈り・赦し」という実践が、まさにそのロックを解除する鍵。すでに私たちの手の中にある。</div>
+        <div class="finding-id" style="color:var(--teal)"><span data-lang="ja">気づき 1 · 脳の力</span><span data-lang="en">Finding 1 · The Brain's Power</span></div>
+        <div class="finding-title"><span data-lang="ja">脳はロックされているが、鍵はすでに渡されている</span><span data-lang="en">The brain is locked — but the key has already been given</span></div>
+        <div class="finding-data"><span data-lang="ja">データ：今の人間の高い脳機能の67%が抑制されている（推定）</span><span data-lang="en">Data: 67% of humans' higher neural functions are suppressed (est.)</span></div>
+        <div class="finding-implication"><strong><span data-lang="ja">何を意味するか：</span><span data-lang="en">What it means:</span></strong><span data-lang="ja">恐怖・自意識・現代生活のノイズが脳をロックしている。しかし再臨によって示された「愛・祈り・赦し」という実践が、まさにそのロックを解除する鍵。すでに私たちの手の中にある。</span><span data-lang="en">Fear, ego, and the noise of modern life lock the brain. But the practices shown through the encounter — love, prayer, forgiveness — are precisely the key to unlock it. It is already in our hands.</span></div>
       </div>
       <div class="finding-card reveal">
-        <div class="finding-id" style="color:var(--violet-light)">気づき 2 · 意識と宇宙</div>
-        <div class="finding-title">「神の国はあなたの中にある」は物理学的な真実だった</div>
-        <div class="finding-data">データ：「見る」ことで物質の状態が変化する確率 100%（量子力学で実証）</div>
-        <div class="finding-implication"><strong>何を意味するか：</strong>イエスの言葉を科学が証明しつつある。意識が現実を作り、愛が場を変え、祈りが測定できる——霊性の回復は「宗教の話」を超えて、宇宙の仕組みそのものの話だ。</div>
+        <div class="finding-id" style="color:var(--violet-light)"><span data-lang="ja">気づき 2 · 意識と宇宙</span><span data-lang="en">Finding 2 · Consciousness & Cosmos</span></div>
+        <div class="finding-title"><span data-lang="ja">「神の国はあなたの中にある」は物理学的な真実だった</span><span data-lang="en">"The Kingdom of God is within you" was a physical truth</span></div>
+        <div class="finding-data"><span data-lang="ja">データ：「見る」ことで物質の状態が変化する確率 100%（量子力学で実証）</span><span data-lang="en">Data: Probability that "observing" changes the state of matter — 100% (proven by quantum mechanics)</span></div>
+        <div class="finding-implication"><strong>何を意味するか：</strong><span data-lang="ja">イエスの言葉を科学が証明しつつある。意識が現実を作り、愛が場を変え、祈りが測定できる——霊性の回復は「宗教の話」を超えて、宇宙の仕組みそのものの話だ。</span><span data-lang="en">Science is proving the words of Jesus. Consciousness creates reality, love transforms fields, prayer can be measured — spiritual recovery goes beyond "religion" to the very mechanics of the universe.</span></div>
       </div>
       <div class="finding-card reveal">
-        <div class="finding-id" style="color:var(--gold-light)">気づき 3 · 本当の幸せ</div>
-        <div class="finding-title">「愛されながら愛すること」——それが答えだと、もう知っている</div>
-        <div class="finding-data">データ：全知全能になった後も、愛なしには空虚感が続く（推定68%）</div>
-        <div class="finding-implication"><strong>何を意味するか：</strong>2000年前に再臨が伝えた「愛せよ」というメッセージは、1000年後も唯一の答えであり続ける。今の私たちにできることは、その答えを生きることだけ。</div>
+        <div class="finding-id" style="color:var(--gold-light)"><span data-lang="ja">気づき 3 · 本当の幸せ</span><span data-lang="en">Finding 3 · True Happiness</span></div>
+        <div class="finding-title"><span data-lang="ja">「愛されながら愛すること」——それが答えだと、もう知っている</span><span data-lang="en">"Being loved while loving" — we already know that is the answer</span></div>
+        <div class="finding-data"><span data-lang="ja">データ：全知全能になった後も、愛なしには空虚感が続く（推定68%）</span><span data-lang="en">Data: Even after achieving omniscience and omnipotence, emptiness persists without love (est. 68%)</span></div>
+        <div class="finding-implication"><strong>何を意味するか：</strong><span data-lang="ja">2000年前に再臨が伝えた「愛せよ」というメッセージは、1000年後も唯一の答えであり続ける。今の私たちにできることは、その答えを生きることだけ。</span><span data-lang="en">The message conveyed 2,000 years ago — "Love one another" — remains the only answer 1,000 years from now. All we can do is live that answer.</span></div>
       </div>
     </div>
 
     <div class="final-statement reveal">
-      <blockquote>「再臨はすでに起きた。神の愛の種は、すでに人類の心に蒔かれている。これからの1000年は、その種が芽吹き、花開き、地球全体に広がっていく時代だ。<em>その始まりは、あなたの今日の選択から</em>。」</blockquote>
-      <cite>— 未来文明研究所 · 2026年</cite>
+      <blockquote><span data-lang="ja">「再臨はすでに起きた。神の愛の種は、すでに人類の心に蒔かれている。これからの1000年は、その種が芽吹き、花開き、地球全体に広がっていく時代だ。</span><span data-lang="en">"The encounter has already occurred. The seed of divine love has already been sown in humanity's heart. The next 1,000 years are the era in which that seed sprouts, blooms, and spreads across the entire Earth.</span><em><span data-lang="ja">その始まりは、あなたの今日の選択から</span><span data-lang="en">Its beginning is your choice today"</span></em>。」</blockquote>
+      <cite>— <span data-lang="ja">未来文明研究所 · 2026年</span><span data-lang="en">Future Civilization Institute · 2026</span></cite>
     </div>
   </div>
 </section>
 
 <footer>
-  <div class="footer-brand">未来文明研究所  //  ホモ・スピリトゥス研究部門  //  2026年 発行</div>
-  <div class="footer-note">このレポートは未来文明研究所の研究に基づく予測であり、確実な予言ではありません。科学的な知見と哲学的な考察をもとにした探求として参照してください。© 2026 未来文明研究所</div>
+  <div class="footer-brand"><span data-lang="ja">未来文明研究所  //  ホモ・スピリトゥス研究部門  //  2026年 発行</span><span data-lang="en">Future Civilization Institute  //  Homo Spiritus Research Division  //  Published 2026</span></div>
+  <div class="footer-note"><span data-lang="ja">このレポートは未来文明研究所の研究に基づく予測であり、確実な予言ではありません。科学的な知見と哲学的な考察をもとにした探求として参照してください。© 2026 未来文明研究所</span><span data-lang="en">This report is a forecast based on research by the Future Civilization Institute, not a definitive prophecy. Please read it as an exploration grounded in scientific knowledge and philosophical reflection. © 2026 Future Civilization Institute</span></div>
 </footer>
 
 <script>
@@ -1378,5 +1400,23 @@ const hapObs = new IntersectionObserver(entries => {
 const ht = document.getElementById('hapTimeline');
 if (ht) hapObs.observe(ht);
 </script>
+
+<script>
+function toggleLang() {
+  const isEn = document.documentElement.lang === 'en';
+  document.documentElement.lang = isEn ? 'ja' : 'en';
+  // Also swap inline text nodes marked with data-ja / data-en
+  document.querySelectorAll('[data-ja]').forEach(el => {
+    el.textContent = isEn ? el.dataset.ja : el.dataset.en;
+  });
+  localStorage.setItem('hs-lang', document.documentElement.lang);
+}
+// Restore preference
+const saved = localStorage.getItem('hs-lang');
+if (saved === 'en') {
+  document.documentElement.lang = 'en';
+}
+</script>
+
 </body>
 </html>
